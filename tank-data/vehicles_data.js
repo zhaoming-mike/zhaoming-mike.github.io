@@ -1,8 +1,8 @@
 ﻿const VEHICLES_JSON = {
     "meta": {
-        "total": 1039,
-        "page_total": 1039,
-        "count": 1039,
+        "total": 1050,
+        "page_total": 1050,
+        "count": 1050,
         "limit": 1,
         "page": null
     },
@@ -54017,138 +54017,6 @@
             "is_gift": false,
             "name": "STB-1"
         },
-        "34049": {
-            "crew": [
-                {
-                    "roles": {
-                        "radioman": "通讯员",
-                        "commander": "指挥官"
-                    },
-                    "member_id": "commander"
-                },
-                {
-                    "roles": {
-                        "gunner": "炮手"
-                    },
-                    "member_id": "gunner"
-                },
-                {
-                    "roles": {
-                        "driver": "驾驶"
-                    },
-                    "member_id": "driver"
-                },
-                {
-                    "roles": {
-                        "loader": "装填手"
-                    },
-                    "member_id": "loader"
-                }
-            ],
-            "price_gold": null,
-            "images": {
-                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/ussr-R97_Object_140_cl.png",
-                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/ussr-R97_Object_140_cl.png",
-                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/ussr-R97_Object_140_cl.png"
-            },
-            "short_name": "Obj. 140 CL",
-            "nation": "ussr",
-            "name": "Object 140 CL",
-            "is_gift": false,
-            "description": "试验型中型战车。为了取代 T-54 而在 1953 年到 1958 年间于下塔吉尔研发。建造了两辆原型车，但该计划在 1958 年因为 Object 430 受到青睐而终止。",
-            "price_credit": null,
-            "is_wheeled": false,
-            "tank_id": 34049,
-            "default_profile": {
-                "suspension": {
-                    "traverse_speed": 54
-                },
-                "gun": {
-                    "fire_rate": 9.09,
-                    "name": "100 mm U-8TS",
-                    "move_up_arc": 17,
-                    "reload_time": 6.6,
-                    "aim_time": 2.1,
-                    "dispersion": 0.35,
-                    "move_down_arc": 7,
-                    "caliber": 100
-                },
-                "armor": {
-                    "hull": {
-                        "sides": 80,
-                        "rear": 55,
-                        "front": 110
-                    },
-                    "turret": {
-                        "rear": 65,
-                        "sides": 187,
-                        "front": 240
-                    }
-                },
-                "weight": 36000,
-                "ammo": [
-                    {
-                        "damage": [
-                            240,
-                            320,
-                            400
-                        ],
-                        "penetration": [
-                            198,
-                            264,
-                            330
-                        ],
-                        "type": "ARMOR_PIERCING_CR"
-                    },
-                    {
-                        "penetration": [
-                            248,
-                            330,
-                            413
-                        ],
-                        "type": "HOLLOW_CHARGE",
-                        "damage": [
-                            240,
-                            320,
-                            400
-                        ]
-                    },
-                    {
-                        "type": "HIGH_EXPLOSIVE",
-                        "penetration": [
-                            38,
-                            50,
-                            63
-                        ],
-                        "damage": [
-                            315,
-                            420,
-                            525
-                        ]
-                    }
-                ],
-                "turret": {
-                    "traverse_speed": 40,
-                    "view_range": 400
-                },
-                "hp": 1900,
-                "speed_forward": 55,
-                "radio": {
-                    "signal_range": 730
-                },
-                "engine": {
-                    "name": "TD-12",
-                    "weight": 1000,
-                    "power": 580,
-                    "fire_chance": 0.12
-                },
-                "speed_backward": 20,
-                "max_ammo": 50
-            },
-            "is_premium": true,
-            "type": "mediumTank",
-            "tier": 10
-        },
         "7425": {
             "is_premium": false,
             "type": "AT-SPG",
@@ -67275,138 +67143,6 @@
             "description": "此实验型日本驱逐战车是以 Chi-Ri 中型战车为基础所设计。直到 1945 年，开发驱逐战车的主要目标为与敌方车辆作战，因此计划安装强大的 105 毫米反战车炮作为 Ho-Ri 2 的武装。另外此车辆本应有不错的机动性。由于 Chi-Ri 的研发工作延迟，工程师未能在第二次世界大战结束前建造出 Ho-Ri 2 的原型车。",
             "price_credit": 2600000,
             "tank_id": 6497
-        },
-        "35361": {
-            "name": "T110E5 CL",
-            "is_gift": false,
-            "description": "要作为拥有比 T-43 (M103) 更为强大武器的重型战车而研发自 1952 年。为了要让战车能通过阿尔卑斯山狭窄的伯尔尼隧道，进而限制车辆的尺寸。考虑过数种设计，但该计划被取消。没有制造过车辆。",
-            "price_credit": null,
-            "is_wheeled": false,
-            "tank_id": 35361,
-            "default_profile": {
-                "radio": {
-                    "signal_range": 745
-                },
-                "speed_forward": 37,
-                "hp": 2200,
-                "max_ammo": 42,
-                "speed_backward": 12,
-                "engine": {
-                    "weight": 1200,
-                    "name": "Continental AOI-1490",
-                    "power": 875,
-                    "fire_chance": 0.2
-                },
-                "weight": 53760,
-                "ammo": [
-                    {
-                        "damage": [
-                            300,
-                            400,
-                            500
-                        ],
-                        "penetration": [
-                            194,
-                            258,
-                            323
-                        ],
-                        "type": "ARMOR_PIERCING"
-                    },
-                    {
-                        "penetration": [
-                            255,
-                            340,
-                            425
-                        ],
-                        "type": "HOLLOW_CHARGE",
-                        "damage": [
-                            300,
-                            400,
-                            500
-                        ]
-                    },
-                    {
-                        "damage": [
-                            386,
-                            515,
-                            644
-                        ],
-                        "penetration": [
-                            45,
-                            60,
-                            75
-                        ],
-                        "type": "HIGH_EXPLOSIVE"
-                    }
-                ],
-                "turret": {
-                    "view_range": 400,
-                    "traverse_speed": 32
-                },
-                "gun": {
-                    "fire_rate": 6.82,
-                    "move_up_arc": 15,
-                    "name": "120 mm Gun M58",
-                    "aim_time": 2,
-                    "dispersion": 0.35,
-                    "reload_time": 8.8,
-                    "caliber": 120,
-                    "move_down_arc": 8
-                },
-                "armor": {
-                    "turret": {
-                        "front": 203,
-                        "sides": 127,
-                        "rear": 76
-                    },
-                    "hull": {
-                        "rear": 38,
-                        "sides": 76,
-                        "front": 254
-                    }
-                },
-                "suspension": {
-                    "traverse_speed": 30
-                }
-            },
-            "is_premium": true,
-            "type": "heavyTank",
-            "tier": 10,
-            "crew": [
-                {
-                    "roles": {
-                        "radioman": "通讯员",
-                        "commander": "指挥官"
-                    },
-                    "member_id": "commander"
-                },
-                {
-                    "roles": {
-                        "gunner": "炮手"
-                    },
-                    "member_id": "gunner"
-                },
-                {
-                    "member_id": "driver",
-                    "roles": {
-                        "driver": "驾驶"
-                    }
-                },
-                {
-                    "member_id": "loader",
-                    "roles": {
-                        "loader": "装填手"
-                    }
-                }
-            ],
-            "price_gold": null,
-            "images": {
-                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/usa-A69_T110E5_cl.png",
-                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/usa-A69_T110E5_cl.png",
-                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/usa-A69_T110E5_cl.png"
-            },
-            "short_name": "T110E5 CL",
-            "nation": "usa"
         },
         "64561": {
             "is_gift": false,
@@ -144922,6 +144658,4332 @@
             "turrets": [
                 66323
             ]
+        },
+        "71713": {
+            "is_wheeled": false,
+            "radios": [
+                29735
+            ],
+            "is_premium": true,
+            "tag": "A198_Christie_M1921",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/usa-A198_Christie_M1921.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/usa-A198_Christie_M1921.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/usa-A198_Christie_M1921.png"
+            },
+            "tank_id": 71713,
+            "suspensions": [
+                69154
+            ],
+            "provisions": [
+                48891,
+                52475,
+                763,
+                16891,
+                25851,
+                1019,
+                15355,
+                29947,
+                5634299,
+                1275,
+                47099,
+                26107,
+                27387,
+                5631995,
+                26875,
+                14331,
+                17147,
+                52987,
+                30203,
+                27899,
+                14843,
+                51963,
+                5631739,
+                52731,
+                52219,
+                26363,
+                251,
+                230651,
+                29179,
+                11771,
+                5631483,
+                1531,
+                28667,
+                28411,
+                29691,
+                12283,
+                28923,
+                28155,
+                46075,
+                29435,
+                507,
+                12795,
+                18937,
+                31225,
+                15097,
+                23545,
+                20217,
+                21497,
+                18169,
+                12025,
+                17401,
+                28665,
+                30457,
+                31737,
+                12537,
+                29689,
+                25081,
+                28921,
+                29433,
+                13305,
+                31481,
+                13049,
+                29945,
+                30713,
+                14073,
+                29177,
+                15353,
+                19449,
+                14329,
+                11513,
+                22777
+            ],
+            "engines": [
+                49701
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ",
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ"
+                    },
+                    "member_id": "driver"
+                },
+                {
+                    "roles": {
+                        "gunner": "พลปืน"
+                    },
+                    "member_id": "gunner"
+                },
+                {
+                    "roles": {
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "loader"
+                }
+            ],
+            "type": "AT-SPG",
+            "guns": [
+                88356
+            ],
+            "multination": null,
+            "description": "战事结束后，基于当时关于坦克运用的主流理念，M系陆军军械部指示著名工程师约翰·沃尔特·克里斯蒂研发一款新型装甲车辆。随着对坦克的要求不断变化，该计划经历了数个阶段的调整，并于1922年末以无炮塔的1921型克里斯蒂坦克的最终形态亮相。然而，当时相关法案已经生效，根据该法案，坦克部队隶属于步兵，而克里斯蒂设计的坦克不再符合既定概念。尽管曾尝试对该坦克进行改进和升级，但该计划最终于1924年被终止。",
+            "short_name": "M1921",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "69154": {
+                    "name": "Christie M1921",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 500,
+                    "module_id": 69154,
+                    "type": "vehicleChassis"
+                },
+                "88356": {
+                    "name": "QF 6-pounder Mk. I",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 3000,
+                    "module_id": 88356,
+                    "type": "vehicleGun"
+                },
+                "49701": {
+                    "name": "Christie 6-cylinder",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 1000,
+                    "module_id": 49701,
+                    "type": "vehicleEngine"
+                },
+                "29735": {
+                    "name": "ESCR 1921",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 200,
+                    "module_id": 29735,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "usa",
+            "tier": 2,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "Christie M1921",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "Christie 6-cylinder",
+                    "power": 120,
+                    "weight": 500,
+                    "tag": "Christie_6_cylinder",
+                    "fire_chance": 0.2,
+                    "tier": 2
+                },
+                "siege": null,
+                "max_ammo": 130,
+                "suspension": {
+                    "name": "Christie M1921",
+                    "weight": 3175,
+                    "load_limit": 0,
+                    "tag": "Chassis_A198_Christie_M1921",
+                    "traverse_speed": 20,
+                    "tier": 2,
+                    "steering_lock_angle": 0
+                },
+                "weight": 12700,
+                "armor": {
+                    "turret": null,
+                    "hull": {
+                        "front": 19,
+                        "sides": 13,
+                        "rear": 13
+                    }
+                },
+                "hp": 270,
+                "modules": {
+                    "gun_id": 88356,
+                    "suspension_id": 69154,
+                    "turret_id": null,
+                    "radio_id": 29735,
+                    "engine_id": 49701
+                },
+                "gun": {
+                    "move_down_arc": 15,
+                    "caliber": 57,
+                    "name": "QF 6-pounder Mk. I",
+                    "weight": 600,
+                    "move_up_arc": 15,
+                    "fire_rate": 21.43,
+                    "dispersion": 0.48,
+                    "tag": "QF_6_pounder_Mk_I",
+                    "traverse_speed": 44,
+                    "reload_time": 2.8,
+                    "tier": 2,
+                    "aim_time": 1.3
+                },
+                "turret": {
+                    "name": "Christie M1921",
+                    "weight": 100,
+                    "view_range": 260,
+                    "hp": 54,
+                    "tag": "Turret_1_A198_Christie_M1921",
+                    "traverse_speed": null,
+                    "traverse_right_arc": 15,
+                    "tier": 2,
+                    "traverse_left_arc": 15
+                },
+                "hull_weight": 8112,
+                "radio": {
+                    "tier": 2,
+                    "signal_range": 290,
+                    "tag": "ESCR_1921",
+                    "name": "ESCR 1921",
+                    "weight": 13
+                },
+                "rapid": null,
+                "speed_forward": 20,
+                "hull_hp": 216,
+                "speed_backward": 8,
+                "ammo": [
+                    {
+                        "penetration": [
+                            45,
+                            60,
+                            75
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING",
+                        "damage": [
+                            53,
+                            70,
+                            88
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            58,
+                            77,
+                            96
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING_CR",
+                        "damage": [
+                            53,
+                            70,
+                            88
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            22,
+                            29,
+                            36
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            71,
+                            95,
+                            119
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": []
+        },
+        "67601": {
+            "is_wheeled": false,
+            "radios": [
+                72215
+            ],
+            "is_premium": true,
+            "tag": "G195_HWK_40",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/germany-G195_HWK_40.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/germany-G195_HWK_40.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/germany-G195_HWK_40.png"
+            },
+            "tank_id": 67601,
+            "suspensions": [
+                75026
+            ],
+            "provisions": [
+                5378811,
+                5631995,
+                28155,
+                52987,
+                26107,
+                26363,
+                26619,
+                26875,
+                2555,
+                27131,
+                27643,
+                27899,
+                11771,
+                28411,
+                12283,
+                28923,
+                17147,
+                12795,
+                29435,
+                29691,
+                29947,
+                29179,
+                30203,
+                47099,
+                48891,
+                5634299,
+                14843,
+                5631739,
+                15355,
+                52475,
+                251,
+                46075,
+                507,
+                16891,
+                763,
+                5377019,
+                1019,
+                230651,
+                1531,
+                5377275,
+                5376507,
+                51963,
+                52219,
+                14331,
+                5631483,
+                52731,
+                28667,
+                5377787,
+                5378043,
+                1275,
+                5378299,
+                5377531,
+                27387,
+                5378555,
+                23289,
+                39161,
+                39929,
+                29433,
+                40185,
+                40441,
+                40697,
+                13305,
+                40953,
+                41209,
+                41465,
+                25593,
+                29945,
+                26361,
+                27129,
+                27385,
+                30201,
+                27641,
+                11513,
+                11769,
+                12025,
+                12281,
+                30457,
+                12537,
+                29177,
+                24057,
+                13049,
+                29689,
+                13561,
+                30713,
+                13817,
+                11257,
+                14073,
+                14329,
+                14585,
+                39673,
+                14841,
+                30969,
+                15097,
+                15353,
+                27897,
+                16121,
+                31225,
+                24825,
+                16889,
+                28153,
+                31481,
+                28409,
+                18681,
+                31737,
+                22009,
+                19193,
+                28665,
+                19961,
+                20729,
+                28921,
+                21241,
+                39417,
+                38905,
+                38649,
+                22521,
+                17913
+            ],
+            "engines": [
+                80405
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "gunner": "พลปืน"
+                    },
+                    "member_id": "gunner"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ"
+                    },
+                    "member_id": "driver"
+                },
+                {
+                    "roles": {
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "radioman"
+                },
+                {
+                    "roles": {
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "loader"
+                }
+            ],
+            "type": "heavyTank",
+            "guns": [
+                84500
+            ],
+            "multination": null,
+            "description": "20世纪60年代末的一项重型坦克计划，目标是成为\"豹\"I设计理念下防护更好、火力更强的\"重型方案\"，同时保留传统布局。该坦克将传统方案与新元素相结合: 先进的稳定系统、现代化的传动系统和试验性装甲模块。研发工作于1967年至1971年间进行，并制造了一辆全尺寸模型。然而，由于多种原因(主要是因为重型坦克与D系军方的机动作战理念不兼容)，该计划未能继续推进。尽管如此，其中的一些技术方案后来被用于新一代坦克的前期研究，包括最终促成\"豹\"II坦克出现的相关研究工作。",
+            "short_name": "HWK 40",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "75026": {
+                    "name": "HWK 40",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 60000,
+                    "module_id": 75026,
+                    "type": "vehicleChassis"
+                },
+                "65043": {
+                    "name": "HWK 40",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 60000,
+                    "module_id": 65043,
+                    "type": "vehicleTurret"
+                },
+                "84500": {
+                    "name": "11 cm Hochdruck-Panzerkanone Muster 69 mit Zusatzkammern, Mündungsgeschwindigkeitsmessbasis und Zünderstellgerät",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 200000,
+                    "module_id": 84500,
+                    "type": "vehicleGun"
+                },
+                "80405": {
+                    "name": "MAN H 40",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 90000,
+                    "module_id": 80405,
+                    "type": "vehicleEngine"
+                },
+                "72215": {
+                    "name": "SEL Panzerfunkanlage 69A",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 40000,
+                    "module_id": 72215,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "germany",
+            "tier": 9,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "HWK 40",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "MAN H 40",
+                    "power": 900,
+                    "weight": 1700,
+                    "tag": "MAN_H_40",
+                    "fire_chance": 0.15,
+                    "tier": 9
+                },
+                "siege": {
+                    "suspension_traverse_speed": 1,
+                    "move_down_arc": 8,
+                    "switch_on_time": 1.0,
+                    "reload_time": 9.7,
+                    "move_up_arc": 6,
+                    "dispersion": 0.34,
+                    "switch_off_time": 1.0,
+                    "speed_backward": 14,
+                    "aim_time": 1.8
+                },
+                "max_ammo": 50,
+                "suspension": {
+                    "name": "HWK 40",
+                    "weight": 13750,
+                    "load_limit": 0,
+                    "tag": "Chassis_G195_HWK_40",
+                    "traverse_speed": 35,
+                    "tier": 9,
+                    "steering_lock_angle": 0
+                },
+                "weight": 55000,
+                "armor": {
+                    "turret": {
+                        "front": 200,
+                        "sides": 120,
+                        "rear": 60
+                    },
+                    "hull": {
+                        "front": 120,
+                        "sides": 80,
+                        "rear": 50
+                    }
+                },
+                "hp": 1900,
+                "modules": {
+                    "gun_id": 84500,
+                    "suspension_id": 75026,
+                    "turret_id": 65043,
+                    "radio_id": 72215,
+                    "engine_id": 80405
+                },
+                "gun": {
+                    "move_down_arc": 8,
+                    "caliber": 110,
+                    "name": "11 cm Hochdruck-Panzerkanone Muster 69 mit Zusatzkammern, Mündungsgeschwindigkeitsmessbasis und Zünderstellgerät",
+                    "weight": 3500,
+                    "move_up_arc": 15,
+                    "fire_rate": 6.19,
+                    "dispersion": 0.34,
+                    "tag": "_11_cm_Hochdruck_Panzerkanone_Muster_69_mit_Zusatzkammern_Mundungsgeschwindigkeitsmessbasis_und_Zunderstellgerat",
+                    "traverse_speed": 26,
+                    "reload_time": 9.7,
+                    "tier": 9,
+                    "aim_time": 1.8
+                },
+                "turret": {
+                    "name": "HWK 40",
+                    "weight": 11000,
+                    "view_range": 390,
+                    "hp": 380,
+                    "tag": "Turret_1_G195_HWK_40",
+                    "traverse_speed": 30,
+                    "traverse_right_arc": 180,
+                    "tier": 9,
+                    "traverse_left_arc": 180
+                },
+                "hull_weight": 24650,
+                "radio": {
+                    "tier": 9,
+                    "signal_range": 670,
+                    "tag": "SEL_Panzerfunkanlage_69A",
+                    "name": "SEL Panzerfunkanlage 69A",
+                    "weight": 100
+                },
+                "rapid": null,
+                "speed_forward": 43,
+                "hull_hp": 1520,
+                "speed_backward": 14,
+                "ammo": [
+                    {
+                        "penetration": [
+                            200,
+                            267,
+                            334
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING_CR",
+                        "damage": [
+                            308,
+                            410,
+                            513
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            240,
+                            320,
+                            400
+                        ],
+                        "stun": null,
+                        "type": "HOLLOW_CHARGE",
+                        "damage": [
+                            308,
+                            410,
+                            513
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            41,
+                            55,
+                            69
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            383,
+                            510,
+                            638
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": [
+                65043
+            ]
+        },
+        "70689": {
+            "is_wheeled": false,
+            "radios": [
+                28967
+            ],
+            "is_premium": true,
+            "tag": "A186_XM94_Shadow",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/usa-A186_XM94_Shadow.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/usa-A186_XM94_Shadow.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/usa-A186_XM94_Shadow.png"
+            },
+            "tank_id": 70689,
+            "suspensions": [
+                68386
+            ],
+            "provisions": [
+                5378811,
+                47099,
+                5631995,
+                28155,
+                52987,
+                25851,
+                26363,
+                26619,
+                26875,
+                27131,
+                27387,
+                27643,
+                27899,
+                11771,
+                28411,
+                12283,
+                28923,
+                17147,
+                12795,
+                29435,
+                29691,
+                29947,
+                29179,
+                30203,
+                14331,
+                48891,
+                26107,
+                5634299,
+                14843,
+                5631739,
+                15355,
+                52475,
+                251,
+                46075,
+                507,
+                16891,
+                763,
+                5377019,
+                1019,
+                230651,
+                1531,
+                5377275,
+                5376507,
+                51963,
+                52219,
+                5631483,
+                52731,
+                28667,
+                5377787,
+                5378043,
+                1275,
+                5378299,
+                5377531,
+                5378555,
+                28665,
+                23289,
+                39161,
+                39929,
+                29433,
+                40185,
+                40441,
+                40697,
+                13305,
+                40953,
+                41209,
+                41465,
+                25593,
+                25849,
+                29945,
+                26361,
+                27129,
+                27385,
+                30201,
+                27641,
+                11513,
+                23801,
+                11769,
+                12025,
+                24313,
+                12281,
+                30457,
+                12537,
+                29177,
+                13049,
+                29689,
+                13561,
+                30713,
+                13817,
+                11257,
+                14073,
+                14329,
+                14585,
+                39673,
+                14841,
+                30969,
+                15097,
+                15353,
+                27897,
+                16121,
+                31225,
+                16633,
+                24825,
+                28153,
+                31481,
+                28409,
+                18681,
+                31737,
+                22009,
+                19193,
+                19705,
+                20729,
+                20985,
+                28921,
+                39417,
+                38905,
+                38649,
+                22521,
+                17913
+            ],
+            "engines": [
+                48933
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ",
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "gunner": "พลปืน"
+                    },
+                    "member_id": "gunner"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ"
+                    },
+                    "member_id": "driver"
+                },
+                {
+                    "roles": {
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "loader"
+                }
+            ],
+            "type": "mediumTank",
+            "guns": [
+                86308
+            ],
+            "multination": null,
+            "description": "一个采用传统布局的坦克计划。该坦克拟配备用于防御的遥控机枪站，以及用于测距的OPTAR系统。车长席计划配备试验型全向观察系统。相关研发工作在蓝图阶段终止。",
+            "short_name": "Shadow",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "68386": {
+                    "name": "XM94 Shadow",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 30000,
+                    "module_id": 68386,
+                    "type": "vehicleChassis"
+                },
+                "61987": {
+                    "name": "XM94 Shadow",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 30000,
+                    "module_id": 61987,
+                    "type": "vehicleTurret"
+                },
+                "86308": {
+                    "name": "103 mm Gun T63 (XM94)",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 100000,
+                    "module_id": 86308,
+                    "type": "vehicleGun"
+                },
+                "48933": {
+                    "name": "Continental AV-1790-3 (XM94)",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 60000,
+                    "module_id": 48933,
+                    "type": "vehicleEngine"
+                },
+                "28967": {
+                    "name": "AN/GRC-6 (XM94)",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 30000,
+                    "module_id": 28967,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "usa",
+            "tier": 8,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "XM94 Shadow",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "Continental AV-1790-3 (XM94)",
+                    "power": 890,
+                    "weight": 1060,
+                    "tag": "Continental_AV_1790_3_XM94_Shadow",
+                    "fire_chance": 0.2,
+                    "tier": 8
+                },
+                "siege": null,
+                "max_ammo": 52,
+                "suspension": {
+                    "name": "XM94 Shadow",
+                    "weight": 11000,
+                    "load_limit": 0,
+                    "tag": "Chassis_A186_XM94_Shadow",
+                    "traverse_speed": 48,
+                    "tier": 8,
+                    "steering_lock_angle": 0
+                },
+                "weight": 44000,
+                "armor": {
+                    "turret": {
+                        "front": 140,
+                        "sides": 64,
+                        "rear": 38
+                    },
+                    "hull": {
+                        "front": 114,
+                        "sides": 57,
+                        "rear": 25
+                    }
+                },
+                "hp": 1300,
+                "modules": {
+                    "gun_id": 86308,
+                    "suspension_id": 68386,
+                    "turret_id": 61987,
+                    "radio_id": 28967,
+                    "engine_id": 48933
+                },
+                "gun": {
+                    "move_down_arc": 8,
+                    "caliber": 103,
+                    "name": "103 mm Gun T63 (XM94)",
+                    "weight": 2400,
+                    "move_up_arc": 20,
+                    "fire_rate": 6.67,
+                    "dispersion": 0.36,
+                    "tag": "_103mm_Gun_T63_XM94_Shadow",
+                    "traverse_speed": 35,
+                    "reload_time": 9.0,
+                    "tier": 8,
+                    "aim_time": 2.0
+                },
+                "turret": {
+                    "name": "XM94 Shadow",
+                    "weight": 8800,
+                    "view_range": 400,
+                    "hp": 260,
+                    "tag": "Turret_1_A186_XM94_Shadow",
+                    "traverse_speed": 43,
+                    "traverse_right_arc": 180,
+                    "tier": 8,
+                    "traverse_left_arc": 180
+                },
+                "hull_weight": 20365,
+                "radio": {
+                    "tier": 8,
+                    "signal_range": 570,
+                    "tag": "AN_GRC_6_XM94_Shadow",
+                    "name": "AN/GRC-6 (XM94)",
+                    "weight": 100
+                },
+                "rapid": null,
+                "speed_forward": 50,
+                "hull_hp": 1040,
+                "speed_backward": 20,
+                "ammo": [
+                    {
+                        "penetration": [
+                            170,
+                            226,
+                            283
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING_CR",
+                        "damage": [
+                            233,
+                            310,
+                            388
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            210,
+                            280,
+                            350
+                        ],
+                        "stun": null,
+                        "type": "HOLLOW_CHARGE",
+                        "damage": [
+                            233,
+                            310,
+                            388
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            40,
+                            53,
+                            66
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            308,
+                            410,
+                            513
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": [
+                61987
+            ]
+        },
+        "65617": {
+            "is_wheeled": false,
+            "radios": [
+                19031
+            ],
+            "is_premium": true,
+            "tag": "GB159_FV4602_Victorious",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/uk-GB159_FV4602_Victorious.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/uk-GB159_FV4602_Victorious.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/uk-GB159_FV4602_Victorious.png"
+            },
+            "tank_id": 65617,
+            "suspensions": [
+                53586
+            ],
+            "provisions": [
+                5631995,
+                28155,
+                26107,
+                26363,
+                26619,
+                26875,
+                27131,
+                27643,
+                230651,
+                27899,
+                11771,
+                28411,
+                12283,
+                28923,
+                17147,
+                12795,
+                29435,
+                29691,
+                29947,
+                29179,
+                30203,
+                47099,
+                48891,
+                5634299,
+                14843,
+                15355,
+                52475,
+                251,
+                46075,
+                507,
+                16891,
+                763,
+                1019,
+                1275,
+                1531,
+                51963,
+                52219,
+                14331,
+                5631483,
+                52731,
+                28667,
+                52987,
+                4603,
+                27387,
+                5631739,
+                23289,
+                39161,
+                39929,
+                29433,
+                40185,
+                40441,
+                40697,
+                13305,
+                40953,
+                41209,
+                41465,
+                25593,
+                29945,
+                26361,
+                27129,
+                27385,
+                30201,
+                27641,
+                27897,
+                11769,
+                12025,
+                12281,
+                30457,
+                12537,
+                29177,
+                24057,
+                13049,
+                29689,
+                13561,
+                30713,
+                13817,
+                11257,
+                14073,
+                14329,
+                14585,
+                39673,
+                14841,
+                30969,
+                15097,
+                11513,
+                16121,
+                31225,
+                24825,
+                16889,
+                28153,
+                31481,
+                15353,
+                28409,
+                18681,
+                31737,
+                22009,
+                19193,
+                28665,
+                19961,
+                20729,
+                28921,
+                21241,
+                39417,
+                38905,
+                38649,
+                22521,
+                17913
+            ],
+            "engines": [
+                40021
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ",
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "gunner": "พลปืน",
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "gunner"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ"
+                    },
+                    "member_id": "driver"
+                }
+            ],
+            "type": "heavyTank",
+            "guns": [
+                41556
+            ],
+            "multination": null,
+            "description": "20世纪70年代末，Y系利兰公司提出了自己的未来坦克方案，以取代\"酋长\"坦克。该方案主要侧重于机动性和火力；然而，由于坦克设计过于复杂且造价高昂，军方最终未采纳该方案，转而选择了后来的\"挑战者\"坦克。",
+            "short_name": "Victorious",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "53586": {
+                    "name": "Victorious",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 80000,
+                    "module_id": 53586,
+                    "type": "vehicleChassis"
+                },
+                "49235": {
+                    "name": "Victorious",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 80000,
+                    "module_id": 49235,
+                    "type": "vehicleTurret"
+                },
+                "41556": {
+                    "name": "140 mm L33A1",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 300000,
+                    "module_id": 41556,
+                    "type": "vehicleGun"
+                },
+                "40021": {
+                    "name": "Parson's Turbine No. 2985",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 120000,
+                    "module_id": 40021,
+                    "type": "vehicleEngine"
+                },
+                "19031": {
+                    "name": "SR C42V",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 55000,
+                    "module_id": 19031,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "uk",
+            "tier": 10,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "FV4602 Victorious",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "Parson's Turbine No. 2985",
+                    "power": 860,
+                    "weight": 1050,
+                    "tag": "Parson_s_Turbine_No_2985",
+                    "fire_chance": 0.2,
+                    "tier": 10
+                },
+                "siege": null,
+                "max_ammo": 37,
+                "suspension": {
+                    "name": "Victorious",
+                    "weight": 14250,
+                    "load_limit": 0,
+                    "tag": "Chassis_GB159_FV4602_Victorious",
+                    "traverse_speed": 28,
+                    "tier": 10,
+                    "steering_lock_angle": 0
+                },
+                "weight": 57000,
+                "armor": {
+                    "turret": {
+                        "front": 159,
+                        "sides": 127,
+                        "rear": 70
+                    },
+                    "hull": {
+                        "front": 89,
+                        "sides": 83,
+                        "rear": 45
+                    }
+                },
+                "hp": 2300,
+                "modules": {
+                    "gun_id": 41556,
+                    "suspension_id": 53586,
+                    "turret_id": 49235,
+                    "radio_id": 19031,
+                    "engine_id": 40021
+                },
+                "gun": {
+                    "move_down_arc": 10,
+                    "caliber": 140,
+                    "name": "140 mm L33A1",
+                    "weight": 3000,
+                    "move_up_arc": 20,
+                    "fire_rate": 3.53,
+                    "dispersion": 0.38,
+                    "tag": "_140_mm_L33A1",
+                    "traverse_speed": 24,
+                    "reload_time": 17.0,
+                    "tier": 10,
+                    "aim_time": 2.5
+                },
+                "turret": {
+                    "name": "Victorious",
+                    "weight": 11400,
+                    "view_range": 400,
+                    "hp": 460,
+                    "tag": "Turret_1_GB159_FV4602_Victorious",
+                    "traverse_speed": 30,
+                    "traverse_right_arc": 180,
+                    "tier": 10,
+                    "traverse_left_arc": 180
+                },
+                "hull_weight": 26950,
+                "radio": {
+                    "tier": 10,
+                    "signal_range": 750,
+                    "tag": "SR_C42V",
+                    "name": "SR C42V",
+                    "weight": 50
+                },
+                "rapid": null,
+                "speed_forward": 37,
+                "hull_hp": 1840,
+                "speed_backward": 16,
+                "ammo": [
+                    {
+                        "penetration": [
+                            195,
+                            260,
+                            325
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING",
+                        "damage": [
+                            465,
+                            620,
+                            775
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            235,
+                            313,
+                            391
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING_CR",
+                        "damage": [
+                            465,
+                            620,
+                            775
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            53,
+                            70,
+                            88
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            570,
+                            760,
+                            950
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": [
+                49235
+            ]
+        },
+        "69137": {
+            "is_wheeled": false,
+            "radios": [
+                74007
+            ],
+            "is_premium": true,
+            "tag": "G202_PzKpfw_T_34_747_r",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/germany-G202_PzKpfw_T_34_747_r.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/germany-G202_PzKpfw_T_34_747_r.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/germany-G202_PzKpfw_T_34_747_r.png"
+            },
+            "tank_id": 69137,
+            "suspensions": [
+                77586
+            ],
+            "provisions": [
+                5631995,
+                26363,
+                26619,
+                26875,
+                27131,
+                28667,
+                230651,
+                27899,
+                28155,
+                5631739,
+                12283,
+                28923,
+                17147,
+                12795,
+                29435,
+                29691,
+                29947,
+                29179,
+                28411,
+                30203,
+                47099,
+                48891,
+                26107,
+                5634299,
+                14843,
+                15355,
+                52475,
+                251,
+                46075,
+                507,
+                16891,
+                763,
+                1019,
+                1275,
+                1531,
+                2555,
+                51963,
+                52219,
+                14331,
+                5631483,
+                11771,
+                52987,
+                52731,
+                27387,
+                23033,
+                39929,
+                29433,
+                40185,
+                40441,
+                11769,
+                40697,
+                13305,
+                40953,
+                41209,
+                41465,
+                25337,
+                29945,
+                27129,
+                27385,
+                30201,
+                27641,
+                27897,
+                23801,
+                28153,
+                28409,
+                28665,
+                30457,
+                12537,
+                29177,
+                13049,
+                29689,
+                13561,
+                30713,
+                13817,
+                11257,
+                14073,
+                14329,
+                39673,
+                31225,
+                30969,
+                15097,
+                11513,
+                15865,
+                16633,
+                31481,
+                17657,
+                12025,
+                15353,
+                18425,
+                24569,
+                31737,
+                19193,
+                19705,
+                20473,
+                20985,
+                28921,
+                26105,
+                21753,
+                39417
+            ],
+            "engines": [
+                179221
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ",
+                        "gunner": "พลปืน"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ"
+                    },
+                    "member_id": "driver"
+                },
+                {
+                    "roles": {
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "radioman"
+                },
+                {
+                    "roles": {
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "loader"
+                }
+            ],
+            "type": "mediumTank",
+            "guns": [
+                153876
+            ],
+            "multination": null,
+            "description": "1941至1943年间，D系军队在东线缴获了大量T-34坦克。1943年6月30日，陆军总司令部启动了一项计划，旨在对东线缴获的坦克进行标准化和重新分配。具体而言，军方计划集中实施改装工作，使这些坦克符合D系标准。T-34坦克安装了来自III号或IV号坦克的车长塔，以及D系设备、无线电台和其他装置。然而，尽管军方试图统一配置，许多坦克的零部件配置仍不尽相同。",
+            "short_name": "Pz. T 34",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "77586": {
+                    "name": "Pz.Kpfw. T 34 747 (r)",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 10000,
+                    "module_id": 77586,
+                    "type": "vehicleChassis"
+                },
+                "67603": {
+                    "name": "Pz.Kpfw. T 34 747 (r)",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 10000,
+                    "module_id": 67603,
+                    "type": "vehicleTurret"
+                },
+                "153876": {
+                    "name": "7.62 cm KwK 41 L/41.5",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 40000,
+                    "module_id": 153876,
+                    "type": "vehicleGun"
+                },
+                "179221": {
+                    "name": "V-2",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 20000,
+                    "module_id": 179221,
+                    "type": "vehicleEngine"
+                },
+                "74007": {
+                    "name": "FuG 5 (T 34)",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 3500,
+                    "module_id": 74007,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "germany",
+            "tier": 5,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "Pz.Kpfw. T 34 747 (r)",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "V-2",
+                    "power": 550,
+                    "weight": 750,
+                    "tag": "V_2",
+                    "fire_chance": 0.15,
+                    "tier": 5
+                },
+                "siege": null,
+                "max_ammo": 77,
+                "suspension": {
+                    "name": "Pz.Kpfw. T 34 747 (r)",
+                    "weight": 6700,
+                    "load_limit": 0,
+                    "tag": "Chassis_G202_PzKpfw_T_34_747_r",
+                    "traverse_speed": 41,
+                    "tier": 5,
+                    "steering_lock_angle": 0
+                },
+                "weight": 26800,
+                "armor": {
+                    "turret": {
+                        "front": 50,
+                        "sides": 45,
+                        "rear": 45
+                    },
+                    "hull": {
+                        "front": 45,
+                        "sides": 45,
+                        "rear": 40
+                    }
+                },
+                "hp": 640,
+                "modules": {
+                    "gun_id": 153876,
+                    "suspension_id": 77586,
+                    "turret_id": 67603,
+                    "radio_id": 74007,
+                    "engine_id": 179221
+                },
+                "gun": {
+                    "move_down_arc": 6,
+                    "caliber": 76,
+                    "name": "7.62 cm KwK 41 L/41.5",
+                    "weight": 660,
+                    "move_up_arc": 17,
+                    "fire_rate": 10.34,
+                    "dispersion": 0.34,
+                    "tag": "_76_2mm_KwK_L41_5",
+                    "traverse_speed": 39,
+                    "reload_time": 5.8,
+                    "tier": 5,
+                    "aim_time": 2.1
+                },
+                "turret": {
+                    "name": "Pz.Kpfw. T 34 747 (r)",
+                    "weight": 5360,
+                    "view_range": 360,
+                    "hp": 128,
+                    "tag": "Turret_1_G202_PzKpfw_T_34_747_r",
+                    "traverse_speed": 40,
+                    "traverse_right_arc": 180,
+                    "tier": 5,
+                    "traverse_left_arc": 180
+                },
+                "hull_weight": 12980,
+                "radio": {
+                    "tier": 5,
+                    "signal_range": 380,
+                    "tag": "FuG5_T_34",
+                    "name": "FuG 5 (T 34)",
+                    "weight": 100
+                },
+                "rapid": null,
+                "speed_forward": 54,
+                "hull_hp": 512,
+                "speed_backward": 20,
+                "ammo": [
+                    {
+                        "penetration": [
+                            100,
+                            133,
+                            166
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING",
+                        "damage": [
+                            113,
+                            150,
+                            188
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            122,
+                            162,
+                            203
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING_CR",
+                        "damage": [
+                            113,
+                            150,
+                            188
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            29,
+                            39,
+                            49
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            143,
+                            190,
+                            238
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": [
+                67603
+            ]
+        },
+        "69905": {
+            "is_wheeled": false,
+            "radios": [
+                74519
+            ],
+            "is_premium": true,
+            "tag": "G201_Panzerjager_I_mit_7_5_cm",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/germany-G201_Panzerjager_I_mit_7_5_cm.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/germany-G201_Panzerjager_I_mit_7_5_cm.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/germany-G201_Panzerjager_I_mit_7_5_cm.png"
+            },
+            "tank_id": 69905,
+            "suspensions": [
+                78098
+            ],
+            "provisions": [
+                48891,
+                52475,
+                763,
+                16891,
+                1019,
+                15355,
+                29947,
+                5634299,
+                1275,
+                29179,
+                47099,
+                26107,
+                27387,
+                5631995,
+                14331,
+                17147,
+                52987,
+                30203,
+                27899,
+                2555,
+                51963,
+                5631739,
+                14843,
+                52731,
+                52219,
+                251,
+                230651,
+                26363,
+                11771,
+                5631483,
+                1531,
+                28667,
+                28411,
+                29691,
+                12283,
+                28923,
+                28155,
+                46075,
+                29435,
+                507,
+                12795,
+                18937,
+                15097,
+                23545,
+                21497,
+                20217,
+                13305,
+                31225,
+                17401,
+                28665,
+                30457,
+                31737,
+                12537,
+                25081,
+                28921,
+                29433,
+                29689,
+                31481,
+                12025,
+                29945,
+                18169,
+                29177,
+                15353,
+                30713,
+                13049,
+                22777
+            ],
+            "engines": [
+                84501
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ",
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ",
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "driver"
+                },
+                {
+                    "roles": {
+                        "gunner": "พลปืน"
+                    },
+                    "member_id": "gunner"
+                }
+            ],
+            "type": "AT-SPG",
+            "guns": [
+                88852
+            ],
+            "multination": null,
+            "description": "战事末期，D系军队严重缺乏装甲车辆。工业体系几近瘫痪，新坦克的补给数量有限，因此军方不得不利用一切可用的底盘和火炮来制造坦克。其中一种方案便是基于I号坦克 B型而建造。该坦克在对车体进行少量改进后，安装了自行反坦克炮所使用的7.5cm StuK 40炮。据报道，其中一辆曾于1945年春季参与最终战略进攻战役。",
+            "short_name": "Pz.Jäg. I 7,5 cm",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "78098": {
+                    "name": "Pz.Jäg. I 7,5 cm",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 2000,
+                    "module_id": 78098,
+                    "type": "vehicleChassis"
+                },
+                "88852": {
+                    "name": "7,5 cm Stu.K. 40 L/48 B",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 10000,
+                    "module_id": 88852,
+                    "type": "vehicleGun"
+                },
+                "84501": {
+                    "name": "Maybach NL 38TR P",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 5000,
+                    "module_id": 84501,
+                    "type": "vehicleEngine"
+                },
+                "74519": {
+                    "name": "FuG 15",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 600,
+                    "module_id": 74519,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "germany",
+            "tier": 3,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "Panzerjäger I mit 7,5 cm",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "Maybach NL 38TR P",
+                    "power": 100,
+                    "weight": 500,
+                    "tag": "Maybach_NL_38TR_P",
+                    "fire_chance": 0.2,
+                    "tier": 3
+                },
+                "siege": null,
+                "max_ammo": 60,
+                "suspension": {
+                    "name": "Pz.Jäg. I 7,5 cm",
+                    "weight": 1450,
+                    "load_limit": 0,
+                    "tag": "Chassis_G201_Panzerjager_I_mit_7_5_cm",
+                    "traverse_speed": 44,
+                    "tier": 3,
+                    "steering_lock_angle": 0
+                },
+                "weight": 5800,
+                "armor": {
+                    "turret": null,
+                    "hull": {
+                        "front": 13,
+                        "sides": 13,
+                        "rear": 13
+                    }
+                },
+                "hp": 300,
+                "modules": {
+                    "gun_id": 88852,
+                    "suspension_id": 78098,
+                    "turret_id": null,
+                    "radio_id": 74519,
+                    "engine_id": 84501
+                },
+                "gun": {
+                    "move_down_arc": 12,
+                    "caliber": 75,
+                    "name": "7,5 cm Stu.K. 40 L/48 B",
+                    "weight": 1000,
+                    "move_up_arc": 11,
+                    "fire_rate": 10.71,
+                    "dispersion": 0.37,
+                    "tag": "_7_5_cm_Stu_K_40_L_48_B",
+                    "traverse_speed": 41,
+                    "reload_time": 5.6,
+                    "tier": 3,
+                    "aim_time": 2.6
+                },
+                "turret": {
+                    "name": "Pz.Jäg. I 7,5 cm",
+                    "weight": 100,
+                    "view_range": 310,
+                    "hp": 60,
+                    "tag": "Turret_1_G201_Panzerjager_I_mit_7_5_cm",
+                    "traverse_speed": null,
+                    "traverse_right_arc": 10,
+                    "tier": 3,
+                    "traverse_left_arc": 10
+                },
+                "hull_weight": 2400,
+                "radio": {
+                    "tier": 3,
+                    "signal_range": 310,
+                    "tag": "FuG15",
+                    "name": "FuG 15",
+                    "weight": 100
+                },
+                "rapid": null,
+                "speed_forward": 40,
+                "hull_hp": 240,
+                "speed_backward": 15,
+                "ammo": [
+                    {
+                        "penetration": [
+                            86,
+                            115,
+                            144
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING",
+                        "damage": [
+                            86,
+                            115,
+                            144
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            104,
+                            139,
+                            174
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING_CR",
+                        "damage": [
+                            86,
+                            115,
+                            144
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            29,
+                            38,
+                            48
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            124,
+                            165,
+                            206
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": []
+        },
+        "55185": {
+            "is_wheeled": false,
+            "radios": [
+                9367
+            ],
+            "is_premium": true,
+            "tag": "Pl44_Kolczatka",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/poland-Pl44_Kolczatka.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/poland-Pl44_Kolczatka.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/poland-Pl44_Kolczatka.png"
+            },
+            "tank_id": 55185,
+            "suspensions": [
+                16530
+            ],
+            "provisions": [
+                5378811,
+                47099,
+                5631995,
+                52987,
+                26107,
+                26363,
+                26619,
+                27131,
+                230651,
+                27899,
+                28155,
+                5631739,
+                12283,
+                28923,
+                17147,
+                12795,
+                29435,
+                29691,
+                29947,
+                29179,
+                28411,
+                30203,
+                14331,
+                48891,
+                5634299,
+                14843,
+                15355,
+                5631483,
+                52475,
+                16379,
+                251,
+                46075,
+                507,
+                16891,
+                763,
+                5377019,
+                1019,
+                1275,
+                1531,
+                5377275,
+                5376507,
+                51963,
+                52219,
+                52731,
+                11771,
+                28667,
+                5377787,
+                5378043,
+                5378299,
+                5377531,
+                27387,
+                5378555,
+                23289,
+                39929,
+                29433,
+                40185,
+                40441,
+                11769,
+                40697,
+                13305,
+                40953,
+                41209,
+                41465,
+                25593,
+                39673,
+                29945,
+                26361,
+                27129,
+                27385,
+                30201,
+                27641,
+                27897,
+                28153,
+                28409,
+                28665,
+                12537,
+                29177,
+                24057,
+                13049,
+                29689,
+                13561,
+                13817,
+                11257,
+                30457,
+                30713,
+                15097,
+                31225,
+                30969,
+                31481,
+                15353,
+                16121,
+                16633,
+                24825,
+                12025,
+                18681,
+                31737,
+                22009,
+                19193,
+                20729,
+                28921,
+                21241,
+                39417,
+                17913
+            ],
+            "engines": [
+                16533
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ",
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "gunner": "พลปืน"
+                    },
+                    "member_id": "gunner"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ"
+                    },
+                    "member_id": "driver"
+                },
+                {
+                    "roles": {
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "loader"
+                }
+            ],
+            "type": "AT-SPG",
+            "guns": [
+                17812
+            ],
+            "multination": null,
+            "description": "20世纪70年代初，B系开始研发\"棘刺\"试验型自行反坦克炮，相比更沉重的载具，该坦克注重高机动性和低成本。开放式战斗室和4名乘员不仅简化了结构，还减轻了重量。配备激光测距仪和夜视仪的火控系统原本将成为关键特色。设计人员还计划使用瓦贝迪机械厂的通用底盘，配备橡胶履带板，使坦克能够高速行驶并使用公共道路。由于资金限制，以及对条约组织内部合作的依赖，加上军方将研发重点转向反坦克导弹，该计划于20世纪70年代后半期在蓝图阶段被终止。",
+            "short_name": "Kolczatka",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "16530": {
+                    "name": "Kolczatka",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 60000,
+                    "module_id": 16530,
+                    "type": "vehicleChassis"
+                },
+                "14995": {
+                    "name": "Kolczatka",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 60000,
+                    "module_id": 14995,
+                    "type": "vehicleTurret"
+                },
+                "17812": {
+                    "name": "140 mm armata wz. 65",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 200000,
+                    "module_id": 17812,
+                    "type": "vehicleGun"
+                },
+                "16533": {
+                    "name": "UTD-20-FM",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 90000,
+                    "module_id": 16533,
+                    "type": "vehicleEngine"
+                },
+                "9367": {
+                    "name": "RM-31T",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 40000,
+                    "module_id": 9367,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "poland",
+            "tier": 9,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "Kolczatka",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "UTD-20-FM",
+                    "power": 460,
+                    "weight": 500,
+                    "tag": "UTD_20_FM",
+                    "fire_chance": 0.15,
+                    "tier": 9
+                },
+                "siege": null,
+                "max_ammo": 30,
+                "suspension": {
+                    "name": "Kolczatka",
+                    "weight": 6750,
+                    "load_limit": 0,
+                    "tag": "Chassis_Pl44_Kolczatka",
+                    "traverse_speed": 35,
+                    "tier": 9,
+                    "steering_lock_angle": 0
+                },
+                "weight": 27000,
+                "armor": {
+                    "turret": {
+                        "front": 25,
+                        "sides": 15,
+                        "rear": 15
+                    },
+                    "hull": {
+                        "front": 25,
+                        "sides": 15,
+                        "rear": 15
+                    }
+                },
+                "hp": 1600,
+                "modules": {
+                    "gun_id": 17812,
+                    "suspension_id": 16530,
+                    "turret_id": 14995,
+                    "radio_id": 9367,
+                    "engine_id": 16533
+                },
+                "gun": {
+                    "move_down_arc": 10,
+                    "caliber": 140,
+                    "name": "140 mm armata wz. 65",
+                    "weight": 1500,
+                    "move_up_arc": 20,
+                    "fire_rate": 3.9,
+                    "dispersion": 0.33,
+                    "tag": "_140mm_armata_wz_65",
+                    "traverse_speed": 24,
+                    "reload_time": 15.4,
+                    "tier": 9,
+                    "aim_time": 2.3
+                },
+                "turret": {
+                    "name": "Kolczatka",
+                    "weight": 5400,
+                    "view_range": 370,
+                    "hp": 320,
+                    "tag": "Turret_1_Pl44_Kolczatka",
+                    "traverse_speed": 20,
+                    "traverse_right_arc": 180,
+                    "tier": 9,
+                    "traverse_left_arc": 180
+                },
+                "hull_weight": 12450,
+                "radio": {
+                    "tier": 9,
+                    "signal_range": 670,
+                    "tag": "RM_31T",
+                    "name": "RM-31T",
+                    "weight": 100
+                },
+                "rapid": null,
+                "speed_forward": 50,
+                "hull_hp": 1280,
+                "speed_backward": 19,
+                "ammo": [
+                    {
+                        "penetration": [
+                            197,
+                            262,
+                            328
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING_CR",
+                        "damage": [
+                            450,
+                            600,
+                            750
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            248,
+                            330,
+                            413
+                        ],
+                        "stun": null,
+                        "type": "HOLLOW_CHARGE",
+                        "damage": [
+                            450,
+                            600,
+                            750
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            53,
+                            70,
+                            88
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            563,
+                            750,
+                            938
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": [
+                14995
+            ]
+        },
+        "70209": {
+            "is_wheeled": false,
+            "radios": [
+                19015
+            ],
+            "is_premium": true,
+            "tag": "F147_AMX29_Belier",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/france-F147_AMX29_Belier.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/france-F147_AMX29_Belier.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/france-F147_AMX29_Belier.png"
+            },
+            "tank_id": 70209,
+            "suspensions": [
+                51010
+            ],
+            "provisions": [
+                5631995,
+                26107,
+                26363,
+                26619,
+                26875,
+                27387,
+                27643,
+                230651,
+                27899,
+                28155,
+                5631739,
+                28923,
+                17147,
+                12795,
+                29435,
+                29691,
+                29947,
+                29179,
+                28411,
+                30203,
+                47099,
+                48891,
+                5634299,
+                14843,
+                15355,
+                5631483,
+                52475,
+                251,
+                46075,
+                507,
+                16891,
+                763,
+                1019,
+                12283,
+                1275,
+                1531,
+                51963,
+                52219,
+                14331,
+                3579,
+                11771,
+                28667,
+                52987,
+                52731,
+                28665,
+                23289,
+                39161,
+                39929,
+                29433,
+                23801,
+                40441,
+                40697,
+                13305,
+                40953,
+                41209,
+                41465,
+                25593,
+                25849,
+                26361,
+                27129,
+                27385,
+                27641,
+                11513,
+                28153,
+                28409,
+                12281,
+                30457,
+                12537,
+                29177,
+                13049,
+                29689,
+                29945,
+                30713,
+                30201,
+                11257,
+                14073,
+                24313,
+                14329,
+                14585,
+                39673,
+                14841,
+                30969,
+                15097,
+                15353,
+                27897,
+                16121,
+                31225,
+                16633,
+                24825,
+                31481,
+                12025,
+                40185,
+                18681,
+                31737,
+                22009,
+                19193,
+                19705,
+                20729,
+                28921,
+                39417,
+                38905,
+                38649,
+                22521,
+                17913
+            ],
+            "engines": [
+                36933
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ",
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "gunner": "พลปืน",
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "gunner"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ"
+                    },
+                    "member_id": "driver"
+                }
+            ],
+            "type": "mediumTank",
+            "guns": [
+                35908
+            ],
+            "multination": null,
+            "description": "1963年，AMX公司接到任务，要求研发一辆机动性媲美查狄伦 25t、武器更强劲的紧凑型中型坦克。该坦克被命名为AMX 29 \"攻城槌\"。其主要特点是一门配备自动装填系统的127mm CN-127-F1线膛炮。它计划配备3名乘员。测试证实了其高机动性和强劲火力；但也暴露了严重的缺陷: 火炮后坐力过大、载弹量有限、成本高昂，以及自动装填系统过于复杂。最终，该计划于1969年被终止。",
+            "short_name": "Bélier",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "51010": {
+                    "name": "AMX 29 Bélier",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 80000,
+                    "module_id": 51010,
+                    "type": "vehicleChassis"
+                },
+                "44355": {
+                    "name": "AMX 29 Bélier",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 80000,
+                    "module_id": 44355,
+                    "type": "vehicleTurret"
+                },
+                "35908": {
+                    "name": "127 mm CN-127-F1",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 300000,
+                    "module_id": 35908,
+                    "type": "vehicleGun"
+                },
+                "36933": {
+                    "name": "Moteur E.P.C. version S6",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 120000,
+                    "module_id": 36933,
+                    "type": "vehicleEngine"
+                },
+                "19015": {
+                    "name": "TRVP-13-B",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 55000,
+                    "module_id": 19015,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "france",
+            "tier": 10,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "AMX 29 Bélier",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "Moteur E.P.C. version S6",
+                    "power": 1000,
+                    "weight": 750,
+                    "tag": "Moteur_E_P_C_version_S6",
+                    "fire_chance": 0.15,
+                    "tier": 10
+                },
+                "siege": null,
+                "max_ammo": 36,
+                "suspension": {
+                    "name": "AMX 29 Bélier",
+                    "weight": 8000,
+                    "load_limit": 0,
+                    "tag": "Chassis_F147_AMX29_Belier",
+                    "traverse_speed": 45,
+                    "tier": 10,
+                    "steering_lock_angle": 0
+                },
+                "weight": 32025,
+                "armor": {
+                    "turret": {
+                        "front": 60,
+                        "sides": 50,
+                        "rear": 30
+                    },
+                    "hull": {
+                        "front": 40,
+                        "sides": 30,
+                        "rear": 25
+                    }
+                },
+                "hp": 1700,
+                "modules": {
+                    "gun_id": 35908,
+                    "suspension_id": 51010,
+                    "turret_id": 44355,
+                    "radio_id": 19015,
+                    "engine_id": 36933
+                },
+                "gun": {
+                    "move_down_arc": 6,
+                    "caliber": 127,
+                    "name": "127 mm CN-127-F1",
+                    "weight": 1500,
+                    "move_up_arc": 12,
+                    "fire_rate": 4.29,
+                    "dispersion": 0.34,
+                    "tag": "_127_mm_CN_127_F1",
+                    "traverse_speed": 20,
+                    "reload_time": 14.0,
+                    "tier": 10,
+                    "aim_time": 2.5
+                },
+                "turret": {
+                    "name": "AMX 29 Bélier",
+                    "weight": 6400,
+                    "view_range": 390,
+                    "hp": 340,
+                    "tag": "Turret_1_F147_AMX29_Belier",
+                    "traverse_speed": 45,
+                    "traverse_right_arc": 180,
+                    "tier": 10,
+                    "traverse_left_arc": 180
+                },
+                "hull_weight": 14995,
+                "radio": {
+                    "tier": 10,
+                    "signal_range": 750,
+                    "tag": "TRVP_13_B",
+                    "name": "TRVP-13-B",
+                    "weight": 80
+                },
+                "rapid": null,
+                "speed_forward": 65,
+                "hull_hp": 1360,
+                "speed_backward": 23,
+                "ammo": [
+                    {
+                        "penetration": [
+                            200,
+                            267,
+                            334
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING_CR",
+                        "damage": [
+                            368,
+                            490,
+                            613
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            240,
+                            320,
+                            400
+                        ],
+                        "stun": null,
+                        "type": "HOLLOW_CHARGE",
+                        "damage": [
+                            368,
+                            490,
+                            613
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            47,
+                            63,
+                            79
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            480,
+                            640,
+                            800
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": [
+                44355
+            ]
+        },
+        "71169": {
+            "is_wheeled": false,
+            "radios": [
+                63239
+            ],
+            "is_premium": true,
+            "tag": "R241_T_26_76",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/ussr-R241_T_26_76.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/ussr-R241_T_26_76.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/ussr-R241_T_26_76.png"
+            },
+            "tank_id": 71169,
+            "suspensions": [
+                82946
+            ],
+            "provisions": [
+                48891,
+                52475,
+                763,
+                16891,
+                1019,
+                15355,
+                29947,
+                5634299,
+                1275,
+                47099,
+                26107,
+                27387,
+                5631995,
+                26875,
+                14331,
+                17147,
+                52987,
+                30203,
+                27899,
+                52219,
+                14843,
+                51963,
+                5631739,
+                52731,
+                3067,
+                26363,
+                251,
+                230651,
+                29179,
+                11771,
+                5631483,
+                1531,
+                28667,
+                28411,
+                29691,
+                12283,
+                28923,
+                28155,
+                46075,
+                29435,
+                507,
+                12795,
+                18937,
+                31225,
+                15097,
+                23545,
+                20217,
+                21497,
+                18169,
+                12025,
+                17401,
+                28665,
+                30457,
+                31737,
+                12537,
+                29689,
+                25081,
+                28921,
+                29433,
+                13305,
+                31481,
+                13049,
+                29945,
+                30713,
+                14073,
+                29177,
+                15353,
+                19449,
+                14329,
+                11513,
+                22777
+            ],
+            "engines": [
+                74501
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ",
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ"
+                    },
+                    "member_id": "driver"
+                },
+                {
+                    "roles": {
+                        "gunner": "พลปืน",
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "gunner"
+                }
+            ],
+            "type": "lightTank",
+            "guns": [
+                74244
+            ],
+            "multination": null,
+            "description": "1933年，基洛夫试验机械制造厂设计局基于量产型T-26研发了T-26A炮兵支援坦克(T-26-4)。同年9月进行了原型车测试。1933至1935年间，一共生产了5辆试验型坦克。之后，T-26-4的改进型炮塔被用于量产型BT-7A坦克。",
+            "short_name": "T-26A",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "82946": {
+                    "name": "T-26A",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 2000,
+                    "module_id": 82946,
+                    "type": "vehicleChassis"
+                },
+                "73987": {
+                    "name": "T-26A",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 2000,
+                    "module_id": 73987,
+                    "type": "vehicleTurret"
+                },
+                "74244": {
+                    "name": "76 mm KT-28B",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 10000,
+                    "module_id": 74244,
+                    "type": "vehicleGun"
+                },
+                "74501": {
+                    "name": "T-26A",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 5000,
+                    "module_id": 74501,
+                    "type": "vehicleEngine"
+                },
+                "63239": {
+                    "name": "71-TK-1A",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 600,
+                    "module_id": 63239,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "ussr",
+            "tier": 3,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "T-26A",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "T-26A",
+                    "power": 150,
+                    "weight": 545,
+                    "tag": "T_26A",
+                    "fire_chance": 0.2,
+                    "tier": 3
+                },
+                "siege": null,
+                "max_ammo": 70,
+                "suspension": {
+                    "name": "T-26A",
+                    "weight": 1880,
+                    "load_limit": 0,
+                    "tag": "Chassis_R241_T_26_76",
+                    "traverse_speed": 52,
+                    "tier": 3,
+                    "steering_lock_angle": 0
+                },
+                "weight": 9700,
+                "armor": {
+                    "turret": {
+                        "front": 15,
+                        "sides": 15,
+                        "rear": 15
+                    },
+                    "hull": {
+                        "front": 15,
+                        "sides": 15,
+                        "rear": 15
+                    }
+                },
+                "hp": 420,
+                "modules": {
+                    "gun_id": 74244,
+                    "suspension_id": 82946,
+                    "turret_id": 73987,
+                    "radio_id": 63239,
+                    "engine_id": 74501
+                },
+                "gun": {
+                    "move_down_arc": 5,
+                    "caliber": 76,
+                    "name": "76 mm KT-28B",
+                    "weight": 540,
+                    "move_up_arc": 25,
+                    "fire_rate": 13.64,
+                    "dispersion": 0.5,
+                    "tag": "_76mm_KT_28B",
+                    "traverse_speed": 44,
+                    "reload_time": 4.4,
+                    "tier": 3,
+                    "aim_time": 2.0
+                },
+                "turret": {
+                    "name": "T-26A",
+                    "weight": 2000,
+                    "view_range": 330,
+                    "hp": 84,
+                    "tag": "Turret_1_R241_T_26_76",
+                    "traverse_speed": 46,
+                    "traverse_right_arc": 180,
+                    "tier": 3,
+                    "traverse_left_arc": 180
+                },
+                "hull_weight": 4435,
+                "radio": {
+                    "tier": 3,
+                    "signal_range": 310,
+                    "tag": "_71_TK_1A",
+                    "name": "71-TK-1A",
+                    "weight": 50
+                },
+                "rapid": null,
+                "speed_forward": 36,
+                "hull_hp": 336,
+                "speed_backward": 15,
+                "ammo": [
+                    {
+                        "penetration": [
+                            32,
+                            42,
+                            53
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            135,
+                            180,
+                            225
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            45,
+                            60,
+                            75
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING",
+                        "damage": [
+                            83,
+                            110,
+                            138
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": [
+                73987
+            ]
+        },
+        "66129": {
+            "is_wheeled": false,
+            "radios": [
+                19287
+            ],
+            "is_premium": true,
+            "tag": "GB160_A20",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/uk-GB160_A20.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/uk-GB160_A20.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/uk-GB160_A20.png"
+            },
+            "tank_id": 66129,
+            "suspensions": [
+                53842
+            ],
+            "provisions": [
+                4603,
+                48891,
+                52475,
+                763,
+                16891,
+                1019,
+                15355,
+                29947,
+                5634299,
+                1275,
+                47099,
+                26107,
+                27387,
+                5631995,
+                26875,
+                14331,
+                17147,
+                52987,
+                30203,
+                27899,
+                14843,
+                51963,
+                5631739,
+                52731,
+                52219,
+                26363,
+                251,
+                230651,
+                29179,
+                11771,
+                5631483,
+                1531,
+                28667,
+                28411,
+                29691,
+                12283,
+                28923,
+                28155,
+                46075,
+                29435,
+                507,
+                12795,
+                18937,
+                31225,
+                15097,
+                23545,
+                20217,
+                21497,
+                18169,
+                12025,
+                17401,
+                28665,
+                30457,
+                31737,
+                12537,
+                29689,
+                25081,
+                28921,
+                29433,
+                13305,
+                31481,
+                13049,
+                29945,
+                30713,
+                14073,
+                29177,
+                15353,
+                19449,
+                14329,
+                11513,
+                22777
+            ],
+            "engines": [
+                40277
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "gunner": "พลปืน"
+                    },
+                    "member_id": "gunner"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ"
+                    },
+                    "member_id": "driver"
+                },
+                {
+                    "roles": {
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "radioman"
+                },
+                {
+                    "roles": {
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "loader"
+                }
+            ],
+            "type": "heavyTank",
+            "guns": [
+                41812
+            ],
+            "multination": null,
+            "description": "战事开始时，Y系总参谋部便开始研发用于西线战场的A20重型步兵坦克。预计战事将呈现如同上一次大战那样的阵地战形态，因此，这辆厚甲坦克采用了加长车体，尾部带有“尾巴”以帮助它跨越壕沟和弹坑。炮塔和车体均配备了武器。原计划最早于1940年将该坦克投入量产；然而，F系的迅速溃败表明，未来战斗的机动化程度将远超预期。因此，A20的量产计划被取消，已制造的原型车也未安装可运作的炮塔，而该计划本身则成为了研发A22\"丘吉尔\"的基础。",
+            "short_name": "A20",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "53842": {
+                    "name": "A20",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 5000,
+                    "module_id": 53842,
+                    "type": "vehicleChassis"
+                },
+                "49491": {
+                    "name": "A20",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 5000,
+                    "module_id": 49491,
+                    "type": "vehicleTurret"
+                },
+                "41812": {
+                    "name": "QF 2-pdr Mk. X (A20)",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 20000,
+                    "module_id": 41812,
+                    "type": "vehicleGun"
+                },
+                "40277": {
+                    "name": "Meadows D.A.V (A20)",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 10000,
+                    "module_id": 40277,
+                    "type": "vehicleEngine"
+                },
+                "19287": {
+                    "name": "WS No. 19 Mk. II (A20)",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 2000,
+                    "module_id": 19287,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "uk",
+            "tier": 4,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "A20",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "Meadows D.A.V (A20)",
+                    "power": 300,
+                    "weight": 725,
+                    "tag": "Meadows_D_A_V_A20",
+                    "fire_chance": 0.2,
+                    "tier": 4
+                },
+                "siege": null,
+                "max_ammo": 265,
+                "suspension": {
+                    "name": "A20",
+                    "weight": 9375,
+                    "load_limit": 0,
+                    "tag": "Chassis_GB160_A20",
+                    "traverse_speed": 34,
+                    "tier": 4,
+                    "steering_lock_angle": 0
+                },
+                "weight": 37500,
+                "armor": {
+                    "turret": {
+                        "front": 95,
+                        "sides": 57,
+                        "rear": 38
+                    },
+                    "hull": {
+                        "front": 89,
+                        "sides": 51,
+                        "rear": 19
+                    }
+                },
+                "hp": 700,
+                "modules": {
+                    "gun_id": 41812,
+                    "suspension_id": 53842,
+                    "turret_id": 49491,
+                    "radio_id": 19287,
+                    "engine_id": 40277
+                },
+                "gun": {
+                    "move_down_arc": 11,
+                    "caliber": 40,
+                    "name": "QF 2-pdr Mk. X (A20)",
+                    "weight": 200,
+                    "move_up_arc": 20,
+                    "fire_rate": 28.57,
+                    "dispersion": 0.38,
+                    "tag": "_40mm_QF_2_pdr_Mk_X_A20",
+                    "traverse_speed": 44,
+                    "reload_time": 2.1,
+                    "tier": 4,
+                    "aim_time": 1.7
+                },
+                "turret": {
+                    "name": "A20",
+                    "weight": 7500,
+                    "view_range": 330,
+                    "hp": 140,
+                    "tag": "Turret_1_GB160_A20",
+                    "traverse_speed": 25,
+                    "traverse_right_arc": 180,
+                    "tier": 4,
+                    "traverse_left_arc": 180
+                },
+                "hull_weight": 19400,
+                "radio": {
+                    "tier": 4,
+                    "signal_range": 340,
+                    "tag": "WS_No_19_Mk_II_A20",
+                    "name": "WS No. 19 Mk. II (A20)",
+                    "weight": 50
+                },
+                "rapid": null,
+                "speed_forward": 24,
+                "hull_hp": 560,
+                "speed_backward": 14,
+                "ammo": [
+                    {
+                        "penetration": [
+                            77,
+                            102,
+                            128
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING",
+                        "damage": [
+                            41,
+                            55,
+                            69
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            114,
+                            152,
+                            190
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING_CR",
+                        "damage": [
+                            41,
+                            55,
+                            69
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            17,
+                            23,
+                            29
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            45,
+                            60,
+                            75
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": [
+                49491
+            ]
+        },
+        "53921": {
+            "is_wheeled": false,
+            "radios": [
+                6311
+            ],
+            "is_premium": true,
+            "tag": "It38_Donnola",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/italy-It38_Donnola.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/italy-It38_Donnola.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/italy-It38_Donnola.png"
+            },
+            "tank_id": 53921,
+            "suspensions": [
+                13730
+            ],
+            "provisions": [
+                48891,
+                5378811,
+                47099,
+                5631995,
+                52987,
+                26363,
+                26619,
+                26875,
+                27387,
+                27643,
+                27899,
+                28155,
+                28411,
+                12283,
+                28923,
+                17147,
+                12795,
+                29435,
+                29691,
+                29947,
+                29179,
+                30203,
+                14331,
+                26107,
+                5634299,
+                14843,
+                5631739,
+                15355,
+                251,
+                5631483,
+                52475,
+                16635,
+                46075,
+                507,
+                16891,
+                763,
+                5377019,
+                1019,
+                230651,
+                1531,
+                5377275,
+                5376507,
+                51963,
+                52219,
+                52731,
+                11771,
+                28667,
+                5377787,
+                5378043,
+                1275,
+                5378299,
+                5377531,
+                5378555,
+                23289,
+                39161,
+                39929,
+                29433,
+                40185,
+                40441,
+                40697,
+                13305,
+                40953,
+                41209,
+                41465,
+                25593,
+                25849,
+                26361,
+                27129,
+                27385,
+                27641,
+                11513,
+                23801,
+                28153,
+                12025,
+                24313,
+                12281,
+                30457,
+                12537,
+                29177,
+                13049,
+                14329,
+                29689,
+                29945,
+                30201,
+                11257,
+                14073,
+                30713,
+                14585,
+                39673,
+                14841,
+                30969,
+                15097,
+                15353,
+                27897,
+                16121,
+                31225,
+                16377,
+                24825,
+                31481,
+                28409,
+                18681,
+                31737,
+                22009,
+                19193,
+                19449,
+                28665,
+                20729,
+                28921,
+                39417,
+                38905,
+                38649,
+                22521,
+                17913
+            ],
+            "engines": [
+                12197
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ",
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "gunner": "พลปืน",
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "gunner"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ"
+                    },
+                    "member_id": "driver"
+                }
+            ],
+            "type": "lightTank",
+            "guns": [
+                13220
+            ],
+            "multination": null,
+            "description": "1975年，I系军方开始研发一辆适用于远征部队的火力支援坦克。设计人员计划将当时先进的60毫米HVGS火炮安装在轻型双人炮塔中。得益于较高的炮口初速，该火炮拥有良好的装甲穿透力。这辆紧凑轻便的坦克适合空运，专为空降部队、海军陆战队和山地步兵团设计。然而，由于其零部件未与其他I系装甲载具统一，该计划在原型车阶段被终止。",
+            "short_name": "Donnola",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "13730": {
+                    "name": "Donnola",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 60000,
+                    "module_id": 13730,
+                    "type": "vehicleChassis"
+                },
+                "12963": {
+                    "name": "Donnola T 60/70 A",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 60000,
+                    "module_id": 12963,
+                    "type": "vehicleTurret"
+                },
+                "13220": {
+                    "name": "60 mm OTO HVGS (Donnola)",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 200000,
+                    "module_id": 13220,
+                    "type": "vehicleGun"
+                },
+                "12197": {
+                    "name": "MTU 8V183 TE-22 (Donnola)",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 90000,
+                    "module_id": 12197,
+                    "type": "vehicleEngine"
+                },
+                "6311": {
+                    "name": "SEM-70 (Donnola)",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 40000,
+                    "module_id": 6311,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "italy",
+            "tier": 9,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "Donnola",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "MTU 8V183 TE-22 (Donnola)",
+                    "power": 750,
+                    "weight": 1800,
+                    "tag": "MTU_8V183_TE_22_Donnola",
+                    "fire_chance": 0.15,
+                    "tier": 9
+                },
+                "siege": null,
+                "max_ammo": 120,
+                "suspension": {
+                    "name": "Donnola",
+                    "weight": 5500,
+                    "load_limit": 0,
+                    "tag": "Chassis_It38_Donnola",
+                    "traverse_speed": 45,
+                    "tier": 9,
+                    "steering_lock_angle": 0
+                },
+                "weight": 22000,
+                "armor": {
+                    "turret": {
+                        "front": 30,
+                        "sides": 25,
+                        "rear": 20
+                    },
+                    "hull": {
+                        "front": 25,
+                        "sides": 25,
+                        "rear": 20
+                    }
+                },
+                "hp": 1500,
+                "modules": {
+                    "gun_id": 13220,
+                    "suspension_id": 13730,
+                    "turret_id": 12963,
+                    "radio_id": 6311,
+                    "engine_id": 12197
+                },
+                "gun": {
+                    "move_down_arc": 10,
+                    "caliber": 60,
+                    "name": "60 mm OTO HVGS (Donnola)",
+                    "weight": 2800,
+                    "move_up_arc": 20,
+                    "fire_rate": 27.27,
+                    "dispersion": 0.37,
+                    "tag": "_60mm_OTO_HVGS_Donnola",
+                    "traverse_speed": 40,
+                    "reload_time": 6.0,
+                    "tier": 9,
+                    "aim_time": 1.7
+                },
+                "turret": {
+                    "name": "Donnola T 60/70 A",
+                    "weight": 4400,
+                    "view_range": 380,
+                    "hp": 300,
+                    "tag": "Turret_1_It38_Donnola",
+                    "traverse_speed": 42,
+                    "traverse_right_arc": 180,
+                    "tier": 9,
+                    "traverse_left_arc": 180
+                },
+                "hull_weight": 7180,
+                "radio": {
+                    "tier": 9,
+                    "signal_range": 670,
+                    "tag": "SEM_70_Donnola",
+                    "name": "SEM-70 (Donnola)",
+                    "weight": 20
+                },
+                "rapid": null,
+                "speed_forward": 70,
+                "hull_hp": 1200,
+                "speed_backward": 20,
+                "ammo": [
+                    {
+                        "penetration": [
+                            167,
+                            223,
+                            279
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING_CR",
+                        "damage": [
+                            75,
+                            100,
+                            125
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            195,
+                            260,
+                            325
+                        ],
+                        "stun": null,
+                        "type": "HOLLOW_CHARGE",
+                        "damage": [
+                            75,
+                            100,
+                            125
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            45,
+                            60,
+                            75
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            113,
+                            150,
+                            188
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": [
+                12963
+            ]
+        },
+        "70673": {
+            "is_wheeled": false,
+            "radios": [
+                74775
+            ],
+            "is_premium": true,
+            "tag": "G205_Jagdpanzer_7_Pfanne",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/germany-G205_Jagdpanzer_7_Pfanne.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/germany-G205_Jagdpanzer_7_Pfanne.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/germany-G205_Jagdpanzer_7_Pfanne.png"
+            },
+            "tank_id": 70673,
+            "suspensions": [
+                179218
+            ],
+            "provisions": [
+                5631995,
+                26363,
+                26619,
+                26875,
+                27131,
+                28667,
+                230651,
+                27899,
+                28155,
+                5631739,
+                12283,
+                28923,
+                17147,
+                12795,
+                29435,
+                29691,
+                29947,
+                29179,
+                28411,
+                30203,
+                47099,
+                48891,
+                26107,
+                5634299,
+                14843,
+                15355,
+                52475,
+                251,
+                46075,
+                507,
+                16891,
+                763,
+                1019,
+                1275,
+                1531,
+                2555,
+                51963,
+                52219,
+                14331,
+                5631483,
+                11771,
+                52987,
+                52731,
+                27387,
+                23033,
+                39929,
+                29433,
+                40185,
+                40441,
+                11769,
+                40697,
+                13305,
+                40953,
+                41209,
+                41465,
+                25337,
+                29945,
+                27129,
+                27385,
+                30201,
+                27641,
+                27897,
+                23801,
+                28153,
+                28409,
+                28665,
+                30457,
+                12537,
+                29177,
+                13049,
+                29689,
+                13561,
+                30713,
+                13817,
+                11257,
+                14073,
+                14329,
+                39673,
+                31225,
+                30969,
+                15097,
+                11513,
+                15865,
+                16633,
+                31481,
+                17657,
+                12025,
+                15353,
+                18425,
+                24569,
+                31737,
+                19193,
+                19705,
+                20473,
+                20985,
+                28921,
+                26105,
+                21753,
+                39417
+            ],
+            "engines": [
+                179733
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ",
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "loader": "พลบรรจุ",
+                        "driver": "พลขับ",
+                        "gunner": "พลปืน"
+                    },
+                    "member_id": "driver"
+                }
+            ],
+            "type": "AT-SPG",
+            "guns": [
+                89108
+            ],
+            "multination": null,
+            "description": "7号坦歼\"平底锅\"计划由D系研发，旨在打造一辆火力强劲、结构紧凑且首发命中率高的自行反坦克炮。该坦克采用了在当时颇为少见的流线型车体设计，理论上能够提高对HEAT和APCR炮弹的防护能力。坦克依靠液气悬挂装置实现垂直瞄准，通过车体旋转完成水平瞄准。尽管这一概念很有前景，但该计划对复杂液压系统的依赖程度过高。随着用途更为全面的主战坦克的发展，该计划最终被终止。",
+            "short_name": "Jg.Pz. 7 Pfanne",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "179218": {
+                    "name": "Jagdpanzer 7 Pfanne",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 20000,
+                    "module_id": 179218,
+                    "type": "vehicleChassis"
+                },
+                "89108": {
+                    "name": "105 mm Rh 105 20 A",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 80000,
+                    "module_id": 89108,
+                    "type": "vehicleGun"
+                },
+                "179733": {
+                    "name": "Deutz BF6M1015CF",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 40000,
+                    "module_id": 179733,
+                    "type": "vehicleEngine"
+                },
+                "74775": {
+                    "name": "SEM 25D",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 20000,
+                    "module_id": 74775,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "germany",
+            "tier": 7,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "Jagdpanzer 7 Pfanne",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "Deutz BF6M1015CF",
+                    "power": 500,
+                    "weight": 750,
+                    "tag": "Deutz_BF6M1015CF",
+                    "fire_chance": 0.15,
+                    "tier": 7
+                },
+                "siege": {
+                    "suspension_traverse_speed": 1,
+                    "move_down_arc": 2,
+                    "switch_on_time": 2.0,
+                    "reload_time": 13.5,
+                    "move_up_arc": 4,
+                    "dispersion": 0.3,
+                    "switch_off_time": 1.5,
+                    "speed_backward": 5,
+                    "aim_time": 1.5
+                },
+                "max_ammo": 40,
+                "suspension": {
+                    "name": "Jagdpanzer 7 Pfanne",
+                    "weight": 7500,
+                    "load_limit": 0,
+                    "tag": "Chassis_G205_Jagdpanzer_7_Pfanne",
+                    "traverse_speed": 40,
+                    "tier": 7,
+                    "steering_lock_angle": 0
+                },
+                "weight": 30000,
+                "armor": {
+                    "turret": null,
+                    "hull": {
+                        "front": 30,
+                        "sides": 30,
+                        "rear": 25
+                    }
+                },
+                "hp": 800,
+                "modules": {
+                    "gun_id": 89108,
+                    "suspension_id": 179218,
+                    "turret_id": null,
+                    "radio_id": 74775,
+                    "engine_id": 179733
+                },
+                "gun": {
+                    "move_down_arc": 0,
+                    "caliber": 105,
+                    "name": "105 mm Rh 105 20 A",
+                    "weight": 1500,
+                    "move_up_arc": 0,
+                    "fire_rate": 4.44,
+                    "dispersion": 0.4,
+                    "tag": "_105_mm_Rh_105_20_A",
+                    "traverse_speed": 22,
+                    "reload_time": 13.5,
+                    "tier": 7,
+                    "aim_time": 3.0
+                },
+                "turret": {
+                    "name": "Jagdpanzer 7 Pfanne",
+                    "weight": 100,
+                    "view_range": 350,
+                    "hp": 160,
+                    "tag": "Turret_1_G205_Jagdpanzer_7_Pfanne",
+                    "traverse_speed": null,
+                    "traverse_right_arc": 3,
+                    "tier": 7,
+                    "traverse_left_arc": 3
+                },
+                "hull_weight": 19775,
+                "radio": {
+                    "tier": 7,
+                    "signal_range": 460,
+                    "tag": "SEM_25D",
+                    "name": "SEM 25D",
+                    "weight": 100
+                },
+                "rapid": null,
+                "speed_forward": 55,
+                "hull_hp": 640,
+                "speed_backward": 20,
+                "ammo": [
+                    {
+                        "penetration": [
+                            161,
+                            215,
+                            269
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING",
+                        "damage": [
+                            263,
+                            350,
+                            438
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            188,
+                            250,
+                            313
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING_CR",
+                        "damage": [
+                            263,
+                            350,
+                            438
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            40,
+                            53,
+                            66
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            330,
+                            440,
+                            550
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": []
+        },
+        "68369": {
+            "is_wheeled": false,
+            "radios": [
+                12567
+            ],
+            "is_premium": true,
+            "tag": "G192_E_10",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/germany-G192_E_10.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/germany-G192_E_10.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/germany-G192_E_10.png"
+            },
+            "tank_id": 68369,
+            "suspensions": [
+                77074
+            ],
+            "provisions": [
+                48891,
+                5631995,
+                26363,
+                26619,
+                26875,
+                27131,
+                28667,
+                230651,
+                27899,
+                28155,
+                5631739,
+                12283,
+                28923,
+                17147,
+                12795,
+                29435,
+                29691,
+                29947,
+                29179,
+                28411,
+                30203,
+                47099,
+                26107,
+                5634299,
+                14843,
+                15355,
+                52475,
+                251,
+                46075,
+                507,
+                16891,
+                763,
+                1019,
+                1275,
+                1531,
+                2555,
+                51963,
+                52219,
+                14331,
+                5631483,
+                11771,
+                52987,
+                52731,
+                27387,
+                23033,
+                39929,
+                29433,
+                40185,
+                40441,
+                40697,
+                13305,
+                40953,
+                41209,
+                41465,
+                25337,
+                29945,
+                27129,
+                27385,
+                30201,
+                27641,
+                27897,
+                23801,
+                28153,
+                28409,
+                28665,
+                30457,
+                12537,
+                29177,
+                13049,
+                29689,
+                13561,
+                30713,
+                13817,
+                11257,
+                14073,
+                14329,
+                39673,
+                31225,
+                30969,
+                15097,
+                11513,
+                15865,
+                16377,
+                11769,
+                31481,
+                17657,
+                12025,
+                15353,
+                18425,
+                24569,
+                31737,
+                19193,
+                19705,
+                20473,
+                20985,
+                28921,
+                26105,
+                21753,
+                39417
+            ],
+            "engines": [
+                82453
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ",
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "gunner": "พลปืน"
+                    },
+                    "member_id": "gunner"
+                },
+                {
+                    "roles": {
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "loader"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ"
+                    },
+                    "member_id": "driver"
+                }
+            ],
+            "type": "AT-SPG",
+            "guns": [
+                86292
+            ],
+            "multination": null,
+            "description": "轻型自行反坦克炮E-10的研发工作始于1944年，属于E系列计划的一部分，旨在最大程度实现设计统一并简化生产流程。在布局方面，该坦克与\"追猎者\"颇为相似，外形低矮，无炮塔，并采用倾斜装甲板。底盘采用交错式负重轮结构，每侧四个负重轮，悬挂装置则由固定在车体外部的扭杆构成。发动机和液力传动装置位于后部的同一个舱室中，不仅简化了维护工作，也为战斗室腾出了更多空间，同时，可拆卸的后部装甲板和发动机传动舱盖则使动力总成能够快速拆装。由于战事结束，该计划最终停留在草案阶段，未能投入实施。",
+            "short_name": "E 10",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "77074": {
+                    "name": "E 10",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 10000,
+                    "module_id": 77074,
+                    "type": "vehicleChassis"
+                },
+                "86292": {
+                    "name": "7,5 cm Pak 39 L/48 C",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 40000,
+                    "module_id": 86292,
+                    "type": "vehicleGun"
+                },
+                "82453": {
+                    "name": "Maybach HL 100 E",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 20000,
+                    "module_id": 82453,
+                    "type": "vehicleEngine"
+                },
+                "12567": {
+                    "name": "FuG 7 (E)",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 3500,
+                    "module_id": 12567,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "germany",
+            "tier": 5,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "E 10",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "Maybach HL 100 E",
+                    "power": 400,
+                    "weight": 850,
+                    "tag": "Maybach_HL_100_E",
+                    "fire_chance": 0.2,
+                    "tier": 5
+                },
+                "siege": null,
+                "max_ammo": 50,
+                "suspension": {
+                    "name": "E 10",
+                    "weight": 3750,
+                    "load_limit": 0,
+                    "tag": "Chassis_G192_E_10",
+                    "traverse_speed": 46,
+                    "tier": 5,
+                    "steering_lock_angle": 0
+                },
+                "weight": 15000,
+                "armor": {
+                    "turret": null,
+                    "hull": {
+                        "front": 30,
+                        "sides": 20,
+                        "rear": 20
+                    }
+                },
+                "hp": 500,
+                "modules": {
+                    "gun_id": 86292,
+                    "suspension_id": 77074,
+                    "turret_id": null,
+                    "radio_id": 12567,
+                    "engine_id": 82453
+                },
+                "gun": {
+                    "move_down_arc": 10,
+                    "caliber": 75,
+                    "name": "7,5 cm Pak 39 L/48 C",
+                    "weight": 1235,
+                    "move_up_arc": 15,
+                    "fire_rate": 21.43,
+                    "dispersion": 0.39,
+                    "tag": "_75mm_PaK_39_L48_C",
+                    "traverse_speed": 35,
+                    "reload_time": 2.8,
+                    "tier": 5,
+                    "aim_time": 1.9
+                },
+                "turret": {
+                    "name": "E 10",
+                    "weight": 100,
+                    "view_range": 280,
+                    "hp": 100,
+                    "tag": "Turret_1_G192_E_10",
+                    "traverse_speed": null,
+                    "traverse_right_arc": 10,
+                    "tier": 5,
+                    "traverse_left_arc": 10
+                },
+                "hull_weight": 8715,
+                "radio": {
+                    "tier": 5,
+                    "signal_range": 380,
+                    "tag": "FuG_7_E",
+                    "name": "FuG 7 (E)",
+                    "weight": 100
+                },
+                "rapid": null,
+                "speed_forward": 60,
+                "hull_hp": 400,
+                "speed_backward": 17,
+                "ammo": [
+                    {
+                        "penetration": [
+                            77,
+                            103,
+                            129
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING",
+                        "damage": [
+                            83,
+                            110,
+                            138
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            98,
+                            130,
+                            163
+                        ],
+                        "stun": null,
+                        "type": "HOLLOW_CHARGE",
+                        "damage": [
+                            83,
+                            110,
+                            138
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            29,
+                            38,
+                            48
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            120,
+                            160,
+                            200
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": []
         }
     }
 };

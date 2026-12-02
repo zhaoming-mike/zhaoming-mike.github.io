@@ -2,6 +2,27 @@
 // 每次 WG 新增坦克时，在此追加一个批次即可
 const NEWEST_TANK_BATCHES = [
     {
+        date: "2026-12-02",
+        label: "2026年12月更新",
+        short: "12月",
+        color: "#5aa9f8",   // 批次专属色——柔和天蓝,与其他批次(玫瑰/紫/橙/青/绿)区分
+        ids: [
+            53921,  // 意大利 IX Donnola 轻坦
+            55185,  // 波兰 IX Kolczatka 坦歼
+            65617,  // 英国 X FV4602 Victorious 重坦
+            66129,  // 英国 IV A20 重坦
+            67601,  // 德国 IX HWK 40 重坦
+            68369,  // 德国 V E 10 坦歼
+            69137,  // 德国 V Pz.Kpfw. T 34 747 (r) 中坦
+            69905,  // 德国 III Panzerjäger I mit 7,5 cm 坦歼
+            70209,  // 法国 X AMX 29 Bélier 中坦
+            70673,  // 德国 VII Jagdpanzer 7 Pfanne 坦歼
+            70689,  // 美国 VIII XM94 Shadow 中坦
+            71169,  // 苏联 III T-26A 轻坦
+            71713,  // 美国 II Christie M1921 坦歼
+        ]
+    },
+    {
         date: "2026-10-13",
         label: "2.4.1 更新",
         short: "2.4.1",

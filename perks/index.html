@@ -1,0 +1,3630 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="坦克世界乘员特长对照图谱：结构化效果、亚服、国服、欧服三地区描述并排对比。">
+<title>乘员特长图谱 / Crew Perk Atlas</title>
+<style>
+  :root {
+    --bg: #0a0c0e;
+    --bg-soft: #0e1114;
+    --surface: #12161a;
+    --surface-2: #171c21;
+    --line: #242b32;
+    --line-soft: #1b2127;
+    --text: #e8ecef;
+    --muted: #9aa5af;
+    --dim: #7d8894;
+    --accent: #d99a3d;
+    --accent-strong: #f0b45a;
+    --accent-dim: rgba(217, 154, 61, .13);
+    --sit: #e3a63f;
+    --perm: #9bcb6a;
+    --steel: #8fa0b0;
+    --r: 4px;
+    --r-sm: 2px;
+    --font-display: "Bahnschrift", "DIN Alternate", "Arial Narrow", "Segoe UI", "Microsoft YaHei", sans-serif;
+    --font-body: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    --font-mono: "Cascadia Code", "Consolas", "SFMono-Regular", monospace;
+  }
+
+  * { box-sizing: border-box; }
+  html { color-scheme: dark; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(1100px 620px at 10% -14%, rgba(217, 154, 61, .10), transparent 62%),
+      radial-gradient(900px 520px at 100% 2%, rgba(143, 160, 176, .06), transparent 60%),
+      linear-gradient(180deg, #0b0e10 0%, #090b0d 100%);
+  }
+  button, input { font: inherit; color: inherit; }
+  button { -webkit-tap-highlight-color: transparent; }
+  a { color: inherit; }
+  img { max-width: 100%; }
+  ::selection { background: rgba(217, 154, 61, .28); color: #fff; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    height: 64px;
+    background: rgba(10, 12, 14, .9);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(14px) saturate(120%);
+    -webkit-backdrop-filter: blur(14px) saturate(120%);
+  }
+  .topbar-inner {
+    max-width: 1560px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .brand-mark {
+    width: 34px; height: 34px;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    display: grid; place-items: center;
+    font-family: var(--font-display);
+    font-size: 12px;
+    letter-spacing: .08em;
+    flex: 0 0 auto;
+  }
+  .brand-title {
+    font-family: var(--font-display);
+    font-size: 14px;
+    letter-spacing: .2em;
+    color: var(--text);
+    white-space: nowrap;
+  }
+  .brand-sub {
+    font-size: 9.5px;
+    letter-spacing: .3em;
+    color: var(--dim);
+    margin-top: 2px;
+    white-space: nowrap;
+  }
+  .top-stats { display: flex; align-items: center; gap: 24px; }
+  .stat { display: flex; align-items: baseline; gap: 7px; }
+  .stat-num {
+    font-family: var(--font-mono);
+    font-size: 17px;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+  }
+  .stat-label { font-size: 9.5px; letter-spacing: .16em; color: var(--dim); }
+
+  .app {
+    display: grid;
+    grid-template-columns: 304px minmax(0, 1fr);
+    max-width: 1560px;
+    margin: 0 auto;
+    min-height: calc(100dvh - 64px);
+  }
+
+  .rail {
+    position: sticky;
+    top: 64px;
+    height: calc(100dvh - 64px);
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid var(--line);
+    background: rgba(14, 17, 20, .55);
+    min-width: 0;
+  }
+  .rail-controls { padding: 16px 16px 12px; border-bottom: 1px solid var(--line); }
+  .search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 38px;
+    padding: 0 10px;
+    border: 1px solid var(--line);
+    background: var(--bg-soft);
+    border-radius: var(--r-sm);
+    transition: border-color .16s ease;
+  }
+  .search:focus-within { border-color: var(--accent); }
+  .search-icon {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--dim);
+    flex: 0 0 auto;
+  }
+  .search input {
+    flex: 1 1 auto;
+    min-width: 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+    color: var(--text);
+  }
+  .search input::placeholder { color: var(--dim); }
+  .search input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+  .clear {
+    display: none;
+    border: 0;
+    background: transparent;
+    color: var(--dim);
+    cursor: pointer;
+    font-size: 17px;
+    line-height: 1;
+    padding: 2px 4px;
+  }
+  .clear:hover { color: var(--text); }
+  .clear.is-visible { display: block; }
+
+  .filter-block { margin-top: 14px; }
+  .filter-label {
+    font-size: 9.5px;
+    letter-spacing: .2em;
+    color: var(--dim);
+    margin-bottom: 8px;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .chip {
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--muted);
+    padding: 4px 7px;
+    font-size: 11px;
+    border-radius: var(--r-sm);
+    cursor: pointer;
+    transition: border-color .16s ease, color .16s ease, background .16s ease;
+  }
+  .chip:hover { border-color: var(--steel); color: var(--text); }
+  .chip.is-active { background: var(--accent); border-color: var(--accent); color: #0b0e10; }
+  .chip .n { font-family: var(--font-mono); font-size: 9.5px; opacity: .72; margin-left: 3px; }
+
+  .segmented {
+    display: flex;
+    border: 1px solid var(--line);
+    border-radius: var(--r-sm);
+    overflow: hidden;
+  }
+  .segmented button {
+    flex: 1 1 0;
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    padding: 6px 3px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: background .16s ease, color .16s ease;
+  }
+  .segmented button + button { border-left: 1px solid var(--line); }
+  .segmented button:hover { color: var(--text); }
+  .segmented button.is-active { background: var(--accent-dim); color: var(--accent-strong); }
+  .segmented .n { font-family: var(--font-mono); font-size: 9px; opacity: .7; margin-left: 2px; }
+
+  .rail-list-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 9px 16px;
+    border-bottom: 1px solid var(--line-soft);
+    font-size: 9.5px;
+    letter-spacing: .16em;
+    color: var(--dim);
+  }
+  .rail-hint { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0; }
+  .perk-list {
+    flex: 1 1 auto;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--line) transparent;
+  }
+  .perk-list::-webkit-scrollbar { width: 8px; }
+  .perk-list::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }
+  .perk-list::-webkit-scrollbar-track { background: transparent; }
+
+  .role-head {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding: 12px 16px 6px;
+    background: var(--bg-soft);
+    border-top: 1px solid var(--line-soft);
+    font-size: 9px;
+    letter-spacing: .22em;
+    color: var(--dim);
+    text-transform: uppercase;
+  }
+  .role-head:first-child { border-top: 0; }
+
+  .perk-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 9px 16px 9px 14px;
+    border: 0;
+    border-bottom: 1px solid var(--line-soft);
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+    transition: background .16s ease;
+  }
+  .perk-item::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 2px;
+    background: transparent;
+    transition: background .16s ease;
+  }
+  .perk-item:hover { background: var(--surface); }
+  .perk-item:hover::before { background: var(--line); }
+  .perk-item.is-active { background: var(--accent-dim); }
+  .perk-item.is-active::before { background: var(--accent); }
+  .item-icon {
+    width: 38px; height: 38px;
+    display: grid; place-items: center;
+    border: 1px solid var(--line);
+    background: #0d1013;
+    border-radius: var(--r-sm);
+  }
+  .item-icon img { width: 34px; height: 34px; object-fit: contain; display: block; }
+  .item-icon .monogram {
+    width: 100%; height: 100%;
+    display: grid; place-items: center;
+    font-family: var(--font-display);
+    color: var(--accent);
+    font-size: 14px;
+    letter-spacing: .06em;
+  }
+  .item-names { min-width: 0; }
+  .item-name {
+    display: block;
+    font-size: 13px;
+    color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .item-alt {
+    display: block;
+    margin-top: 2px;
+    font-size: 10.5px;
+    color: var(--dim);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .item-type {
+    font-size: 9px;
+    letter-spacing: .1em;
+    color: var(--dim);
+    border: 1px solid var(--line);
+    padding: 2px 4px;
+    border-radius: var(--r-sm);
+    white-space: nowrap;
+  }
+  .item-type.situational { color: var(--sit); border-color: rgba(227, 166, 63, .45); }
+  .item-type.permanent { color: var(--perm); border-color: rgba(155, 203, 106, .45); }
+
+  .detail {
+    position: relative;
+    min-width: 0;
+    padding: 30px 36px 72px;
+  }
+  .detail.enter { animation: rise .32s cubic-bezier(.16, 1, .3, 1) both; }
+  @keyframes rise {
+    from { transform: translateY(6px); }
+    to { transform: translateY(0); }
+  }
+
+  .detail-head {
+    position: relative;
+    display: grid;
+    grid-template-columns: 76px minmax(0, 1fr) auto;
+    gap: 18px;
+    align-items: start;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+    overflow: hidden;
+  }
+  .detail-icon {
+    position: relative;
+    z-index: 1;
+    width: 76px; height: 76px;
+    display: grid; place-items: center;
+    border: 1px solid var(--line);
+    background: #0d1013;
+    border-radius: var(--r);
+  }
+  .detail-icon img { width: 52px; height: 52px; object-fit: contain; display: block; }
+  .detail-icon .monogram {
+    width: 100%; height: 100%;
+    display: grid; place-items: center;
+    font-family: var(--font-display);
+    font-size: 26px;
+    color: var(--accent);
+  }
+  .watermark {
+    position: absolute;
+    right: -12px;
+    top: -26px;
+    width: 224px;
+    height: 224px;
+    object-fit: contain;
+    opacity: .045;
+    filter: grayscale(1);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .kicker {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: .18em;
+    color: var(--dim);
+    text-transform: uppercase;
+  }
+  .kicker .id { color: var(--accent); letter-spacing: .04em; }
+  .detail h1 {
+    margin: 7px 0 0;
+    font-family: var(--font-display);
+    font-size: clamp(28px, 3.4vw, 44px);
+    line-height: 1.06;
+    letter-spacing: .01em;
+    font-weight: 600;
+  }
+  .detail h1 .en {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: .02em;
+    color: var(--muted);
+    margin-left: 10px;
+    white-space: nowrap;
+  }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .badge {
+    font-size: 9.5px;
+    letter-spacing: .08em;
+    color: var(--muted);
+    border: 1px solid var(--line);
+    padding: 3px 7px;
+    border-radius: var(--r-sm);
+  }
+  .badge.sit { color: var(--sit); border-color: rgba(227, 166, 63, .45); }
+  .badge.perm { color: var(--perm); border-color: rgba(155, 203, 106, .45); }
+  .badge.special { color: var(--accent-strong); border-color: var(--accent); }
+  .detail-actions { position: relative; z-index: 1; }
+
+  .btn {
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--text);
+    padding: 8px 10px;
+    font-size: 10px;
+    letter-spacing: .1em;
+    border-radius: var(--r-sm);
+    cursor: pointer;
+    transition: border-color .16s ease, color .16s ease, background .16s ease;
+    white-space: nowrap;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent-strong); }
+  .btn:active { transform: translateY(1px); }
+  .btn:disabled { cursor: default; opacity: .6; }
+  .btn.small { padding: 5px 7px; font-size: 9px; letter-spacing: .06em; }
+
+  .compare { margin-top: 26px; }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .section-title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 11.5px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .section-title-group {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .legend {
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: .04em;
+    color: var(--dim);
+  }
+  .legend-slash { color: var(--dim); margin: 0 4px; }
+  .name-diff {
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: .04em;
+    color: var(--dim);
+  }
+  .name-diff.changed { color: var(--accent); }
+
+  .regions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--line);
+  }
+  .region {
+    min-width: 0;
+    padding: 18px 22px 4px;
+    border-left: 1px solid var(--line);
+  }
+  .region:first-child { border-left: 0; padding-left: 0; }
+  .region:last-child { padding-right: 0; }
+  .region-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .region-label { font-size: 12px; letter-spacing: .12em; color: var(--text); }
+  .region-code {
+    margin-top: 2px;
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: .1em;
+    color: var(--dim);
+  }
+  .region-title {
+    margin: 14px 0 8px;
+    font-family: var(--font-display);
+    font-size: 21px;
+    line-height: 1.18;
+    letter-spacing: .01em;
+    color: var(--text);
+    overflow-wrap: anywhere;
+  }
+  .region-desc {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #c9d1d8;
+    text-wrap: pretty;
+    overflow-wrap: anywhere;
+  }
+  .val {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  .val-sit { color: var(--sit); }
+  .val-perm { color: var(--perm); }
+
+  .effects-section { margin-top: 34px; }
+  .tabs { display: flex; gap: 4px; }
+  .tab {
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--muted);
+    padding: 5px 9px;
+    font-size: 10px;
+    letter-spacing: .06em;
+    border-radius: var(--r-sm);
+    cursor: pointer;
+    transition: border-color .16s ease, color .16s ease, background .16s ease;
+  }
+  .tab:hover { color: var(--text); border-color: var(--steel); }
+  .tab.is-active { border-color: var(--accent); color: var(--accent-strong); background: var(--accent-dim); }
+
+  .effects {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    margin-top: 14px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .effects.count-1 { grid-template-columns: 1fr; }
+  .effects.count-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .effects.count-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .effects.count-3 .effect:nth-child(3) { grid-column: 1 / -1; }
+  @media (min-width: 1280px) {
+    .effects.count-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .effects.count-3 .effect:nth-child(3) { grid-column: auto; }
+  }
+  .effect { min-width: 0; background: var(--bg-soft); padding: 18px 20px; }
+  .effect-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+  }
+  .effect-label {
+    font-family: var(--font-display);
+    font-size: 15px;
+    line-height: 1.22;
+    color: var(--text);
+  }
+  .effect-key {
+    margin-top: 4px;
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    color: var(--dim);
+    word-break: break-all;
+  }
+  .effect-val {
+    font-family: var(--font-mono);
+    font-size: 23px;
+    line-height: 1;
+    color: var(--accent);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .effect-val.val-sit { color: var(--sit); }
+  .effect-val.val-perm { color: var(--perm); }
+  .effect-sub {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .effect-sub span {
+    border-left: 2px solid var(--line);
+    padding-left: 8px;
+  }
+  .effect-sub .kind { border-left-color: var(--accent); color: var(--accent-strong); }
+  .effect-meta { margin: 12px 0 0; padding: 0; border-top: 1px solid var(--line-soft); }
+  .meta-row {
+    display: grid;
+    grid-template-columns: 62px minmax(0, 1fr);
+    gap: 10px;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--line-soft);
+    font-size: 12px;
+  }
+  .meta-row dt { margin: 0; color: var(--dim); font-size: 10px; letter-spacing: .08em; }
+  .meta-row dd { margin: 0; color: var(--muted); }
+  .effect-note {
+    margin: 12px 0 0;
+    padding-left: 10px;
+    border-left: 2px solid rgba(217, 154, 61, .5);
+    font-size: 12px;
+    line-height: 1.65;
+    color: var(--muted);
+  }
+
+  .json-wrap { position: relative; margin-top: 14px; }
+  .json-view {
+    margin: 0;
+    padding: 16px;
+    max-height: 560px;
+    overflow: auto;
+    background: #0c0f12;
+    border: 1px solid var(--line);
+    border-radius: var(--r-sm);
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    line-height: 1.65;
+    color: #c9d1d8;
+    white-space: pre;
+    tab-size: 2;
+  }
+  .json-wrap .btn { position: absolute; top: 10px; right: 10px; background: #0c0f12; }
+
+  .empty {
+    padding: 52px 20px;
+    border: 1px dashed var(--line);
+    border-radius: var(--r);
+    text-align: center;
+  }
+  .empty-num {
+    font-family: var(--font-display);
+    font-size: 58px;
+    line-height: 1;
+    color: var(--line);
+  }
+  .empty-title { margin-top: 10px; font-size: 14px; color: var(--muted); }
+  .empty-hint { margin-top: 6px; font-size: 12px; color: var(--dim); }
+  .empty .btn { margin-top: 16px; }
+
+  .footer {
+    border-top: 1px solid var(--line);
+    margin-top: 48px;
+  }
+  .footer-inner {
+    max-width: 1560px;
+    margin: 0 auto;
+    padding: 22px 36px 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .footer-title {
+    font-size: 9.5px;
+    letter-spacing: .18em;
+    color: var(--dim);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .source-links { display: flex; flex-wrap: wrap; gap: 14px; }
+  .source-links a {
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 1px;
+    transition: color .16s ease, border-color .16s ease;
+  }
+  .source-links a:hover { color: var(--accent-strong); border-color: var(--accent); }
+  .footer-meta {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    color: var(--dim);
+    line-height: 1.9;
+    text-align: right;
+  }
+
+  .noscript {
+    margin: 40px auto;
+    max-width: 560px;
+    padding: 20px;
+    border: 1px solid var(--line);
+    color: var(--muted);
+    text-align: center;
+  }
+
+  @media (max-width: 1080px) {
+    .app { grid-template-columns: 260px minmax(0, 1fr); }
+    .detail { padding: 24px 24px 60px; }
+  }
+  @media (max-width: 900px) {
+    .app { grid-template-columns: 1fr; }
+    .rail {
+      position: static;
+      height: auto;
+      border-right: 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .perk-list { max-height: 340px; }
+    .detail { padding: 24px 20px 60px; }
+    .detail-head { grid-template-columns: 64px minmax(0, 1fr); }
+    .detail-icon { width: 64px; height: 64px; }
+    .detail-icon img { width: 52px; height: 52px; }
+    .detail-actions { grid-column: 1 / -1; }
+    .watermark { display: none; }
+    .regions { grid-template-columns: 1fr; }
+    .region {
+      border-left: 0;
+      border-top: 1px solid var(--line);
+      padding: 18px 0 16px;
+    }
+    .region:first-child { border-top: 0; padding-top: 4px; }
+    .effects,
+    .effects.count-1,
+    .effects.count-2,
+    .effects.count-3 { grid-template-columns: 1fr; }
+    .footer-inner { padding: 20px 20px 26px; }
+    .footer-meta { text-align: left; }
+  }
+  @media (max-width: 620px) {
+    .topbar { padding: 0 14px; }
+    .brand-sub { display: none; }
+    .top-stats { display: none; }
+    .detail h1 { font-size: 28px; }
+    .detail h1 .en { display: block; margin: 6px 0 0; }
+    .section-head { align-items: flex-start; flex-direction: column; gap: 8px; }
+    .detail-actions .btn { width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: .001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: .001ms !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">PA</div>
+      <div>
+        <div class="brand-title">PERK ATLAS</div>
+        <div class="brand-sub">乘员特长图谱</div>
+      </div>
+    </div>
+    <div class="top-stats" aria-label="数据统计">
+      <div class="stat"><span class="stat-num" id="statEntries">0</span><span class="stat-label">条目</span></div>
+      <div class="stat"><span class="stat-num" id="statEffects">0</span><span class="stat-label">效果</span></div>
+      <div class="stat"><span class="stat-num">3</span><span class="stat-label">地区</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="app">
+  <aside class="rail">
+    <div class="rail-controls">
+      <div class="search">
+        <span class="search-icon" aria-hidden="true">/</span>
+        <input id="search" type="search" placeholder="搜索技能、描述或参数" aria-label="搜索技能、描述或参数" autocomplete="off" spellcheck="false">
+        <button id="clear-search" class="clear" type="button" aria-label="清除搜索">×</button>
+      </div>
+      <div class="filter-block">
+        <div class="filter-label">职业</div>
+        <div id="role-filters" class="chips" role="group" aria-label="按职业筛选"></div>
+      </div>
+      <div class="filter-block">
+        <div class="filter-label">类型</div>
+        <div id="type-filters" class="segmented" role="group" aria-label="按类型筛选"></div>
+      </div>
+    </div>
+    <div class="rail-list-head">
+      <span id="result-count">0 项</span>
+      <span class="rail-hint">↑↓ 切换</span>
+    </div>
+    <div id="perk-list" class="perk-list" aria-label="技能列表"></div>
+  </aside>
+
+  <section id="detail" class="detail" aria-live="polite" aria-label="技能详情"></section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-title">数据来源</div>
+      <div class="source-links">
+        <a href="https://worldoftanks.asia/zh-sg/content/guide/game-mechanics-and-achievements/crew-training/" target="_blank" rel="noopener">亚服页面</a>
+        <a href="https://wotgame.cn/zh-cn/content/guide/game-mechanics-and-achievements/crew-training/" target="_blank" rel="noopener">国服页面</a>
+        <a href="https://worldoftanks.eu/en/content/guide/game-mechanics-and-achievements/crew-training/" target="_blank" rel="noopener">欧服页面</a>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div>数据结构 1.0 / 2026-12-08</div>
+      <div>JSON 内嵌于本文件，双击即可离线使用</div>
+      <div>快捷键 / 搜索，↑↓ 切换</div>
+    </div>
+  </div>
+</footer>
+
+<noscript><div class="noscript">此页面需要启用 JavaScript 才能显示技能数据。</div></noscript>
+
+<script id="perk-data" type="application/json">{
+  "schemaVersion": "1.0",
+  "game": "World of Tanks",
+  "concept": "crew_perk",
+  "generatedAt": "2026-12-08",
+  "sources": {
+    "asia": {
+      "url": "https://worldoftanks.asia/zh-sg/content/guide/game-mechanics-and-achievements/crew-training/",
+      "locale": "zh-SG",
+      "title": "乘员训练"
+    },
+    "cn": {
+      "url": "https://wotgame.cn/zh-cn/content/guide/game-mechanics-and-achievements/crew-training/",
+      "locale": "zh-CN",
+      "title": "乘员训练"
+    },
+    "eu": {
+      "url": "https://worldoftanks.eu/en/content/guide/game-mechanics-and-achievements/crew-training/",
+      "locale": "en",
+      "title": "Crew Training"
+    }
+  },
+  "enums": {
+    "qualifications": [
+      {
+        "id": "commander",
+        "labels": {
+          "asia": "车长",
+          "cn": "车长",
+          "eu": "Commander"
+        }
+      },
+      {
+        "id": "gunner",
+        "labels": {
+          "asia": "炮手",
+          "cn": "炮手",
+          "eu": "Gunner"
+        }
+      },
+      {
+        "id": "driver",
+        "labels": {
+          "asia": "驾驶员",
+          "cn": "驾驶员",
+          "eu": "Driver"
+        }
+      },
+      {
+        "id": "loader",
+        "labels": {
+          "asia": "装填手",
+          "cn": "装填手",
+          "eu": "Loader"
+        }
+      },
+      {
+        "id": "radio_operator",
+        "labels": {
+          "asia": "通信兵",
+          "cn": "通信兵",
+          "eu": "Radio Operator"
+        }
+      },
+      {
+        "id": "group",
+        "labels": {
+          "asia": "团体特长",
+          "cn": "团体特长",
+          "eu": "Group Perks"
+        }
+      }
+    ],
+    "scopes": [
+      "individual",
+      "group",
+      "special"
+    ],
+    "effectTypes": [
+      "permanent",
+      "situational"
+    ],
+    "effectKinds": [
+      "stat_modifier",
+      "capability",
+      "alert"
+    ],
+    "operations": [
+      "increase",
+      "decrease",
+      "set",
+      "set_range",
+      "set_equal_to",
+      "enable"
+    ],
+    "units": [
+      "percent",
+      "seconds",
+      "meters",
+      "km_per_hour",
+      "vehicles",
+      "flat"
+    ],
+    "targets": [
+      "self",
+      "all_crew",
+      "enemy",
+      "ally"
+    ]
+  },
+  "perks": [
+    {
+      "id": "recon",
+      "icon": "images/recon.png",
+      "qualification": "commander",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "view_range",
+          "operation": "increase",
+          "value": 2,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "damaged_observation_device_penalty",
+          "operation": "decrease",
+          "value": 20,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "侦查",
+          "description": "视野范围扩大2%且观察设备受损的惩罚降低20%。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "侦察",
+          "description": "观察范围提高2%，受损观察设备的惩罚降低20%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Recon",
+          "description": "Increases view range by 2% and reduces the penalty to damaged observation devices by 20%."
+        }
+      }
+    },
+    {
+      "id": "emergency",
+      "icon": "images/emergency.png",
+      "qualification": "commander",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "crew_efficiency_bonus",
+          "operation": "increase",
+          "value": 5,
+          "unit": "percent",
+          "target": "all_crew",
+          "condition": {
+            "type": "after_taking_enemy_damage"
+          },
+          "durationSeconds": 15,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": false,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "应急手段",
+          "description": "受到敌人伤害后，15秒内提高5%乘员熟练度加成。此效果无法叠加。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "紧急应对",
+          "description": "受到敌方造成的损伤后，乘员效率加成提高5%，持续15秒。效果不会叠加。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Emergency",
+          "description": "Increases the crew efficiency bonus by 5% for 15 s after taking enemy damage. The effect does not stack up."
+        }
+      }
+    },
+    {
+      "id": "mentor",
+      "icon": "images/mentor.png",
+      "qualification": "commander",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "xp_gain",
+          "operation": "increase",
+          "value": 20,
+          "unit": "percent",
+          "target": "all_crew",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "knocked_out_crew_replacement_efficiency",
+          "operation": "set",
+          "value": 65,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": "The Commander can replace knocked-out crew members at 65% effectiveness."
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "老兵",
+          "description": "提高20%全体乘员获得的经验。使车长能够顶替失去行动力的乘员发挥65%效率。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "老兵",
+          "description": "全体乘员所获得的经验数量提高20%。车长能够以65%的效率代替受伤乘员。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Mentor",
+          "description": "Increases the amount of XP earned by 20% for all crew members. Enables the Commander to replace knocked-out members with 65% effectiveness."
+        }
+      }
+    },
+    {
+      "id": "coordination",
+      "icon": "images/coordination.png",
+      "qualification": "commander",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "aiming_speed",
+          "operation": "increase",
+          "value": 12.5,
+          "unit": "percent",
+          "target": "self",
+          "condition": {
+            "type": "after_spotting_enemy_vehicle"
+          },
+          "durationSeconds": 15,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": false,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "协调合作",
+          "description": "侦察到敌方战车后，15秒内提高12.5%瞄准速度。此效果无法叠加。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "密切协作",
+          "description": "点亮敌方坦克后，瞄准速度提高12.5%，持续15秒。效果不会叠加。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Coordination",
+          "description": "Increases aiming speed by 12.5% for 15 s after you spot an enemy vehicle. The effect does not stack up."
+        }
+      }
+    },
+    {
+      "id": "sound-detect",
+      "icon": "images/sound-detect.png",
+      "qualification": "commander",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "alert",
+          "stat": "enemy_spg_fire_alert",
+          "operation": "enable",
+          "value": null,
+          "unit": null,
+          "target": "self",
+          "condition": {
+            "type": "enemy_spg_fired"
+          },
+          "durationSeconds": null,
+          "delaySeconds": 0.1,
+          "maxValue": null,
+          "stackable": null,
+          "note": "Issues an alert and identifies the direction of the shot."
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "stun_negative_effect",
+          "operation": "decrease",
+          "value": 10,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "声音侦测",
+          "description": "在敌方自行火炮射击的0.1秒延迟后，发起警报并显示射击的来源方向。降低10%震晕带来的负面效果。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "声波探测",
+          "description": "在敌方自行火炮开火的0.1秒延迟后发出警告，且会提示来袭炮弹的方向。弹震的减益效果降低10%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Sound Detection",
+          "description": "Issues an alert about enemy SPG fire with a 0.1 s delay and identifies the direction of the shot. Decreases the negative effect of stunning by 10%."
+        }
+      }
+    },
+    {
+      "id": "practic",
+      "icon": "images/practic.png",
+      "qualification": "commander",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "consumable_cooldown_time",
+          "operation": "decrease",
+          "value": 15,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "熟能生巧",
+          "description": "缩短15%消耗品冷却时间。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "熟能生巧",
+          "description": "给养的冷却时间缩短15%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Practicality",
+          "description": "Decreases consumable cooldown time by 15%."
+        }
+      }
+    },
+    {
+      "id": "hold-line",
+      "icon": "images/hold-line.png",
+      "qualification": "commander",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "crew_efficiency_bonus",
+          "operation": "increase",
+          "value": 5,
+          "unit": "percent",
+          "target": "all_crew",
+          "condition": {
+            "type": "enemy_team_vehicle_advantage",
+            "operator": ">=",
+            "value": 3,
+            "unit": "vehicles"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "以寡敌众",
+          "description": "若敌方团队在战斗中战车数多出至少三辆，提高5%乘员熟练度加成。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "以寡敌众",
+          "description": "战斗中的敌方团队成员数量多于己方至少3辆时，乘员效率加成提高5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Hold the Line",
+          "description": "Increases the crew efficiency bonus by 5% while the enemy team has at least three more vehicles in battle than yours."
+        }
+      }
+    },
+    {
+      "id": "stay-sharp",
+      "icon": "images/stay-sharp.png",
+      "qualification": "commander",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "crew_efficiency_bonus",
+          "operation": "increase",
+          "value": 5,
+          "unit": "percent",
+          "target": "all_crew",
+          "condition": {
+            "type": "after_using_first_aid_kit"
+          },
+          "durationSeconds": 15,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "capability",
+          "stat": "first_aid_kit_use_without_injury",
+          "operation": "enable",
+          "value": null,
+          "unit": null,
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": "Allows a First Aid Kit to be used even if no crew members are injured."
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "保持警觉",
+          "description": "使用急救包后，乘员熟练度加成提高5%，持续15秒。即使未有乘员受伤，也能使用急救包。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "保持警惕",
+          "description": "乘员效率加成在使用急救箱后提高5%，持续15秒。即使没有乘员受伤，使用急救箱也会生效。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Stay Sharp",
+          "description": "Increases the crew efficiency bonus by 5% for 15 s after using a First Aid Kit. Allows a First Aid Kit to be used even if no crew members are injured."
+        }
+      }
+    },
+    {
+      "id": "snap-shot",
+      "icon": "images/snap-shot.png",
+      "qualification": "gunner",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "gun_dispersion_during_turret_rotation",
+          "operation": "decrease",
+          "value": 7.5,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "人工稳定",
+          "description": "降低7.5%炮塔转向时的火炮散布误差。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "人工稳定",
+          "description": "炮塔旋转时的炮弹散布范围降低7.5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Snap Shot",
+          "description": "Decreases gun dispersion during turret rotation by 7.5%."
+        }
+      }
+    },
+    {
+      "id": "dead-eye",
+      "icon": "images/dead-eye.png",
+      "qualification": "gunner",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "module_critical_damage_chance",
+          "operation": "increase",
+          "value": 3,
+          "unit": "percent",
+          "target": "enemy",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": "Applies to all shell types."
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "crew_injury_chance",
+          "operation": "increase",
+          "value": 3,
+          "unit": "percent",
+          "target": "enemy",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": "Applies to all shell types."
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "狙击手",
+          "description": "提高3%使敌方战车模块重伤和乘员受伤的几率，适用于所有类型的炮弹。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "精确打击",
+          "description": "使用所有类型炮弹对敌方坦克模块造成严重损伤和击伤敌方乘员的几率提高3%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Deadeye",
+          "description": "Increases the chance of critically damaging enemy vehicle modules and injuring enemy crew members with all types of shells by 3%."
+        }
+      }
+    },
+    {
+      "id": "designated",
+      "icon": "images/designated.png",
+      "qualification": "gunner",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "enemy_visibility_duration",
+          "operation": "increase",
+          "value": 2,
+          "unit": "seconds",
+          "target": "enemy",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "capability",
+          "stat": "module_identification",
+          "operation": "enable",
+          "value": null,
+          "unit": null,
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": 0.5,
+          "maxValue": null,
+          "stackable": null,
+          "note": "Identifies damaged modules."
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "复仇女神",
+          "description": "延长2秒炮手视野范围内敌方战车可持续被见到的时间。在0.5秒延迟后，能够识别受损的模块。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "复仇女神",
+          "description": "炮手观察区域内的敌方坦克可见时长延长2秒。在0.5秒的延迟后识别受损模块。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Designated Target",
+          "description": "Increases the time before an enemy vehicle is no longer visible inside the Gunner's viewing area by 2 s. Enables identification of damaged modules with a 0.5 s delay."
+        }
+      }
+    },
+    {
+      "id": "concentration",
+      "icon": "images/concentration.png",
+      "qualification": "gunner",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "gun_dispersion_stationary",
+          "operation": "decrease",
+          "value": 3.5,
+          "unit": "percent",
+          "target": "self",
+          "condition": {
+            "type": "vehicle_stationary"
+          },
+          "durationSeconds": null,
+          "delaySeconds": 3,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "屏气凝神",
+          "description": "降低3.5%战车静止时的火炮散布误差。效果从战车静止3秒后开始生效。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "聚精会神",
+          "description": "坦克静止时的炮弹散布范围降低3.5%。坦克停止移动后3秒开始生效。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Concentration",
+          "description": "Decreases the gun dispersion of a stationary vehicle by 3.5%. The effect starts 3 s after the vehicle stops."
+        }
+      }
+    },
+    {
+      "id": "quick-aim",
+      "icon": "images/quick-aim.png",
+      "qualification": "gunner",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "aiming_speed",
+          "operation": "increase",
+          "value": 2.5,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "turret_rotation_speed",
+          "operation": "increase",
+          "value": 2.5,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "快速瞄准",
+          "description": "提高2.5%瞄准速度和炮塔转向速度。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "快速瞄准",
+          "description": "瞄准速度和炮塔旋转速度提高2.5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Quick Aiming",
+          "description": "Increases aiming speed and turret rotation speed by 2.5%."
+        }
+      }
+    },
+    {
+      "id": "armorer",
+      "icon": "images/armorer.png",
+      "qualification": "gunner",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "potential_damage_range",
+          "operation": "set_range",
+          "value": 5,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": "Range reduced to ±5%."
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "penetration_range",
+          "operation": "set_range",
+          "value": 5,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": "Range reduced to ±5%."
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "gun_dispersion",
+          "operation": "decrease",
+          "value": 1.5,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "炮术大师",
+          "description": "降低潜在伤害和潜在穿透力的浮动范围至±5%。降低1.5%火炮散布误差。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "炮术大师",
+          "description": "潜在损伤和潜在穿透力的浮动范围降低至±5%。炮弹散布范围降低1.5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Armorer",
+          "description": "Reduces the range of potential damage and penetration to ±5%. Decreases gun dispersion by 1.5%."
+        }
+      }
+    },
+    {
+      "id": "point-blank",
+      "icon": "images/point-blank.png",
+      "qualification": "gunner",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "max_potential_penetration",
+          "operation": "increase",
+          "value": 5,
+          "unit": "percent",
+          "target": "self",
+          "condition": {
+            "type": "distance_to_enemy",
+            "operator": "<",
+            "value": 50,
+            "unit": "meters"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "短兵相接",
+          "description": "对50米以内的敌方战车射击时，最高潜在穿透力提高5%。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "抵近射击",
+          "description": "射击50米范围内的敌方坦克时，潜在穿透力浮动范围上限提高5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Point Blank",
+          "description": "Increases maximum potential penetration by 5% when firing at enemy vehicles less than 50 m away."
+        }
+      }
+    },
+    {
+      "id": "lone-wolf",
+      "icon": "images/lone-wolf.png",
+      "qualification": "gunner",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "gun_dispersion",
+          "operation": "decrease",
+          "value": 5,
+          "unit": "percent",
+          "target": "self",
+          "condition": {
+            "type": "no_allied_vehicle_within_radius",
+            "value": 300,
+            "unit": "meters"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "aiming_speed",
+          "operation": "increase",
+          "value": 5,
+          "unit": "percent",
+          "target": "self",
+          "condition": {
+            "type": "no_allied_vehicle_within_radius",
+            "value": 300,
+            "unit": "meters"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "战地孤狼",
+          "description": "若半径300米内无队友战车，火炮散布误差降低，瞄准速度提高5%。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "孤胆英雄",
+          "description": "300米范围内不存在盟友坦克时，炮弹散布范围和瞄准速度强化5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Lone Wolf",
+          "description": "Decreases gun dispersion and increases aiming speed by 5% while there are no allied vehicles within a 300 m radius."
+        }
+      }
+    },
+    {
+      "id": "clutch-braking",
+      "icon": "images/clutch-braking.png",
+      "qualification": "driver",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "hull_traverse_speed",
+          "operation": "increase",
+          "value": 5,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "甩尾",
+          "description": "提高5%车体转向速度。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "快速转弯",
+          "description": "车体旋转速度提高5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Clutch Braking",
+          "description": "Increases hull traverse speed by 5%."
+        }
+      }
+    },
+    {
+      "id": "smooth-ride",
+      "icon": "images/smooth-ride.png",
+      "qualification": "driver",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "gun_dispersion_on_move",
+          "operation": "decrease",
+          "value": 4,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "平稳驾驶",
+          "description": "降低4%移动时射击的火炮散布误差。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "平稳驾驶",
+          "description": "移动射击时的炮弹散布范围降低4%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Smooth Ride",
+          "description": "Decreases gun dispersion when firing on the move by 4%."
+        }
+      }
+    },
+    {
+      "id": "off-road",
+      "icon": "images/off-road.png",
+      "qualification": "driver",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "speed_loss_moderately_soft_terrain",
+          "operation": "decrease",
+          "value": 5,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "speed_loss_soft_terrain",
+          "operation": "set_equal_to",
+          "value": 100,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": "Set equal to the resulting value of speed loss on moderately soft terrain."
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "越野",
+          "description": "降低5%在中度松软地形上行驶时的速度损失，且在松软地形上行驶时的速度损失将等同于此数值的100%。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "如履平地",
+          "description": "在中度松软地形上行驶时的速度损失降低5%，在松软地形上行驶时的速度损失则等于所得参数的100%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Off-Road Driving",
+          "description": "Reduces speed loss on moderately soft terrain by 5% and makes speed loss on soft terrain equal to 100% of the resulting value."
+        }
+      }
+    },
+    {
+      "id": "reliable_placement",
+      "icon": "images/reliable_placement.png",
+      "qualification": "driver",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "he_shell_damage_absorption",
+          "operation": "increase",
+          "value": 15,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "engine_fire_chance",
+          "operation": "decrease",
+          "value": 15,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "suspension_damage",
+          "operation": "decrease",
+          "value": 15,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "可靠配置",
+          "description": "提高15%HE弹伤害吸收。降低15%发动机起火几率，对您悬挂造成的伤害降低15%。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "可靠布局",
+          "description": "吸收的HE炮弹损伤提高15%。发动机起火几率降低15%，自身悬挂装置受到的损伤降低15%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Reliable Placement",
+          "description": "Increases HE shell damage absorption by 15%. Reduces the chance of engine fire by 15% and damage to your suspension by 15%."
+        }
+      }
+    },
+    {
+      "id": "controlled-impact",
+      "icon": "images/controlled-impact.png",
+      "qualification": "driver",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "ramming_damage_dealt",
+          "operation": "increase",
+          "value": 20,
+          "unit": "percent",
+          "target": "enemy",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "ramming_damage_received",
+          "operation": "decrease",
+          "value": 25,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "suspension_ramming_damage_received",
+          "operation": "decrease",
+          "value": 50,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "专注撞击",
+          "description": "提高20%对敌方战车的撞击伤害。降低25%您战车受到的撞击伤害、50%您的悬挂受到的撞击伤害。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "专注撞击",
+          "description": "对敌方坦克造成的撞击损伤提高20%。自身坦克和悬挂装置受到的撞击损伤分别降低25%和50%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Controlled Impact",
+          "description": "Increases ramming damage to enemy vehicles by 20%. Reduces ramming damage to your vehicle by 25% and to your suspension by 50%."
+        }
+      }
+    },
+    {
+      "id": "engineer",
+      "icon": "images/engineer.png",
+      "qualification": "driver",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "top_forward_speed",
+          "operation": "increase",
+          "value": 1,
+          "unit": "km_per_hour",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "top_reverse_speed",
+          "operation": "increase",
+          "value": 1,
+          "unit": "km_per_hour",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "engine_damage_penalty",
+          "operation": "decrease",
+          "value": 20,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "工程知识",
+          "description": "提高1公里/小时您战车的最高前进和倒车速度。降低20%发动机损坏的惩罚。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "机械达人",
+          "description": "自身坦克的最大前进速度和倒车速度提高1千米/小时。受损发动机的惩罚降低20%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Engineer",
+          "description": "Increases the top forward and reverse speed of your vehicle by 1 km/h. Reduces the penalty to a damaged engine by 20%."
+        }
+      }
+    },
+    {
+      "id": "field-support",
+      "icon": "images/field-support.png",
+      "qualification": "driver",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "suspension_repair_speed",
+          "operation": "increase",
+          "value": 15,
+          "unit": "percent",
+          "target": "self",
+          "condition": {
+            "type": "distance_to_ally",
+            "operator": "<",
+            "value": 50,
+            "unit": "meters"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "战场支援",
+          "description": "距离队友战车少于50米，悬挂修复速度提高15%。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "战地支援",
+          "description": "距盟友坦克50米范围内时，悬挂装置维修速度提高15%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Field Support",
+          "description": "Increases suspension repair speed by 15% at distances of less than 50 m from an allied vehicle."
+        }
+      }
+    },
+    {
+      "id": "bulletproof",
+      "icon": "images/bulletproof.png",
+      "qualification": "driver",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "crew_efficiency_bonus",
+          "operation": "increase",
+          "value": 5,
+          "unit": "percent",
+          "target": "all_crew",
+          "condition": {
+            "type": "blocked_damage_exceeds_initial_hit_points"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "钢筋铁骨",
+          "description": "当您抵挡的伤害超过您战车的初始血量时，乘员熟练度加成提高5%。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "钢筋铁骨",
+          "description": "抵挡损伤超过自身坦克的初始生命值时，乘员效率加成提高5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Bulletproof",
+          "description": "Increases the crew efficiency bonus by 5% if the amount of damage you block exceeds your vehicle's initial hit points."
+        }
+      }
+    },
+    {
+      "id": "adrenaline",
+      "icon": "images/adrenaline.png",
+      "qualification": "loader",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "gun_loading_time",
+          "operation": "decrease",
+          "value": 5,
+          "unit": "percent",
+          "target": "self",
+          "condition": {
+            "type": "vehicle_hit_points_below",
+            "value": 25,
+            "unit": "percent"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "破釜沉舟",
+          "description": "战车剩余血量低于25%时，缩短5%火炮装填时间。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "破釜沉舟",
+          "description": "坦克生命值不足25%时，装填时间缩短5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Adrenaline Rush",
+          "description": "Decreases gun loading time by 5% if your vehicle has under 25% of its hit points left."
+        }
+      }
+    },
+    {
+      "id": "safe-stowage",
+      "icon": "images/safe-stowage.png",
+      "qualification": "loader",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "ammo_rack_durability",
+          "operation": "increase",
+          "value": 25,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "安全装载",
+          "description": "提高25%弹药架耐久度。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "规整弹药",
+          "description": "弹药架耐久度提高25%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Safe Stowage",
+          "description": "Increases ammo rack durability by 25%."
+        }
+      }
+    },
+    {
+      "id": "intuition",
+      "icon": "images/intuition.png",
+      "qualification": "loader",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "shell_type_change_time",
+          "operation": "decrease",
+          "value": 60,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "直觉",
+          "description": "缩短60%已装填火炮更换炮弹类型的时间。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "爆发装填",
+          "description": "已装填炮弹类型的切换时间缩短60%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Intuition",
+          "description": "Decreases the time of changing shell types in a loaded gun by 60%."
+        }
+      }
+    },
+    {
+      "id": "perfect-charge",
+      "icon": "images/perfect-charge.png",
+      "qualification": "loader",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "shell_velocity",
+          "operation": "increase",
+          "value": 10,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "完美弹速",
+          "description": "提高10%炮弹速度。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "完美装药",
+          "description": "炮弹速度提高10%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Perfect Charge",
+          "description": "Increases shell velocity by 10%."
+        }
+      }
+    },
+    {
+      "id": "closecombat",
+      "icon": "images/closecombat.png",
+      "qualification": "loader",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "gun_loading_time",
+          "operation": "decrease",
+          "value": 2.5,
+          "unit": "percent",
+          "target": "self",
+          "condition": {
+            "type": "distance_to_enemy",
+            "operator": "<=",
+            "value": 50,
+            "unit": "meters"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "近距离作战",
+          "description": "距离敌方战车不超过50米时，缩短2.5%火炮装填时间。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "短兵相接",
+          "description": "50米范围内存在敌方坦克时，装填时间缩短2.5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Close Combat",
+          "description": "Decreases gun loading time by 2.5% at distances of 50 m or less from the enemy vehicle."
+        }
+      }
+    },
+    {
+      "id": "shell-tuning",
+      "icon": "images/shell-tuning.png",
+      "qualification": "loader",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "min_potential_damage",
+          "operation": "increase",
+          "value": 2,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        },
+        {
+          "kind": "stat_modifier",
+          "stat": "min_potential_penetration",
+          "operation": "increase",
+          "value": 2,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "炮弹调节",
+          "description": "提高2%潜在伤害最小值和潜在穿透力最小值。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "炮弹调试",
+          "description": "潜在损伤和潜在穿透力浮动范围下限提高2%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Ammo Tuning",
+          "description": "Increases minimum potential damage and minimum potential penetration by 2%."
+        }
+      }
+    },
+    {
+      "id": "second-chance",
+      "icon": "images/second-chance.png",
+      "qualification": "loader",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "gun_loading_time",
+          "operation": "decrease",
+          "value": 2.5,
+          "unit": "percent",
+          "target": "self",
+          "condition": {
+            "type": "previous_shot_dealt_no_damage"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "二次机会",
+          "description": "若前一发炮弹未对敌方战车造成伤害，下一发炮弹的火炮装填时间缩短2.5%。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "越挫越勇",
+          "description": "如果上一发炮弹未对敌方坦克造成损伤，那么下一发炮弹的装填时间缩短2.5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "The Second Chance",
+          "description": "Reduces gun loading time by 2.5% for the next shell if the previous shot did not cause damage to an enemy vehicle."
+        }
+      }
+    },
+    {
+      "id": "mag-mastery",
+      "icon": "images/mag-mastery.png",
+      "qualification": "loader",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "magazine_reload_time",
+          "operation": "decrease",
+          "value": 2.5,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "弹匣精通",
+          "description": "弹匣装填时间缩短2.5%。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "熟控弹夹",
+          "description": "弹夹装填时间缩短2.5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Mag Mastery",
+          "description": "Decreases magazine reload time by 2.5%."
+        }
+      }
+    },
+    {
+      "id": "situational",
+      "icon": "images/situational.png",
+      "qualification": "radio_operator",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "view_range",
+          "operation": "increase",
+          "value": 3,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "态势感知",
+          "description": "扩大3%视野范围。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "态势感知",
+          "description": "观察范围提高3%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Situational Awareness",
+          "description": "Increases view range by 3%."
+        }
+      }
+    },
+    {
+      "id": "side-by-side",
+      "icon": "images/side-by-side.png",
+      "qualification": "radio_operator",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "crew_efficiency_bonus",
+          "operation": "increase",
+          "value": 2.5,
+          "unit": "percent",
+          "target": "all_crew",
+          "condition": {
+            "type": "distance_to_same_type_ally",
+            "operator": "<=",
+            "value": 50,
+            "unit": "meters"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "并排奋战",
+          "description": "距离同类型队友战车不超过50米时，提高2.5%乘员熟练度加成。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "并肩作战",
+          "description": "50米范围内存在同类型盟友坦克时，乘员效率加成提高2.5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Side By Side",
+          "description": "Increases the crew efficiency bonus by 2.5% at distances of 50 m or less from an allied vehicle of the same type."
+        }
+      }
+    },
+    {
+      "id": "jamming",
+      "icon": "images/jamming.png",
+      "qualification": "radio_operator",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "spotted_duration",
+          "operation": "decrease",
+          "value": 1,
+          "unit": "seconds",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "信号干扰",
+          "description": "缩短1秒您的战车对敌人保持可见的时间。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "信号干扰",
+          "description": "自身坦克对敌方的可见时长缩短1秒。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Jamming",
+          "description": "Decreases the time your vehicle remains spotted by the enemy by 1 s."
+        }
+      }
+    },
+    {
+      "id": "signal-interception",
+      "icon": "images/signal-interception.png",
+      "qualification": "radio_operator",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "spotting_determination_time",
+          "operation": "decrease",
+          "value": 0.75,
+          "unit": "seconds",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "信号拦截",
+          "description": "缩短0.75秒被侦察判断时间，即判断您的战车是否被敌人侦察到所需的时间。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "信号拦截",
+          "description": "确定自身坦克是否被敌方点亮所需的时间缩短0.75秒。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Signal Interception",
+          "description": "Decreases the time to determine whether your vehicle has been spotted by the enemy by 0.75 s."
+        }
+      }
+    },
+    {
+      "id": "communications-expert",
+      "icon": "images/communications-expert.png",
+      "qualification": "radio_operator",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "crew_efficiency_bonus",
+          "operation": "increase",
+          "value": 2.5,
+          "unit": "percent",
+          "target": "all_crew",
+          "condition": {
+            "type": "assisted_damage_exceeds_initial_hit_points"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "通信技术",
+          "description": "如果您协助造成的伤害超过您战车的初始血量，提高2.5%乘员熟练度加成。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "通信专家",
+          "description": "协助损伤超过自身坦克的初始生命值时，乘员效率加成提高2.5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Communications Expert",
+          "description": "Increases the crew efficiency bonus by 2.5% if the amount of damage you assist exceeds your vehicle's initial hit points."
+        }
+      }
+    },
+    {
+      "id": "firefighting",
+      "icon": "images/firefighting.png",
+      "qualification": "radio_operator",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "fire_extinguishing_speed",
+          "operation": "increase",
+          "value": 80,
+          "unit": "percent",
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "灭火",
+          "description": "提高80%灭火速度。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "灭火",
+          "description": "灭火速度提高80%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Firefighting",
+          "description": "Increases fire extinguishing speed by 80%."
+        }
+      }
+    },
+    {
+      "id": "battle-tempered",
+      "icon": "images/battle-tempered.png",
+      "qualification": "radio_operator",
+      "scope": "individual",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "stun_negative_effect",
+          "operation": "decrease",
+          "value": 7.5,
+          "unit": "percent",
+          "target": "self",
+          "condition": {
+            "type": "each_time_crew_stunned"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": 30,
+          "stackable": null,
+          "note": "Maximum reduction is 30%."
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "战斗淬炼",
+          "description": "每当战车乘员受到震晕，震晕的负面效果降低7.5%，最高可达30%。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "百炼成钢",
+          "description": "坦克乘员每次受到弹震时，弹震的减益效果降低7.5%，最高可达30%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Battle Tempered",
+          "description": "Each time the vehicle's crew is stunned, decreases the negative effect of stunning by 7.5%, up to a maximum of 30%."
+        }
+      }
+    },
+    {
+      "id": "threat-search",
+      "icon": "images/threat-search.png",
+      "qualification": "radio_operator",
+      "scope": "individual",
+      "effectType": "situational",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "view_range",
+          "operation": "increase",
+          "value": 2,
+          "unit": "percent",
+          "target": "self",
+          "condition": {
+            "type": "after_receiving_sixth_sense_alert"
+          },
+          "durationSeconds": 5,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "威胁感应",
+          "description": "收到“第六感”警示后，视野范围扩大2%，持续5秒。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "威胁感应",
+          "description": "观察范围在收到战场直觉警告后提高2%，持续5秒。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Threat Search",
+          "description": "Increases view range by 2% for 5 s after receiving the Sixth Sense alert."
+        }
+      }
+    },
+    {
+      "id": "brothers",
+      "icon": "images/brothers.png",
+      "qualification": "group",
+      "scope": "group",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "crew_efficiency_bonus",
+          "operation": "increase",
+          "value": 5,
+          "unit": "percent",
+          "target": "all_crew",
+          "condition": {
+            "type": "all_crew_fully_trained"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "兄弟连",
+          "description": "全体乘员完成此项训练时，提高5%全体乘员的乘员熟练度加成。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "兄弟连",
+          "description": "全体乘员训练完毕后，整个车组的乘员效率加成提高5%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Brothers in Arms",
+          "description": "When fully trained for all crew members, increases the crew efficiency bonus of the entire crew by 5%."
+        }
+      }
+    },
+    {
+      "id": "concealment",
+      "icon": "images/concealment.png",
+      "qualification": "group",
+      "scope": "group",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "vehicle_concealment",
+          "operation": "increase",
+          "value": 80,
+          "unit": "percent",
+          "target": "self",
+          "condition": {
+            "type": "all_crew_fully_trained"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "伪装",
+          "description": "全体乘员完成此项训练时，提高80%战车隐蔽性。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "隐蔽",
+          "description": "全体乘员训练完毕后，坦克隐蔽系数提高80%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Concealment",
+          "description": "When fully trained for all crew members, increases vehicle concealment by 80%."
+        }
+      }
+    },
+    {
+      "id": "repairs",
+      "icon": "images/repairs.png",
+      "qualification": "group",
+      "scope": "group",
+      "effectType": "permanent",
+      "trainable": true,
+      "maxTrainingPercent": 100,
+      "effects": [
+        {
+          "kind": "stat_modifier",
+          "stat": "module_repair_speed",
+          "operation": "increase",
+          "value": 80,
+          "unit": "percent",
+          "target": "self",
+          "condition": {
+            "type": "all_crew_fully_trained"
+          },
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": null
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "修复",
+          "description": "全体乘员完成此项训练时，提高80%战车受损模块的修复速度。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "修复",
+          "description": "全体乘员训练完毕后，坦克受损模块的维修速度提高80%。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Repairs",
+          "description": "When fully trained for all crew members, increases the repair speed of the vehicle's damaged modules by 80%."
+        }
+      }
+    }
+  ],
+  "specialFeatures": [
+    {
+      "id": "sixth_sense",
+      "icon": null,
+      "qualification": "commander",
+      "scope": "special",
+      "effectType": "permanent",
+      "trainable": false,
+      "maxTrainingPercent": null,
+      "effects": [
+        {
+          "kind": "alert",
+          "stat": "spotted_by_enemy_indication",
+          "operation": "enable",
+          "value": null,
+          "unit": null,
+          "target": "self",
+          "condition": null,
+          "durationSeconds": null,
+          "delaySeconds": null,
+          "maxValue": null,
+          "stackable": null,
+          "note": "Allows the Commander to identify whether their vehicle has been spotted by the enemy."
+        }
+      ],
+      "localizations": {
+        "asia": {
+          "locale": "zh-SG",
+          "name": "第六感",
+          "description": "请注意，所有车长都拥有一个特殊专长，让他们识别其战车是否已被敌人侦察到。"
+        },
+        "cn": {
+          "locale": "zh-CN",
+          "name": "战场直觉",
+          "description": "请注意，所有车长都拥有一项特殊特性，使其可以识别他们的坦克是否被敌人点亮。"
+        },
+        "eu": {
+          "locale": "en",
+          "name": "Sixth Sense",
+          "description": "Note that all Commanders have a special feature that allows them to identify whether their vehicle has been spotted by the enemy."
+        }
+      }
+    }
+  ]
+}</script>
+<script>
+(function () {
+  "use strict";
+
+  var raw;
+  try {
+    raw = JSON.parse(document.getElementById("perk-data").textContent);
+  } catch (err) {
+    document.getElementById("detail").innerHTML =
+      '<div class="empty"><div class="empty-num">!</div><div class="empty-title">数据解析失败</div></div>';
+    return;
+  }
+
+  var ROLE_ORDER = ["commander", "gunner", "driver", "loader", "radio_operator", "group"];
+  var ROLE_LABELS = {};
+  raw.enums.qualifications.forEach(function (q) { ROLE_LABELS[q.id] = q.labels; });
+
+  var TYPE_LABEL = { permanent: "永久", situational: "触发式" };
+  var SCOPE_LABEL = { individual: "个人", group: "团体", special: "特殊" };
+  var KIND_LABEL = { stat_modifier: "数值", capability: "能力", alert: "提示" };
+  var OP_LABEL = {
+    increase: "提高",
+    decrease: "降低",
+    set: "设为",
+    set_range: "范围设为",
+    set_equal_to: "等同于",
+    enable: "启用"
+  };
+  var TARGET_LABEL = { self: "自身", all_crew: "全体乘员", enemy: "敌方", ally: "盟友" };
+  var REGION_LABEL = { asia: "亚服", cn: "国服", eu: "欧服" };
+  var ACR = { xp: "XP", he: "HE", spg: "SPG", hp: "HP", km: "KM" };
+
+  var entries = [];
+  ROLE_ORDER.forEach(function (role) {
+    raw.perks.filter(function (p) { return p.qualification === role; }).forEach(function (p) {
+      entries.push(p);
+    });
+    if (role === "commander") {
+      raw.specialFeatures.forEach(function (p) { entries.push(p); });
+    }
+  });
+
+  var byId = {};
+  entries.forEach(function (e) { byId[e.id] = e; });
+
+  var state = { q: "", role: "all", type: "all", selectedId: null, tab: "structured" };
+
+  var search = document.getElementById("search");
+  var clearBtn = document.getElementById("clear-search");
+  var roleFilters = document.getElementById("role-filters");
+  var typeFilters = document.getElementById("type-filters");
+  var listEl = document.getElementById("perk-list");
+  var resultCount = document.getElementById("result-count");
+  var detail = document.getElementById("detail");
+
+  function esc(value) {
+    return String(value).replace(/[&<>"']/g, function (ch) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+    });
+  }
+
+  function highlightValues(text, effectType) {
+    var cls = effectType === "situational" ? "val-sit" : "val-perm";
+    var re = /[+\-−±]?\d+(?:\.\d+)?(?:\s*(?:%|秒|米|千米\/小时|公里\/小时|辆|项|s|m|km\/h))?/g;
+    var out = "";
+    var last = 0;
+    var match;
+    while ((match = re.exec(text)) !== null) {
+      if (match.index > last) out += esc(text.slice(last, match.index));
+      out += '<span class="val ' + cls + '">' + esc(match[0]) + "</span>";
+      last = match.index + match[0].length;
+    }
+    out += esc(text.slice(last));
+    return out;
+  }
+
+  function humanizeStat(stat) {
+    return stat.split("_").map(function (word) {
+      return ACR[word] || word.charAt(0).toUpperCase() + word.slice(1);
+    }).join(" ");
+  }
+
+  function unitSuffix(unit) {
+    return { percent: "%", seconds: "秒", meters: "米", km_per_hour: "千米/小时", vehicles: "辆", flat: "" }[unit] || "";
+  }
+
+  function valueText(eff) {
+    if (eff.value === null || eff.value === undefined) return "启用";
+    var u = unitSuffix(eff.unit);
+    if (eff.operation === "set_range") return "±" + eff.value + u;
+    if (eff.operation === "increase") return "+" + eff.value + u;
+    if (eff.operation === "decrease") return "−" + eff.value + u;
+    return eff.value + u;
+  }
+
+  function operatorSymbol(op) {
+    if (op === "<=") return "≤";
+    if (op === ">=") return "≥";
+    if (op === "<") return "<";
+    if (op === ">") return ">";
+    return "";
+  }
+
+  function conditionText(c) {
+    if (!c) return null;
+    switch (c.type) {
+      case "after_taking_enemy_damage": return "受到敌方伤害后";
+      case "after_spotting_enemy_vehicle": return "点亮敌方战车后";
+      case "enemy_spg_fired": return "敌方自行火炮开火时";
+      case "enemy_team_vehicle_advantage": return "敌方战车数量至少多 " + c.value + " 辆";
+      case "after_using_first_aid_kit": return "使用急救箱后";
+      case "vehicle_stationary": return "战车静止时";
+      case "distance_to_enemy": return "与敌方战车距离 " + operatorSymbol(c.operator) + " " + c.value + " 米";
+      case "no_allied_vehicle_within_radius": return c.value + " 米范围内无盟友战车";
+      case "distance_to_ally": return "与盟友战车距离 " + operatorSymbol(c.operator) + " " + c.value + " 米";
+      case "blocked_damage_exceeds_initial_hit_points": return "抵挡伤害超过初始生命值";
+      case "vehicle_hit_points_below": return "生命值低于 " + c.value + "%";
+      case "previous_shot_dealt_no_damage": return "上一发炮弹未造成伤害";
+      case "distance_to_same_type_ally": return "与同类型盟友战车距离 " + operatorSymbol(c.operator) + " " + c.value + " 米";
+      case "assisted_damage_exceeds_initial_hit_points": return "协助伤害超过初始生命值";
+      case "after_receiving_sixth_sense_alert": return "收到战场直觉警告后";
+      case "all_crew_fully_trained": return "全体乘员训练完毕";
+      case "each_time_crew_stunned": return "每次乘员受到弹震";
+      default: return humanizeStat(c.type);
+    }
+  }
+
+  function filtered() {
+    var q = state.q.toLowerCase();
+    return entries.filter(function (e) {
+      if (state.role !== "all" && e.qualification !== state.role) return false;
+      if (state.type !== "all" && e.effectType !== state.type) return false;
+      if (!q) return true;
+      var hay = [
+        e.id,
+        e.localizations.asia.name,
+        e.localizations.cn.name,
+        e.localizations.eu.name,
+        e.localizations.asia.description,
+        e.localizations.cn.description,
+        e.localizations.eu.description
+      ].concat(e.effects.map(function (x) { return x.stat; })).join("\n").toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+  }
+
+  function countRole(id) {
+    return id === "all" ? entries.length : entries.filter(function (e) { return e.qualification === id; }).length;
+  }
+  function countType(id) {
+    return id === "all" ? entries.length : entries.filter(function (e) { return e.effectType === id; }).length;
+  }
+
+  function renderFilters() {
+    var roleOptions = [{ id: "all", label: "全部" }].concat(ROLE_ORDER.map(function (id) {
+      return { id: id, label: ROLE_LABELS[id].cn };
+    }));
+    roleFilters.innerHTML = roleOptions.map(function (opt) {
+      return '<button type="button" class="chip' + (state.role === opt.id ? " is-active" : "") +
+        '" data-role="' + opt.id + '" aria-pressed="' + (state.role === opt.id) + '">' + esc(opt.label) +
+        '<span class="n">' + countRole(opt.id) + "</span></button>";
+    }).join("");
+
+    var typeOptions = [
+      { id: "all", label: "全部" },
+      { id: "permanent", label: "永久" },
+      { id: "situational", label: "触发式" }
+    ];
+    typeFilters.innerHTML = typeOptions.map(function (opt) {
+      return '<button type="button" class="' + (state.type === opt.id ? "is-active" : "") +
+        '" data-type="' + opt.id + '" aria-pressed="' + (state.type === opt.id) + '">' + opt.label +
+        '<span class="n">' + countType(opt.id) + "</span></button>";
+    }).join("");
+  }
+
+  function syncFilterActive() {
+    roleFilters.querySelectorAll("[data-role]").forEach(function (button) {
+      var active = button.dataset.role === state.role;
+      button.classList.toggle("is-active", active);
+      button.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+    typeFilters.querySelectorAll("[data-type]").forEach(function (button) {
+      var active = button.dataset.type === state.type;
+      button.classList.toggle("is-active", active);
+      button.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function iconMarkup(entry, size, className) {
+    if (entry.icon) {
+      return '<img src="' + esc(entry.icon) + '" width="' + size + '" height="' + size +
+        '" alt=""' + (className ? ' class="' + className + '"' : "") + ">";
+    }
+    return '<span class="monogram">6</span>';
+  }
+
+  function renderList() {
+    var list = filtered();
+    resultCount.textContent = list.length + " 项";
+    if (!list.length) {
+      listEl.innerHTML = '<div class="empty"><div class="empty-num">0</div>' +
+        '<div class="empty-title">没有匹配的技能</div>' +
+        '<div class="empty-hint">调整搜索词或筛选条件</div>' +
+        '<button type="button" class="btn" data-reset>清除筛选</button></div>';
+      return;
+    }
+    var html = "";
+    var lastRole = null;
+    list.forEach(function (entry) {
+      if (state.role === "all" && entry.qualification !== lastRole) {
+        html += '<div class="role-head">' + esc(ROLE_LABELS[entry.qualification].cn) + "</div>";
+        lastRole = entry.qualification;
+      }
+      var active = entry.id === state.selectedId;
+      var typeText = !entry.trainable ? "特殊" : (entry.effectType === "situational" ? "触发" : "永久");
+      var typeClass = entry.effectType === "situational" ? " situational" : (entry.trainable ? " permanent" : "");
+      html += '<button type="button" class="perk-item' + (active ? " is-active" : "") +
+        '" data-id="' + esc(entry.id) + '" aria-current="' + (active ? "true" : "false") + '">' +
+        '<span class="item-icon">' + iconMarkup(entry, 34) + "</span>" +
+        '<span class="item-names"><span class="item-name">' + esc(entry.localizations.asia.name) +
+        '</span><span class="item-alt">' + esc(entry.localizations.eu.name) + "</span></span>" +
+        '<span class="item-type' + typeClass + '">' + typeText + "</span></button>";
+    });
+    listEl.innerHTML = html;
+  }
+
+  function renderEffects(entry) {
+    var countClass = "count-" + Math.min(entry.effects.length, 3);
+    var valClass = entry.effectType === "situational" ? "val-sit" : "val-perm";
+    return '<div class="effects ' + countClass + '">' + entry.effects.map(function (eff) {
+      var kind = KIND_LABEL[eff.kind] || eff.kind;
+      var op = OP_LABEL[eff.operation] || eff.operation;
+      var target = TARGET_LABEL[eff.target] || eff.target;
+      var rows = [];
+      var condition = conditionText(eff.condition);
+      if (condition) rows.push(["条件", condition]);
+      if (eff.delaySeconds !== null && eff.delaySeconds !== undefined) rows.push(["延迟", eff.delaySeconds + " 秒"]);
+      if (eff.durationSeconds !== null && eff.durationSeconds !== undefined) rows.push(["持续", eff.durationSeconds + " 秒"]);
+      if (eff.maxValue !== null && eff.maxValue !== undefined) rows.push(["上限", eff.maxValue + unitSuffix(eff.unit)]);
+      if (eff.stackable === false) rows.push(["叠加", "不可叠加"]);
+      if (eff.stackable === true) rows.push(["叠加", "可叠加"]);
+      var meta = rows.length
+        ? '<dl class="effect-meta">' + rows.map(function (row) {
+            return '<div class="meta-row"><dt>' + row[0] + "</dt><dd>" + esc(row[1]) + "</dd></div>";
+          }).join("") + "</dl>"
+        : "";
+      var note = eff.note ? '<p class="effect-note">' + esc(eff.note) + "</p>" : "";
+      return '<article class="effect">' +
+        '<div class="effect-head"><div><div class="effect-label">' + esc(humanizeStat(eff.stat)) +
+        '</div><div class="effect-key">' + esc(eff.stat) + "</div></div>" +
+        '<div class="effect-val ' + valClass + '">' + esc(valueText(eff)) + "</div></div>" +
+        '<div class="effect-sub"><span class="kind">' + kind + "</span><span>" + op +
+        "</span><span>" + target + "</span></div>" +
+        meta + note + "</article>";
+    }).join("") + "</div>";
+  }
+
+  function renderJson(entry) {
+    return '<div class="json-wrap"><button type="button" class="btn small" data-copy-json>复制 JSON</button>' +
+      '<pre class="json-view">' + esc(JSON.stringify(entry, null, 2)) + "</pre></div>";
+  }
+
+  function compareText(entry) {
+    var l = entry.localizations;
+    return [
+      "亚服 " + l.asia.locale, l.asia.name, "", l.asia.description,
+      "", "国服 " + l.cn.locale, l.cn.name, "", l.cn.description,
+      "", "欧服 " + l.eu.locale, l.eu.name, "", l.eu.description
+    ].join("\n");
+  }
+
+  function renderDetail(animate) {
+    var entry = byId[state.selectedId];
+    if (!entry) {
+      detail.innerHTML = '<div class="empty"><div class="empty-num">!</div>' +
+        '<div class="empty-title">未找到该技能</div></div>';
+      return;
+    }
+    var l = entry.localizations;
+    var names = [l.asia.name, l.cn.name, l.eu.name];
+    var uniqueNames = Object.keys(names.reduce(function (map, name) { map[name] = 1; return map; }, {})).length;
+    var diffText = uniqueNames > 1 ? "名称差异 / " + uniqueNames + " 种写法" : "名称一致 / 三地区";
+    var diffClass = uniqueNames > 1 ? " changed" : "";
+    var scopeBadge = entry.scope === "special"
+      ? '<span class="badge special">特殊特性</span>'
+      : '<span class="badge">' + esc(SCOPE_LABEL[entry.scope] || entry.scope) + "</span>";
+    var badges = [
+      '<span class="badge">' + esc(ROLE_LABELS[entry.qualification] ? ROLE_LABELS[entry.qualification].cn : entry.qualification) + "</span>",
+      scopeBadge,
+      '<span class="badge ' + (entry.effectType === "situational" ? "sit" : "perm") + '">' + esc(TYPE_LABEL[entry.effectType]) + "</span>"
+    ].join("");
+
+    var regions = ["asia", "cn", "eu"].map(function (region) {
+      var r = l[region];
+      return '<article class="region">' +
+        '<header class="region-head"><div><div class="region-label">' + REGION_LABEL[region] +
+        '</div><div class="region-code">' + esc(r.locale) + "</div></div>" +
+        '<button type="button" class="btn small" data-copy-region="' + region +
+        '" aria-label="复制' + REGION_LABEL[region] + '描述">复制</button></header>' +
+        '<h2 class="region-title">' + esc(r.name) + "</h2>" +
+        '<p class="region-desc">' + highlightValues(r.description, entry.effectType) + "</p></article>";
+    }).join("");
+
+    var body = state.tab === "json" ? renderJson(entry) : renderEffects(entry);
+    var watermark = entry.icon
+      ? '<img class="watermark" src="' + esc(entry.icon) + '" alt="" aria-hidden="true">'
+      : "";
+
+    detail.innerHTML =
+      '<div class="detail-head">' + watermark +
+        '<div class="detail-icon">' + iconMarkup(entry, 52) + "</div>" +
+        "<div><div class=\"kicker\">" + (entry.trainable ? "CREW PERK" : "SPECIAL FEATURE") +
+        '<span class="id">' + esc(entry.id) + "</span></div>" +
+        "<h1>" + esc(l.asia.name) + '<span class="en">' + esc(l.eu.name) + "</span></h1>" +
+        '<div class="badges">' + badges + "</div></div>" +
+        '<div class="detail-actions"><button type="button" class="btn" data-copy-all>复制三地区对照</button></div>' +
+      "</div>" +
+      '<section class="compare"><div class="section-head">' +
+        '<div class="section-title-group"><h2 class="section-title">三地区描述对照</h2>' +
+          '<span class="legend"><span class="val-sit">触发式</span><span class="legend-slash">/</span><span class="val-perm">永久</span></span></div>' +
+        '<span class="name-diff' + diffClass + '">' + esc(diffText) + "</span></div>" +
+        '<div class="regions">' + regions + "</div></section>" +
+      '<section class="effects-section"><div class="section-head">' +
+        '<h2 class="section-title">结构化效果 / ' + entry.effects.length + " 条</h2>" +
+        '<div class="tabs"><button type="button" class="tab' + (state.tab === "structured" ? " is-active" : "") +
+        '" data-tab="structured" aria-pressed="' + (state.tab === "structured") + '">结构化</button><button type="button" class="tab' +
+        (state.tab === "json" ? " is-active" : "") + '" data-tab="json" aria-pressed="' + (state.tab === "json") + '">原始 JSON</button></div></div>' +
+        (entry.effects.length ? body : '<div class="empty"><div class="empty-title">该条目没有结构化效果</div></div>') +
+      "</section>";
+
+    if (animate) {
+      detail.classList.remove("enter");
+      void detail.offsetWidth;
+      detail.classList.add("enter");
+    } else {
+      detail.classList.remove("enter");
+    }
+  }
+
+  function setHash(id) {
+    try {
+      history.replaceState(null, "", "#" + encodeURIComponent(id));
+    } catch (err) {
+      location.hash = id;
+    }
+  }
+
+  function select(id, options) {
+    if (!byId[id]) return;
+    var opts = Object.assign({ animate: true, hash: true }, options || {});
+    state.selectedId = id;
+    if (opts.hash) setHash(id);
+    if (listEl.querySelector('[data-id="' + id + '"]')) updateActiveItem();
+    else renderList();
+    renderDetail(opts.animate);
+    var item = listEl.querySelector('[data-id="' + id + '"]');
+    if (item && item.scrollIntoView) item.scrollIntoView({ block: "nearest" });
+  }
+
+  function updateClear() {
+    clearBtn.classList.toggle("is-visible", search.value.length > 0);
+  }
+
+  function updateActiveItem() {
+    listEl.querySelectorAll("[data-id]").forEach(function (button) {
+      var active = button.dataset.id === state.selectedId;
+      button.classList.toggle("is-active", active);
+      button.setAttribute("aria-current", active ? "true" : "false");
+    });
+  }
+
+  function applyFilters() {
+    state.q = search.value.trim();
+    var previousId = state.selectedId;
+    var list = filtered();
+    if (list.length && !list.some(function (e) { return e.id === state.selectedId; })) {
+      state.selectedId = list[0].id;
+    }
+    syncFilterActive();
+    renderList();
+    if (state.selectedId !== previousId) renderDetail(false);
+    updateClear();
+  }
+
+  function copyText(text, button) {
+    function done() {
+      if (!button) return;
+      var original = button.textContent;
+      button.textContent = "已复制";
+      button.disabled = true;
+      window.setTimeout(function () {
+        button.textContent = original;
+        button.disabled = false;
+      }, 1200);
+    }
+    function fallback() {
+      var area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.top = "-1000px";
+      area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      try { document.execCommand("copy"); } catch (err) { /* noop */ }
+      document.body.removeChild(area);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function () { fallback(); done(); });
+    } else {
+      fallback();
+      done();
+    }
+  }
+
+  function move(delta) {
+    var list = filtered();
+    if (!list.length) return;
+    var index = list.findIndex(function (e) { return e.id === state.selectedId; });
+    if (index < 0) index = 0;
+    else index = (index + delta + list.length) % list.length;
+    select(list[index].id);
+  }
+
+  search.addEventListener("input", applyFilters);
+  clearBtn.addEventListener("click", function () {
+    search.value = "";
+    search.focus();
+    applyFilters();
+  });
+
+  roleFilters.addEventListener("click", function (ev) {
+    var button = ev.target.closest("[data-role]");
+    if (!button) return;
+    state.role = button.dataset.role;
+    applyFilters();
+  });
+
+  typeFilters.addEventListener("click", function (ev) {
+    var button = ev.target.closest("[data-type]");
+    if (!button) return;
+    state.type = button.dataset.type;
+    applyFilters();
+  });
+
+  listEl.addEventListener("click", function (ev) {
+    var reset = ev.target.closest("[data-reset]");
+    if (reset) {
+      search.value = "";
+      state.q = "";
+      state.role = "all";
+      state.type = "all";
+      applyFilters();
+      search.focus();
+      return;
+    }
+    var item = ev.target.closest("[data-id]");
+    if (item) select(item.dataset.id);
+  });
+
+  detail.addEventListener("click", function (ev) {
+    var entry = byId[state.selectedId];
+    if (!entry) return;
+
+    var regionButton = ev.target.closest("[data-copy-region]");
+    if (regionButton) {
+      var region = regionButton.dataset.copyRegion;
+      var r = entry.localizations[region];
+      copyText(REGION_LABEL[region] + " " + r.locale + "\n" + r.name + "\n\n" + r.description, regionButton);
+      return;
+    }
+    if (ev.target.closest("[data-copy-all]")) {
+      copyText(compareText(entry), ev.target.closest("[data-copy-all]"));
+      return;
+    }
+    if (ev.target.closest("[data-copy-json]")) {
+      copyText(JSON.stringify(entry, null, 2), ev.target.closest("[data-copy-json]"));
+      return;
+    }
+    var tab = ev.target.closest("[data-tab]");
+    if (tab) {
+      state.tab = tab.dataset.tab;
+      renderDetail(false);
+    }
+  });
+
+  document.addEventListener("keydown", function (ev) {
+    var tag = document.activeElement ? document.activeElement.tagName : "";
+    var inField = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT";
+
+    if (ev.key === "/" && !inField) {
+      ev.preventDefault();
+      search.focus();
+      return;
+    }
+    if (inField) {
+      if (ev.key === "Escape" && document.activeElement === search) {
+        search.value = "";
+        applyFilters();
+        search.blur();
+      }
+      return;
+    }
+    if (ev.key === "ArrowDown" || ev.key === "j") {
+      ev.preventDefault();
+      move(1);
+    } else if (ev.key === "ArrowUp" || ev.key === "k") {
+      ev.preventDefault();
+      move(-1);
+    }
+  });
+
+  window.addEventListener("hashchange", function () {
+    var id = decodeURIComponent(location.hash.replace(/^#/, ""));
+    if (byId[id] && id !== state.selectedId) select(id, { hash: false, animate: true });
+  });
+
+  document.getElementById("statEntries").textContent = entries.length;
+  document.getElementById("statEffects").textContent = entries.reduce(function (sum, e) {
+    return sum + e.effects.length;
+  }, 0);
+
+  var initial = decodeURIComponent(location.hash.replace(/^#/, ""));
+  state.selectedId = byId[initial] ? initial : entries[0].id;
+  renderFilters();
+  renderList();
+  renderDetail(true);
+})();
+</script>
+</body>
+</html>

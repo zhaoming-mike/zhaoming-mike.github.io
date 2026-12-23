@@ -1,8 +1,8 @@
 ﻿const VEHICLES_JSON = {
     "meta": {
-        "total": 1050,
-        "page_total": 1050,
-        "count": 1050,
+        "total": 1052,
+        "page_total": 1052,
+        "count": 1052,
         "limit": 1,
         "page": null
     },
@@ -148984,6 +148984,715 @@
                 "max_weight": 0
             },
             "turrets": []
+        },
+        "65921": {
+            "is_wheeled": false,
+            "radios": [
+                5255
+            ],
+            "is_premium": true,
+            "tag": "S40_Tornrigg",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/sweden-S40_Tornrigg.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/sweden-S40_Tornrigg.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/sweden-S40_Tornrigg.png"
+            },
+            "tank_id": 65921,
+            "suspensions": [
+                16002
+            ],
+            "provisions": [
+                48891,
+                5378811,
+                47099,
+                5631995,
+                52987,
+                26107,
+                26363,
+                26619,
+                26875,
+                27131,
+                27387,
+                27643,
+                27899,
+                28155,
+                28411,
+                12283,
+                28923,
+                17147,
+                12795,
+                29435,
+                29691,
+                16123,
+                29947,
+                29179,
+                30203,
+                14331,
+                5634299,
+                14843,
+                5631739,
+                15355,
+                5631483,
+                52475,
+                251,
+                46075,
+                507,
+                16891,
+                763,
+                5377019,
+                1019,
+                230651,
+                1531,
+                5377275,
+                5376507,
+                51963,
+                52219,
+                52731,
+                11771,
+                28667,
+                5377787,
+                5378043,
+                1275,
+                5378299,
+                5377531,
+                5378555,
+                28665,
+                23289,
+                39161,
+                39929,
+                29433,
+                40185,
+                40441,
+                40697,
+                40953,
+                41209,
+                29689,
+                41465,
+                25593,
+                25849,
+                29945,
+                26361,
+                27129,
+                27385,
+                30201,
+                27641,
+                11513,
+                28153,
+                12025,
+                24313,
+                12281,
+                30457,
+                12537,
+                29177,
+                13049,
+                14329,
+                13305,
+                13561,
+                13817,
+                11257,
+                14073,
+                30713,
+                14585,
+                39673,
+                14841,
+                30969,
+                15097,
+                23801,
+                27897,
+                16121,
+                31225,
+                16377,
+                11769,
+                24825,
+                31481,
+                15353,
+                28409,
+                18681,
+                31737,
+                22009,
+                19193,
+                19705,
+                20729,
+                28921,
+                21241,
+                39417,
+                38905,
+                38649,
+                22521,
+                17913
+            ],
+            "engines": [
+                15237
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ",
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "gunner": "พลปืน",
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "gunner"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ"
+                    },
+                    "member_id": "driver"
+                }
+            ],
+            "type": "mediumTank",
+            "guns": [
+                16260
+            ],
+            "multination": null,
+            "description": "由博福斯公司和赫格隆公司合作研发，该项目提议将UDES 15/16的炮塔安装在自行反坦克炮Ikv 91的底盘上，以测试其性能。该坦克旨在提供快速、高机动性的反坦克防御，但该计划最终仅停留在蓝图阶段。",
+            "short_name": "Tornrigg",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "16002": {
+                    "name": "Tornrigg",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 60000,
+                    "module_id": 16002,
+                    "type": "vehicleChassis"
+                },
+                "12931": {
+                    "name": "Tornrigg",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 60000,
+                    "module_id": 12931,
+                    "type": "vehicleTurret"
+                },
+                "16260": {
+                    "name": "Bofors 120mm B",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 200000,
+                    "module_id": 16260,
+                    "type": "vehicleGun"
+                },
+                "15237": {
+                    "name": "Volvo Penta TD 120 A",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 90000,
+                    "module_id": 15237,
+                    "type": "vehicleEngine"
+                },
+                "5255": {
+                    "name": "Ra 421 B",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 40000,
+                    "module_id": 5255,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "sweden",
+            "tier": 9,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "Tornrigg",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "Volvo Penta TD 120 A",
+                    "power": 330,
+                    "weight": 1300,
+                    "tag": "Volvo_Penta_TD_120_A",
+                    "fire_chance": 0.15,
+                    "tier": 9
+                },
+                "siege": null,
+                "max_ammo": 40,
+                "suspension": {
+                    "name": "Tornrigg",
+                    "weight": 4750,
+                    "load_limit": 0,
+                    "tag": "Chassis_S40_Tornrigg",
+                    "traverse_speed": 40,
+                    "tier": 9,
+                    "steering_lock_angle": 0
+                },
+                "weight": 19000,
+                "armor": {
+                    "turret": {
+                        "front": 100,
+                        "sides": 40,
+                        "rear": 20
+                    },
+                    "hull": {
+                        "front": 70,
+                        "sides": 50,
+                        "rear": 40
+                    }
+                },
+                "hp": 1600,
+                "modules": {
+                    "gun_id": 16260,
+                    "suspension_id": 16002,
+                    "turret_id": 12931,
+                    "radio_id": 5255,
+                    "engine_id": 15237
+                },
+                "gun": {
+                    "move_down_arc": 6,
+                    "caliber": 120,
+                    "name": "Bofors 120mm B",
+                    "weight": 1670,
+                    "move_up_arc": 15,
+                    "fire_rate": 4.2,
+                    "dispersion": 0.34,
+                    "tag": "_120mm_Bofors_B",
+                    "traverse_speed": 20,
+                    "reload_time": 14.3,
+                    "tier": 9,
+                    "aim_time": 2.7
+                },
+                "turret": {
+                    "name": "Tornrigg",
+                    "weight": 7500,
+                    "view_range": 390,
+                    "hp": 320,
+                    "tag": "Turret_1_S40_Tornrigg",
+                    "traverse_speed": 36,
+                    "traverse_right_arc": 180,
+                    "tier": 9,
+                    "traverse_left_arc": 180
+                },
+                "hull_weight": 3380,
+                "radio": {
+                    "tier": 9,
+                    "signal_range": 670,
+                    "tag": "Ra_421_B",
+                    "name": "Ra 421 B",
+                    "weight": 100
+                },
+                "rapid": null,
+                "speed_forward": 50,
+                "hull_hp": 1280,
+                "speed_backward": 20,
+                "ammo": [
+                    {
+                        "penetration": [
+                            182,
+                            243,
+                            304
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING",
+                        "damage": [
+                            330,
+                            440,
+                            550
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            206,
+                            275,
+                            344
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING_CR",
+                        "damage": [
+                            330,
+                            440,
+                            550
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            45,
+                            60,
+                            75
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            398,
+                            530,
+                            663
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": [
+                12931
+            ]
+        },
+        "68417": {
+            "is_wheeled": true,
+            "radios": [
+                17479
+            ],
+            "is_premium": true,
+            "tag": "F106_Panhard_EBR_75_Mle1954_CFE_W",
+            "images": {
+                "small_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/small/france-F106_Panhard_EBR_75_Mle1954_CFE_W.png",
+                "contour_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/contour/france-F106_Panhard_EBR_75_Mle1954_CFE_W.png",
+                "big_icon": "http://api.worldoftanks.asia/static/2.77.0/wot/encyclopedia/vehicle/france-F106_Panhard_EBR_75_Mle1954_CFE_W.png"
+            },
+            "tank_id": 68417,
+            "suspensions": [
+                49474
+            ],
+            "provisions": [
+                48891,
+                5378811,
+                5631995,
+                28155,
+                52987,
+                26107,
+                26363,
+                26619,
+                26875,
+                27643,
+                230651,
+                27899,
+                11771,
+                28411,
+                12283,
+                28923,
+                17147,
+                12795,
+                29435,
+                29691,
+                29947,
+                29179,
+                30203,
+                47099,
+                5634299,
+                14843,
+                5631739,
+                15355,
+                5631483,
+                52475,
+                251,
+                46075,
+                507,
+                16891,
+                763,
+                5377019,
+                1019,
+                1275,
+                1531,
+                5377275,
+                5376507,
+                52219,
+                14331,
+                3579,
+                52731,
+                28667,
+                5377787,
+                5378043,
+                5378299,
+                5377531,
+                27387,
+                5378555,
+                23289,
+                29433,
+                40185,
+                40441,
+                40697,
+                40953,
+                41209,
+                41465,
+                25849,
+                26361,
+                27129,
+                27385,
+                27641,
+                11513,
+                28153,
+                12025,
+                24313,
+                30457,
+                12537,
+                29177,
+                24057,
+                13049,
+                13305,
+                30713,
+                30201,
+                11257,
+                14073,
+                14329,
+                14585,
+                39161,
+                14841,
+                30969,
+                15097,
+                15353,
+                27897,
+                16121,
+                31225,
+                16377,
+                24825,
+                28409,
+                18681,
+                31737,
+                19193,
+                19449,
+                28921,
+                12281,
+                38905,
+                38649,
+                22521,
+                22009
+            ],
+            "engines": [
+                35397
+            ],
+            "crew": [
+                {
+                    "roles": {
+                        "commander": "ผู้บังคับการ",
+                        "loader": "พลบรรจุ"
+                    },
+                    "member_id": "commander"
+                },
+                {
+                    "roles": {
+                        "gunner": "พลปืน"
+                    },
+                    "member_id": "gunner"
+                },
+                {
+                    "roles": {
+                        "driver": "พลขับ"
+                    },
+                    "member_id": "driver"
+                },
+                {
+                    "roles": {
+                        "radioman": "พลวิทยุ"
+                    },
+                    "member_id": "radioman"
+                }
+            ],
+            "type": "lightTank",
+            "guns": [
+                34372
+            ],
+            "multination": null,
+            "description": "\"珠降陈塘，莲塑仙躯，容如琼玉，气贯苍旻。\n\n少时轻狂，违逆苍穹，搅沧溟而惊水族，历剔骨之惨劫；孰料劫消运转，借荷叶以重凝血肉，超凡入圣，登列仙班。\n\n足踏风火双轮，寄电掣星驰之迅；肩绕混天红绫，呈卷浪缚魔之能；手执火尖锋刃，芒寒九天，曜彩逾日；腕悬乾坤金圈，辉映周身，力敌万钧，器魂相契，内外无间。\n\n镇海除妖，安靖黎元，荡邪诛祟，息乱宁疆。抱赤忱，存铮骨，性桀骜，志凌霄，不惮雷霆威，敢为正道先。\n\n百代相传，宇内共仰，古语有云：\"双轮踏火冲云表，我命由己不由天！\"今兹三坛海会大神，英名赫奕，助君驰骋旷野，战无不胜，奏凯荣归！\"",
+            "short_name": "Wind-And-Fire Wheels",
+            "is_premium_igr": false,
+            "next_tanks": null,
+            "modules_tree": {
+                "49474": {
+                    "name": "กงล้อลมและไฟ",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 30000,
+                    "module_id": 49474,
+                    "type": "vehicleChassis"
+                },
+                "42819": {
+                    "name": "กงล้อลมและไฟ",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 30000,
+                    "module_id": 42819,
+                    "type": "vehicleTurret"
+                },
+                "34372": {
+                    "name": "75 mm SA50 mle. 54",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 110000,
+                    "module_id": 34372,
+                    "type": "vehicleGun"
+                },
+                "35397": {
+                    "name": "Panhard 12H 6000 mle. 54",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 55000,
+                    "module_id": 35397,
+                    "type": "vehicleEngine"
+                },
+                "17479": {
+                    "name": "SCR-528 Fr",
+                    "next_modules": null,
+                    "next_tanks": null,
+                    "is_default": true,
+                    "price_xp": 0,
+                    "price_credit": 54000,
+                    "module_id": 17479,
+                    "type": "vehicleRadio"
+                }
+            },
+            "nation": "france",
+            "tier": 8,
+            "prices_xp": null,
+            "is_gift": false,
+            "name": "Wind-And-Fire Wheels",
+            "price_gold": null,
+            "price_credit": null,
+            "default_profile": {
+                "engine": {
+                    "name": "Panhard 12H 6000 mle. 54",
+                    "power": 525,
+                    "weight": 279,
+                    "tag": "Panhard_12H_6000_54_CFE_W",
+                    "fire_chance": 0.2,
+                    "tier": 8
+                },
+                "siege": null,
+                "max_ammo": 56,
+                "suspension": {
+                    "name": "กงล้อลมและไฟ",
+                    "weight": 3000,
+                    "load_limit": 0,
+                    "tag": "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W",
+                    "traverse_speed": 0,
+                    "tier": 8,
+                    "steering_lock_angle": 33
+                },
+                "weight": 15000,
+                "armor": {
+                    "turret": {
+                        "front": 40,
+                        "sides": 20,
+                        "rear": 20
+                    },
+                    "hull": {
+                        "front": 40,
+                        "sides": 16,
+                        "rear": 40
+                    }
+                },
+                "hp": 950,
+                "modules": {
+                    "gun_id": 34372,
+                    "suspension_id": 49474,
+                    "turret_id": 42819,
+                    "radio_id": 17479,
+                    "engine_id": 35397
+                },
+                "gun": {
+                    "move_down_arc": 8,
+                    "caliber": 75,
+                    "name": "75 mm SA50 mle. 54",
+                    "weight": 988,
+                    "move_up_arc": 12,
+                    "fire_rate": 10.91,
+                    "dispersion": 0.38,
+                    "tag": "_75mm_SA50_mle_54_CFE_W",
+                    "traverse_speed": 35,
+                    "reload_time": 9.5,
+                    "tier": 8,
+                    "aim_time": 1.2
+                },
+                "turret": {
+                    "name": "กงล้อลมและไฟ",
+                    "weight": 2900,
+                    "view_range": 310,
+                    "hp": 190,
+                    "tag": "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W",
+                    "traverse_speed": 66,
+                    "traverse_right_arc": 180,
+                    "tier": 8,
+                    "traverse_left_arc": 180
+                },
+                "hull_weight": 7478,
+                "radio": {
+                    "tier": 10,
+                    "signal_range": 750,
+                    "tag": "SCR_528_Fr_CFE_W",
+                    "name": "SCR-528 Fr",
+                    "weight": 80
+                },
+                "rapid": {
+                    "speed_backward": 80,
+                    "switch_off_time": 0.0,
+                    "switch_on_time": 0.0,
+                    "speed_forward": 80,
+                    "suspension_steering_lock_angle": 15
+                },
+                "speed_forward": 60,
+                "hull_hp": 760,
+                "speed_backward": 60,
+                "ammo": [
+                    {
+                        "penetration": [
+                            135,
+                            180,
+                            225
+                        ],
+                        "stun": null,
+                        "type": "ARMOR_PIERCING_CR",
+                        "damage": [
+                            131,
+                            175,
+                            219
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            165,
+                            220,
+                            275
+                        ],
+                        "stun": null,
+                        "type": "HOLLOW_CHARGE",
+                        "damage": [
+                            131,
+                            175,
+                            219
+                        ]
+                    },
+                    {
+                        "penetration": [
+                            56,
+                            75,
+                            94
+                        ],
+                        "stun": null,
+                        "type": "HIGH_EXPLOSIVE",
+                        "damage": [
+                            195,
+                            260,
+                            325
+                        ]
+                    }
+                ],
+                "max_weight": 0
+            },
+            "turrets": [
+                42819
+            ]
         }
     }
 };

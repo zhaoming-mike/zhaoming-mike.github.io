@@ -20,6 +20,8 @@ const NEWEST_TANK_BATCHES = [
             70689,  // 美国 VIII XM94 Shadow 中坦
             71169,  // 苏联 III T-26A 轻坦
             71713,  // 美国 II Christie M1921 坦歼
+            65921,  // 瑞典 IX Tornrigg 中坦
+            68417,  // 法国 VIII Wind-And-Fire Wheels 轻坦
         ]
     },
     {

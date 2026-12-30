@@ -1,82 +1,128 @@
 {
-  "collected_at": "2026-12-26T10:05:15.215Z",
+  "collected_at": "2026-12-27T10:05:35.420Z",
   "source": "tomato.gg (api.tomato.gg JSON API)",
   "clan": {
     "clan_id": 2000020638,
     "tag": "NMOF",
     "name": "北冥有鱼"
   },
-  "total_members": 97,
-  "success": 85,
-  "failed": 12,
+  "total_members": 99,
+  "success": 95,
+  "failed": 4,
   "data": {
+    "2000136954": {
+      "player_id": 2000136954,
+      "username": "StrikeEagle",
+      "server": "asia",
+      "recent_60d": {
+        "battles": 50,
+        "winrate": 48,
+        "dpg": 534,
+        "wn8": 784,
+        "wnx": 621,
+        "wins": 24,
+        "losses": 26,
+        "totalDamage": 26705,
+        "totalFrags": 19,
+        "totalSurvived": 13,
+        "totalSpotted": 43,
+        "totalAssist": 19522,
+        "avgTier": 6.52,
+        "survivalRate": 26,
+        "frags": 0.38,
+        "spots": 0.86,
+        "assist": null,
+        "kd": 0.51,
+        "diff_battles": 0,
+        "diff_dpg": null
+      },
+      "overall": {
+        "battles": 6027,
+        "winrate": 50.54,
+        "wn8": 1076,
+        "wnx": 827,
+        "avgTier": 5.66,
+        "wins": 3046,
+        "losses": 2883,
+        "totalDamage": 3662456,
+        "totalFrags": 5367,
+        "totalSurvived": 2020,
+        "totalSpotted": 5099,
+        "totalAssist": 879591
+      },
+      "tanks_recent": []
+    },
     "2001643486": {
       "player_id": 2001643486,
       "username": "bonwang",
       "server": "asia",
       "recent_60d": {
-        "battles": 646,
-        "winrate": 41.64,
-        "dpg": 1013,
-        "wn8": 715,
-        "wnx": 685,
-        "wins": 269,
-        "losses": 377,
-        "totalDamage": 654372,
-        "totalFrags": 303,
-        "totalSurvived": 121,
-        "totalSpotted": 580,
-        "totalAssist": 215662,
-        "avgTier": 8.72,
-        "survivalRate": 18.73,
-        "frags": 0.47,
+        "battles": 675,
+        "winrate": 41.63,
+        "dpg": 1007,
+        "wn8": 712,
+        "wnx": 688,
+        "wins": 281,
+        "losses": 394,
+        "totalDamage": 679463,
+        "totalFrags": 321,
+        "totalSurvived": 127,
+        "totalSpotted": 607,
+        "totalAssist": 226361,
+        "avgTier": 8.73,
+        "survivalRate": 18.81,
+        "frags": 0.48,
         "spots": 0.9,
         "assist": null,
-        "kd": 0.58,
-        "diff_battles": 647,
-        "diff_dpg": 1011
+        "kd": 0.59,
+        "diff_battles": 654,
+        "diff_dpg": 1009
       },
       "overall": {
-        "battles": 32216,
+        "battles": 32232,
         "winrate": 48.19,
         "wn8": 995,
         "wnx": 841,
         "avgTier": 7.26,
-        "wins": 15525,
-        "losses": 16172,
-        "totalDamage": 26107745,
-        "totalFrags": 21330,
-        "totalSurvived": 8211,
-        "totalSpotted": 31175,
-        "totalAssist": 7332111
+        "wins": 15533,
+        "losses": 16180,
+        "totalDamage": 26120621,
+        "totalFrags": 21336,
+        "totalSurvived": 8215,
+        "totalSpotted": 31180,
+        "totalAssist": 7338315
       },
       "tanks_recent": [
         {
           "tank_id": 32273,
-          "battles": 16
+          "battles": 19
         },
         {
           "tank_id": 36129,
-          "battles": 14
+          "battles": 15
         },
         {
           "tank_id": 8545,
-          "battles": 13
+          "battles": 11
         },
         {
           "tank_id": 4993,
           "battles": 8
         },
         {
+          "tank_id": 13905,
+          "battles": 6
+        },
+        {
+          "tank_id": 11857,
+          "battles": 4
+        },
+        {
           "tank_id": 19281,
-          "battles": 5
+          "battles": 4
         },
         {
           "tank_id": 50209,
-          "battles": 5
-        },
-        {
-          "tank_id": 59937,
           "battles": 4
         },
         {
@@ -92,7 +138,7 @@
           "battles": 3
         },
         {
-          "tank_id": 11857,
+          "tank_id": 3649,
           "battles": 2
         },
         {
@@ -101,6 +147,10 @@
         },
         {
           "tank_id": 57153,
+          "battles": 2
+        },
+        {
+          "tank_id": 59937,
           "battles": 2
         },
         {
@@ -121,10 +171,6 @@
         },
         {
           "tank_id": 9489,
-          "battles": 1
-        },
-        {
-          "tank_id": 13905,
           "battles": 1
         },
         {
@@ -166,57 +212,89 @@
       "username": "Defenderx01",
       "server": "asia",
       "recent_60d": {
-        "battles": 314,
-        "winrate": 42.99,
-        "dpg": 1248,
-        "wn8": 868,
-        "wnx": 820,
-        "wins": 135,
-        "losses": 179,
-        "totalDamage": 391870,
-        "totalFrags": 162,
-        "totalSurvived": 42,
-        "totalSpotted": 461,
-        "totalAssist": 145207,
-        "avgTier": 9.33,
-        "survivalRate": 13.38,
-        "frags": 0.52,
-        "spots": 1.47,
+        "battles": 331,
+        "winrate": 43.81,
+        "dpg": 1264,
+        "wn8": 900,
+        "wnx": 859,
+        "wins": 145,
+        "losses": 186,
+        "totalDamage": 418348,
+        "totalFrags": 179,
+        "totalSurvived": 45,
+        "totalSpotted": 497,
+        "totalAssist": 159951,
+        "avgTier": 9.35,
+        "survivalRate": 13.6,
+        "frags": 0.54,
+        "spots": 1.5,
         "assist": null,
-        "kd": 0.6,
-        "diff_battles": 316,
-        "diff_dpg": 1246
+        "kd": 0.63,
+        "diff_battles": 312,
+        "diff_dpg": 1239
       },
       "overall": {
-        "battles": 20812,
-        "winrate": 46.97,
-        "wn8": 923,
-        "wnx": 846,
+        "battles": 20829,
+        "winrate": 46.98,
+        "wn8": 924,
+        "wnx": 848,
         "avgTier": 8.89,
-        "wins": 9775,
-        "losses": 10699,
-        "totalDamage": 22375289,
-        "totalFrags": 11967,
-        "totalSurvived": 3365,
-        "totalSpotted": 34459,
-        "totalAssist": 8794753
+        "wins": 9785,
+        "losses": 10706,
+        "totalDamage": 22401767,
+        "totalFrags": 11984,
+        "totalSurvived": 3368,
+        "totalSpotted": 34495,
+        "totalAssist": 8809497
       },
       "tanks_recent": [
+        {
+          "tank_id": 66353,
+          "battles": 7
+        },
         {
           "tank_id": 12305,
           "battles": 5
         },
         {
-          "tank_id": 66353,
-          "battles": 4
+          "tank_id": 66625,
+          "battles": 3
         },
         {
-          "tank_id": 19729,
-          "battles": 3
+          "tank_id": 16897,
+          "battles": 2
         },
         {
           "tank_id": 32529,
           "battles": 2
+        },
+        {
+          "tank_id": 10801,
+          "battles": 1
+        },
+        {
+          "tank_id": 11313,
+          "battles": 1
+        },
+        {
+          "tank_id": 19729,
+          "battles": 1
+        },
+        {
+          "tank_id": 58961,
+          "battles": 1
+        },
+        {
+          "tank_id": 61729,
+          "battles": 1
+        },
+        {
+          "tank_id": 67121,
+          "battles": 1
+        },
+        {
+          "tank_id": 67585,
+          "battles": 1
         }
       ]
     },
@@ -225,57 +303,81 @@
       "username": "jay803702",
       "server": "asia",
       "recent_60d": {
-        "battles": 1217,
-        "winrate": 50.37,
-        "dpg": 1695,
-        "wn8": 1535,
-        "wnx": 1484,
-        "wins": 613,
-        "losses": 604,
-        "totalDamage": 2062392,
-        "totalFrags": 912,
-        "totalSurvived": 222,
-        "totalSpotted": 1566,
-        "totalAssist": 503127,
-        "avgTier": 8.8,
-        "survivalRate": 18.24,
-        "frags": 0.75,
-        "spots": 1.29,
+        "battles": 1339,
+        "winrate": 49.96,
+        "dpg": 1621,
+        "wn8": 1458,
+        "wnx": 1389,
+        "wins": 669,
+        "losses": 670,
+        "totalDamage": 2169893,
+        "totalFrags": 941,
+        "totalSurvived": 226,
+        "totalSpotted": 1793,
+        "totalAssist": 536737,
+        "avgTier": 8.76,
+        "survivalRate": 16.88,
+        "frags": 0.7,
+        "spots": 1.34,
         "assist": null,
-        "kd": 0.92,
-        "diff_battles": 1190,
-        "diff_dpg": 1713
+        "kd": 0.85,
+        "diff_battles": 1339,
+        "diff_dpg": 1621
       },
       "overall": {
-        "battles": 22953,
-        "winrate": 49.97,
-        "wn8": 1531,
-        "wnx": 1420,
+        "battles": 23102,
+        "winrate": 49.94,
+        "wn8": 1526,
+        "wnx": 1415,
         "avgTier": 8.39,
-        "wins": 11470,
-        "losses": 11114,
-        "totalDamage": 32342526,
-        "totalFrags": 18316,
-        "totalSurvived": 5685,
-        "totalSpotted": 28363,
-        "totalAssist": 7728127
+        "wins": 11537,
+        "losses": 11195,
+        "totalDamage": 32474240,
+        "totalFrags": 18353,
+        "totalSurvived": 5689,
+        "totalSpotted": 28634,
+        "totalAssist": 7771832
       },
       "tanks_recent": [
         {
+          "tank_id": 38401,
+          "battles": 44
+        },
+        {
+          "tank_id": 60177,
+          "battles": 44
+        },
+        {
+          "tank_id": 67121,
+          "battles": 36
+        },
+        {
+          "tank_id": 54305,
+          "battles": 18
+        },
+        {
           "tank_id": 14609,
-          "battles": 10
+          "battles": 11
         },
         {
           "tank_id": 12305,
-          "battles": 7
+          "battles": 8
         },
         {
           "tank_id": 5505,
-          "battles": 2
+          "battles": 3
         },
         {
           "tank_id": 8193,
+          "battles": 3
+        },
+        {
+          "tank_id": 53921,
           "battles": 2
+        },
+        {
+          "tank_id": 2721,
+          "battles": 1
         },
         {
           "tank_id": 21841,
@@ -296,76 +398,76 @@
       "username": "eaglerx",
       "server": "asia",
       "recent_60d": {
-        "battles": 443,
-        "winrate": 47.4,
-        "dpg": 947,
-        "wn8": 1091,
-        "wnx": 1146,
-        "wins": 210,
-        "losses": 233,
-        "totalDamage": 419317,
-        "totalFrags": 301,
-        "totalSurvived": 133,
-        "totalSpotted": 280,
-        "totalAssist": 161030,
-        "avgTier": 7.38,
-        "survivalRate": 30.02,
-        "frags": 0.68,
-        "spots": 0.63,
+        "battles": 462,
+        "winrate": 47.19,
+        "dpg": 940,
+        "wn8": 1081,
+        "wnx": 1135,
+        "wins": 218,
+        "losses": 244,
+        "totalDamage": 434371,
+        "totalFrags": 311,
+        "totalSurvived": 138,
+        "totalSpotted": 296,
+        "totalAssist": 168008,
+        "avgTier": 7.39,
+        "survivalRate": 29.87,
+        "frags": 0.67,
+        "spots": 0.64,
         "assist": null,
-        "kd": 0.97,
-        "diff_battles": 443,
-        "diff_dpg": 947
+        "kd": 0.96,
+        "diff_battles": 447,
+        "diff_dpg": 946
       },
       "overall": {
-        "battles": 12359,
+        "battles": 12363,
         "winrate": 50.05,
-        "wn8": 1269,
+        "wn8": 1268,
         "wnx": 1195,
         "avgTier": 7.78,
-        "wins": 6186,
-        "losses": 5897,
-        "totalDamage": 14005550,
-        "totalFrags": 9985,
-        "totalSurvived": 3823,
+        "wins": 6188,
+        "losses": 5899,
+        "totalDamage": 14009189,
+        "totalFrags": 9987,
+        "totalSurvived": 3825,
         "totalSpotted": 9938,
-        "totalAssist": 3043530
+        "totalAssist": 3044313
       },
       "tanks_recent": [
         {
           "tank_id": 3969,
-          "battles": 21
-        },
-        {
-          "tank_id": 15377,
-          "battles": 13
+          "battles": 22
         },
         {
           "tank_id": 62497,
-          "battles": 13
-        },
-        {
-          "tank_id": 30481,
           "battles": 12
         },
         {
+          "tank_id": 15377,
+          "battles": 11
+        },
+        {
+          "tank_id": 30481,
+          "battles": 9
+        },
+        {
           "tank_id": 15649,
-          "battles": 10
-        },
-        {
-          "tank_id": 50977,
-          "battles": 6
-        },
-        {
-          "tank_id": 54289,
-          "battles": 6
-        },
-        {
-          "tank_id": 56081,
-          "battles": 5
+          "battles": 7
         },
         {
           "tank_id": 44289,
+          "battles": 4
+        },
+        {
+          "tank_id": 50977,
+          "battles": 4
+        },
+        {
+          "tank_id": 54289,
+          "battles": 4
+        },
+        {
+          "tank_id": 56081,
           "battles": 4
         },
         {
@@ -424,7 +526,7 @@
         "battles": 6311,
         "winrate": 46.51,
         "wn8": 536,
-        "wnx": 433,
+        "wnx": 434,
         "avgTier": 5.94,
         "wins": 2935,
         "losses": 3281,
@@ -434,24 +536,7 @@
         "totalSpotted": 3035,
         "totalAssist": 875415
       },
-      "tanks_recent": [
-        {
-          "tank_id": 1569,
-          "battles": 35
-        },
-        {
-          "tank_id": 6209,
-          "battles": 10
-        },
-        {
-          "tank_id": 4689,
-          "battles": 4
-        },
-        {
-          "tank_id": 16401,
-          "battles": 1
-        }
-      ]
+      "tanks_recent": []
     },
     "2003919670": {
       "player_id": 2003919670,
@@ -462,7 +547,7 @@
         "winrate": 48.76,
         "dpg": 1522,
         "wn8": 1754,
-        "wnx": 1863,
+        "wnx": 1865,
         "wins": 59,
         "losses": 62,
         "totalDamage": 184118,
@@ -476,14 +561,14 @@
         "spots": 1.26,
         "assist": null,
         "kd": 1.11,
-        "diff_battles": 126,
-        "diff_dpg": 1524
+        "diff_battles": 121,
+        "diff_dpg": 1522
       },
       "overall": {
         "battles": 15603,
         "winrate": 48.5,
         "wn8": 1236,
-        "wnx": 1157,
+        "wnx": 1158,
         "avgTier": 7.02,
         "wins": 7567,
         "losses": 7706,
@@ -496,35 +581,11 @@
       "tanks_recent": [
         {
           "tank_id": 7969,
-          "battles": 11
+          "battles": 10
         },
         {
           "tank_id": 68417,
           "battles": 2
-        },
-        {
-          "tank_id": 1841,
-          "battles": 1
-        },
-        {
-          "tank_id": 3425,
-          "battles": 1
-        },
-        {
-          "tank_id": 6497,
-          "battles": 1
-        },
-        {
-          "tank_id": 17473,
-          "battles": 1
-        },
-        {
-          "tank_id": 21281,
-          "battles": 1
-        },
-        {
-          "tank_id": 53361,
-          "battles": 1
         }
       ]
     },
@@ -533,49 +594,49 @@
       "username": "24KHandsome",
       "server": "asia",
       "recent_60d": {
-        "battles": 72,
-        "winrate": 31.94,
-        "dpg": 1305,
-        "wn8": 676,
-        "wnx": 648,
+        "battles": 75,
+        "winrate": 30.67,
+        "dpg": 1290,
+        "wn8": 666,
+        "wnx": 632,
         "wins": 23,
-        "losses": 49,
-        "totalDamage": 93966,
-        "totalFrags": 29,
+        "losses": 52,
+        "totalDamage": 96724,
+        "totalFrags": 30,
         "totalSurvived": 13,
-        "totalSpotted": 65,
-        "totalAssist": 24003,
+        "totalSpotted": 70,
+        "totalAssist": 24499,
         "avgTier": 9.97,
-        "survivalRate": 18.06,
+        "survivalRate": 17.33,
         "frags": 0.4,
-        "spots": 0.9,
+        "spots": 0.93,
         "assist": null,
-        "kd": 0.49,
-        "diff_battles": 70,
-        "diff_dpg": 1315
+        "kd": 0.48,
+        "diff_battles": 73,
+        "diff_dpg": 1299
       },
       "overall": {
-        "battles": 58347,
+        "battles": 58350,
         "winrate": 49.21,
         "wn8": 1078,
         "wnx": 1008,
         "avgTier": 7.11,
         "wins": 28713,
-        "losses": 28616,
-        "totalDamage": 48773242,
-        "totalFrags": 40946,
+        "losses": 28619,
+        "totalDamage": 48776000,
+        "totalFrags": 40947,
         "totalSurvived": 10856,
-        "totalSpotted": 76292,
-        "totalAssist": 19910455
+        "totalSpotted": 76297,
+        "totalAssist": 19910951
       },
       "tanks_recent": [
         {
           "tank_id": 32017,
-          "battles": 6
+          "battles": 7
         },
         {
           "tank_id": 6145,
-          "battles": 3
+          "battles": 2
         }
       ]
     },
@@ -584,40 +645,40 @@
       "username": "poisonfree",
       "server": "asia",
       "recent_60d": {
-        "battles": 896,
-        "winrate": 51.79,
-        "dpg": 1279,
-        "wn8": 1882,
-        "wnx": 1810,
-        "wins": 464,
-        "losses": 432,
-        "totalDamage": 1146315,
-        "totalFrags": 996,
-        "totalSurvived": 217,
-        "totalSpotted": 1155,
-        "totalAssist": 254936,
-        "avgTier": 6.68,
-        "survivalRate": 24.22,
+        "battles": 907,
+        "winrate": 51.93,
+        "dpg": 1277,
+        "wn8": 1874,
+        "wnx": 1796,
+        "wins": 471,
+        "losses": 436,
+        "totalDamage": 1157832,
+        "totalFrags": 1007,
+        "totalSurvived": 218,
+        "totalSpotted": 1173,
+        "totalAssist": 257057,
+        "avgTier": 6.69,
+        "survivalRate": 24.04,
         "frags": 1.11,
         "spots": 1.29,
         "assist": null,
-        "kd": 1.47,
-        "diff_battles": 897,
-        "diff_dpg": 1279
+        "kd": 1.46,
+        "diff_battles": 889,
+        "diff_dpg": 1275
       },
       "overall": {
-        "battles": 14453,
-        "winrate": 53.35,
-        "wn8": 1793,
-        "wnx": 1605,
+        "battles": 14464,
+        "winrate": 53.36,
+        "wn8": 1792,
+        "wnx": 1604,
         "avgTier": 6.53,
-        "wins": 7711,
-        "losses": 6524,
-        "totalDamage": 15686995,
-        "totalFrags": 14844,
-        "totalSurvived": 3749,
-        "totalSpotted": 19673,
-        "totalAssist": 3985421
+        "wins": 7718,
+        "losses": 6528,
+        "totalDamage": 15698512,
+        "totalFrags": 14855,
+        "totalSurvived": 3750,
+        "totalSpotted": 19691,
+        "totalAssist": 3987542
       },
       "tanks_recent": [
         {
@@ -630,22 +691,34 @@
         },
         {
           "tank_id": 65617,
-          "battles": 8
-        },
-        {
-          "tank_id": 769,
           "battles": 7
         },
         {
-          "tank_id": 70209,
-          "battles": 5
+          "tank_id": 769,
+          "battles": 6
+        },
+        {
+          "tank_id": 66097,
+          "battles": 6
         },
         {
           "tank_id": 17937,
           "battles": 4
         },
         {
-          "tank_id": 66097,
+          "tank_id": 22353,
+          "battles": 4
+        },
+        {
+          "tank_id": 30481,
+          "battles": 4
+        },
+        {
+          "tank_id": 53105,
+          "battles": 4
+        },
+        {
+          "tank_id": 70209,
           "battles": 4
         },
         {
@@ -661,15 +734,11 @@
           "battles": 3
         },
         {
-          "tank_id": 22353,
-          "battles": 3
+          "tank_id": 44289,
+          "battles": 2
         },
         {
-          "tank_id": 30481,
-          "battles": 3
-        },
-        {
-          "tank_id": 53105,
+          "tank_id": 46865,
           "battles": 2
         },
         {
@@ -681,14 +750,6 @@
           "battles": 1
         },
         {
-          "tank_id": 2113,
-          "battles": 1
-        },
-        {
-          "tank_id": 5249,
-          "battles": 1
-        },
-        {
           "tank_id": 6401,
           "battles": 1
         },
@@ -697,23 +758,7 @@
           "battles": 1
         },
         {
-          "tank_id": 7457,
-          "battles": 1
-        },
-        {
           "tank_id": 20257,
-          "battles": 1
-        },
-        {
-          "tank_id": 44289,
-          "battles": 1
-        },
-        {
-          "tank_id": 45569,
-          "battles": 1
-        },
-        {
-          "tank_id": 46865,
           "battles": 1
         },
         {
@@ -725,11 +770,11 @@
           "battles": 1
         },
         {
-          "tank_id": 60417,
+          "tank_id": 58913,
           "battles": 1
         },
         {
-          "tank_id": 61505,
+          "tank_id": 60417,
           "battles": 1
         }
       ]
@@ -739,45 +784,45 @@
       "username": "VTCA",
       "server": "asia",
       "recent_60d": {
-        "battles": 92,
-        "winrate": 58.7,
-        "dpg": 1650,
-        "wn8": 1421,
-        "wnx": 1369,
-        "wins": 54,
-        "losses": 38,
-        "totalDamage": 151806,
-        "totalFrags": 90,
-        "totalSurvived": 34,
-        "totalSpotted": 53,
-        "totalAssist": 32822,
-        "avgTier": 9.04,
-        "survivalRate": 36.96,
-        "frags": 0.98,
-        "spots": 0.58,
+        "battles": 94,
+        "winrate": 58.51,
+        "dpg": 1637,
+        "wn8": 1415,
+        "wnx": 1359,
+        "wins": 55,
+        "losses": 39,
+        "totalDamage": 153903,
+        "totalFrags": 91,
+        "totalSurvived": 35,
+        "totalSpotted": 54,
+        "totalAssist": 33055,
+        "avgTier": 9.02,
+        "survivalRate": 37.23,
+        "frags": 0.97,
+        "spots": 0.57,
         "assist": null,
-        "kd": 1.55,
-        "diff_battles": 44,
-        "diff_dpg": 1617
+        "kd": 1.54,
+        "diff_battles": 46,
+        "diff_dpg": 1592
       },
       "overall": {
-        "battles": 15205,
+        "battles": 15207,
         "winrate": 47.31,
         "wn8": 1064,
-        "wnx": 1007,
+        "wnx": 1008,
         "avgTier": 7.36,
-        "wins": 7194,
-        "losses": 7693,
-        "totalDamage": 14526485,
-        "totalFrags": 10900,
-        "totalSurvived": 4705,
-        "totalSpotted": 9181,
-        "totalAssist": 4153814
+        "wins": 7195,
+        "losses": 7694,
+        "totalDamage": 14528582,
+        "totalFrags": 10901,
+        "totalSurvived": 4706,
+        "totalSpotted": 9182,
+        "totalAssist": 4154047
       },
       "tanks_recent": [
         {
           "tank_id": 68417,
-          "battles": 2
+          "battles": 3
         },
         {
           "tank_id": 51329,
@@ -785,6 +830,10 @@
         },
         {
           "tank_id": 55185,
+          "battles": 1
+        },
+        {
+          "tank_id": 64049,
           "battles": 1
         },
         {
@@ -835,35 +884,15 @@
       },
       "tanks_recent": [
         {
-          "tank_id": 14609,
-          "battles": 9
-        },
-        {
           "tank_id": 10545,
-          "battles": 7
+          "battles": 6
         },
         {
-          "tank_id": 10785,
+          "tank_id": 14609,
           "battles": 4
         },
         {
-          "tank_id": 5921,
-          "battles": 3
-        },
-        {
-          "tank_id": 9297,
-          "battles": 1
-        },
-        {
           "tank_id": 16657,
-          "battles": 1
-        },
-        {
-          "tank_id": 67121,
-          "battles": 1
-        },
-        {
-          "tank_id": 67601,
           "battles": 1
         }
       ]
@@ -873,53 +902,57 @@
       "username": "fengzerox",
       "server": "asia",
       "recent_60d": {
-        "battles": 289,
-        "winrate": 43.94,
-        "dpg": 921,
-        "wn8": 1023,
-        "wnx": 997,
-        "wins": 127,
-        "losses": 162,
-        "totalDamage": 266121,
-        "totalFrags": 155,
-        "totalSurvived": 66,
-        "totalSpotted": 360,
-        "totalAssist": 126122,
-        "avgTier": 7.81,
-        "survivalRate": 22.84,
-        "frags": 0.54,
-        "spots": 1.25,
+        "battles": 313,
+        "winrate": 44.41,
+        "dpg": 954,
+        "wn8": 1048,
+        "wnx": 1024,
+        "wins": 139,
+        "losses": 174,
+        "totalDamage": 298691,
+        "totalFrags": 174,
+        "totalSurvived": 68,
+        "totalSpotted": 382,
+        "totalAssist": 133902,
+        "avgTier": 7.87,
+        "survivalRate": 21.73,
+        "frags": 0.56,
+        "spots": 1.22,
         "assist": null,
-        "kd": 0.7,
-        "diff_battles": 109,
-        "diff_dpg": 1030
+        "kd": 0.71,
+        "diff_battles": 141,
+        "diff_dpg": 1107
       },
       "overall": {
-        "battles": 32851,
-        "winrate": 50.61,
+        "battles": 32883,
+        "winrate": 50.62,
         "wn8": 1509,
         "wnx": 1526,
         "avgTier": 7.79,
-        "wins": 16625,
-        "losses": 15613,
-        "totalDamage": 39612496,
-        "totalFrags": 26003,
-        "totalSurvived": 7674,
-        "totalSpotted": 42726,
-        "totalAssist": 16723835
+        "wins": 16644,
+        "losses": 15626,
+        "totalDamage": 39656208,
+        "totalFrags": 26029,
+        "totalSurvived": 7679,
+        "totalSpotted": 42766,
+        "totalAssist": 16739374
       },
       "tanks_recent": [
         {
           "tank_id": 4721,
+          "battles": 32
+        },
+        {
+          "tank_id": 23073,
           "battles": 31
         },
         {
           "tank_id": 23377,
-          "battles": 27
+          "battles": 31
         },
         {
-          "tank_id": 23073,
-          "battles": 22
+          "tank_id": 36129,
+          "battles": 2
         }
       ]
     },
@@ -932,7 +965,7 @@
         "winrate": 48.75,
         "dpg": 960,
         "wn8": 1032,
-        "wnx": 1173,
+        "wnx": 1174,
         "wins": 175,
         "losses": 184,
         "totalDamage": 344695,
@@ -953,7 +986,7 @@
         "battles": 7436,
         "winrate": 48.41,
         "wn8": 954,
-        "wnx": 940,
+        "wnx": 941,
         "avgTier": 7.14,
         "wins": 3600,
         "losses": 3690,
@@ -1063,40 +1096,40 @@
       "username": "CamY1994",
       "server": "asia",
       "recent_60d": {
-        "battles": 106,
-        "winrate": 44.34,
-        "dpg": 639,
-        "wn8": 370,
-        "wnx": 280,
-        "wins": 47,
-        "losses": 59,
-        "totalDamage": 67682,
-        "totalFrags": 40,
-        "totalSurvived": 26,
-        "totalSpotted": 22,
-        "totalAssist": 11681,
-        "avgTier": 8.21,
-        "survivalRate": 24.53,
-        "frags": 0.38,
-        "spots": 0.21,
+        "battles": 120,
+        "winrate": 45,
+        "dpg": 632,
+        "wn8": 359,
+        "wnx": 261,
+        "wins": 54,
+        "losses": 66,
+        "totalDamage": 75856,
+        "totalFrags": 42,
+        "totalSurvived": 28,
+        "totalSpotted": 26,
+        "totalAssist": 13660,
+        "avgTier": 8.34,
+        "survivalRate": 23.33,
+        "frags": 0.35,
+        "spots": 0.22,
         "assist": null,
-        "kd": 0.5,
-        "diff_battles": 0,
-        "diff_dpg": null
+        "kd": 0.46,
+        "diff_battles": 14,
+        "diff_dpg": 584
       },
       "overall": {
-        "battles": 4652,
-        "winrate": 45.25,
-        "wn8": 541,
-        "wnx": 515,
-        "avgTier": 6.83,
-        "wins": 2105,
-        "losses": 2451,
-        "totalDamage": 2672640,
-        "totalFrags": 2252,
-        "totalSurvived": 1243,
-        "totalSpotted": 1800,
-        "totalAssist": 941276
+        "battles": 4666,
+        "winrate": 45.26,
+        "wn8": 540,
+        "wnx": 514,
+        "avgTier": 6.84,
+        "wins": 2112,
+        "losses": 2458,
+        "totalDamage": 2680814,
+        "totalFrags": 2254,
+        "totalSurvived": 1245,
+        "totalSpotted": 1804,
+        "totalAssist": 943255
       },
       "tanks_recent": []
     },
@@ -1108,8 +1141,8 @@
         "battles": 36,
         "winrate": 44.44,
         "dpg": 1528,
-        "wn8": 1247,
-        "wnx": 1392,
+        "wn8": 1248,
+        "wnx": 1393,
         "wins": 16,
         "losses": 20,
         "totalDamage": 55003,
@@ -1130,7 +1163,7 @@
         "battles": 7794,
         "winrate": 49.38,
         "wn8": 1315,
-        "wnx": 1286,
+        "wnx": 1287,
         "avgTier": 7.83,
         "wins": 3849,
         "losses": 3758,
@@ -1147,61 +1180,61 @@
       "username": "CY_ZH912",
       "server": "asia",
       "recent_60d": {
-        "battles": 407,
-        "winrate": 46.68,
-        "dpg": 1342,
-        "wn8": 1041,
-        "wnx": 1049,
-        "wins": 190,
-        "losses": 217,
-        "totalDamage": 546146,
-        "totalFrags": 235,
-        "totalSurvived": 102,
-        "totalSpotted": 367,
-        "totalAssist": 170526,
-        "avgTier": 9.2,
-        "survivalRate": 25.06,
-        "frags": 0.58,
-        "spots": 0.9,
+        "battles": 419,
+        "winrate": 46.3,
+        "dpg": 1320,
+        "wn8": 1032,
+        "wnx": 1044,
+        "wins": 194,
+        "losses": 225,
+        "totalDamage": 552991,
+        "totalFrags": 240,
+        "totalSurvived": 103,
+        "totalSpotted": 395,
+        "totalAssist": 180185,
+        "avgTier": 9.18,
+        "survivalRate": 24.58,
+        "frags": 0.57,
+        "spots": 0.94,
         "assist": null,
-        "kd": 0.77,
-        "diff_battles": 423,
-        "diff_dpg": 1362
+        "kd": 0.76,
+        "diff_battles": 400,
+        "diff_dpg": 1312
       },
       "overall": {
-        "battles": 12995,
-        "winrate": 45.63,
+        "battles": 13007,
+        "winrate": 45.62,
         "wn8": 751,
-        "wnx": 663,
+        "wnx": 664,
         "avgTier": 7.86,
-        "wins": 5930,
-        "losses": 6831,
-        "totalDamage": 10866199,
-        "totalFrags": 6298,
-        "totalSurvived": 2865,
-        "totalSpotted": 10907,
-        "totalAssist": 3807829
+        "wins": 5934,
+        "losses": 6838,
+        "totalDamage": 10873044,
+        "totalFrags": 6303,
+        "totalSurvived": 2866,
+        "totalSpotted": 10935,
+        "totalAssist": 3817488
       },
       "tanks_recent": [
+        {
+          "tank_id": 61505,
+          "battles": 17
+        },
         {
           "tank_id": 8705,
           "battles": 15
         },
         {
           "tank_id": 32321,
-          "battles": 14
-        },
-        {
-          "tank_id": 61505,
-          "battles": 14
-        },
-        {
-          "tank_id": 15377,
-          "battles": 9
+          "battles": 12
         },
         {
           "tank_id": 9297,
           "battles": 8
+        },
+        {
+          "tank_id": 15377,
+          "battles": 5
         },
         {
           "tank_id": 23057,
@@ -1220,15 +1253,7 @@
           "battles": 2
         },
         {
-          "tank_id": 4129,
-          "battles": 1
-        },
-        {
           "tank_id": 7281,
-          "battles": 1
-        },
-        {
-          "tank_id": 18497,
           "battles": 1
         },
         {
@@ -1250,48 +1275,72 @@
       "username": "Aftergrow_Samshui",
       "server": "asia",
       "recent_60d": {
-        "battles": 107,
-        "winrate": 58.88,
-        "dpg": 2695,
-        "wn8": 2189,
-        "wnx": 2452,
-        "wins": 63,
-        "losses": 44,
-        "totalDamage": 288371,
-        "totalFrags": 138,
-        "totalSurvived": 43,
-        "totalSpotted": 103,
-        "totalAssist": 80295,
-        "avgTier": 10.03,
-        "survivalRate": 40.19,
+        "battles": 130,
+        "winrate": 60,
+        "dpg": 2668,
+        "wn8": 2220,
+        "wnx": 2515,
+        "wins": 78,
+        "losses": 52,
+        "totalDamage": 346884,
+        "totalFrags": 168,
+        "totalSurvived": 53,
+        "totalSpotted": 129,
+        "totalAssist": 106522,
+        "avgTier": 9.98,
+        "survivalRate": 40.77,
         "frags": 1.29,
-        "spots": 0.96,
+        "spots": 0.99,
         "assist": null,
-        "kd": 2.16,
-        "diff_battles": 11,
-        "diff_dpg": 2389
+        "kd": 2.18,
+        "diff_battles": 34,
+        "diff_dpg": 2494
       },
       "overall": {
-        "battles": 40698,
+        "battles": 40721,
         "winrate": 56.37,
         "wn8": 2197,
-        "wnx": 2377,
-        "avgTier": 8.75,
-        "wins": 22940,
-        "losses": 16728,
-        "totalDamage": 80159203,
-        "totalFrags": 45380,
-        "totalSurvived": 13503,
-        "totalSpotted": 55362,
-        "totalAssist": 26767224
+        "wnx": 2379,
+        "avgTier": 8.76,
+        "wins": 22955,
+        "losses": 16736,
+        "totalDamage": 80217716,
+        "totalFrags": 45410,
+        "totalSurvived": 13513,
+        "totalSpotted": 55388,
+        "totalAssist": 26793451
       },
       "tanks_recent": [
+        {
+          "tank_id": 70945,
+          "battles": 7
+        },
+        {
+          "tank_id": 6273,
+          "battles": 4
+        },
+        {
+          "tank_id": 53873,
+          "battles": 4
+        },
+        {
+          "tank_id": 63025,
+          "battles": 4
+        },
+        {
+          "tank_id": 8049,
+          "battles": 2
+        },
+        {
+          "tank_id": 33345,
+          "battles": 2
+        },
         {
           "tank_id": 55185,
           "battles": 1
         },
         {
-          "tank_id": 70945,
+          "tank_id": 69185,
           "battles": 1
         }
       ]
@@ -1304,8 +1353,8 @@
         "battles": 14,
         "winrate": 50,
         "dpg": 1065,
-        "wn8": 1226,
-        "wnx": 1342,
+        "wn8": 1227,
+        "wnx": 1343,
         "wins": 7,
         "losses": 7,
         "totalDamage": 14916,
@@ -1343,32 +1392,32 @@
       "username": "GMN_Mr_Lui",
       "server": "asia",
       "recent_60d": {
-        "battles": 858,
-        "winrate": 55.36,
-        "dpg": 2979,
-        "wn8": 2852,
-        "wnx": 3232,
-        "wins": 475,
-        "losses": 383,
-        "totalDamage": 2556163,
-        "totalFrags": 1046,
-        "totalSurvived": 239,
-        "totalSpotted": 1253,
-        "totalAssist": 540179,
+        "battles": 848,
+        "winrate": 55.07,
+        "dpg": 2967,
+        "wn8": 2830,
+        "wnx": 3207,
+        "wins": 467,
+        "losses": 381,
+        "totalDamage": 2516071,
+        "totalFrags": 1027,
+        "totalSurvived": 232,
+        "totalSpotted": 1231,
+        "totalAssist": 527840,
         "avgTier": 9.41,
-        "survivalRate": 27.86,
-        "frags": 1.22,
-        "spots": 1.46,
+        "survivalRate": 27.36,
+        "frags": 1.21,
+        "spots": 1.45,
         "assist": null,
-        "kd": 1.69,
-        "diff_battles": 864,
-        "diff_dpg": 2988
+        "kd": 1.67,
+        "diff_battles": 855,
+        "diff_dpg": 2979
       },
       "overall": {
         "battles": 10841,
         "winrate": 56.43,
         "wn8": 2437,
-        "wnx": 2498,
+        "wnx": 2499,
         "avgTier": 6.84,
         "wins": 6118,
         "losses": 4432,
@@ -1388,7 +1437,7 @@
         "battles": 561,
         "winrate": 55.97,
         "dpg": 2549,
-        "wn8": 2111,
+        "wn8": 2113,
         "wnx": 2351,
         "wins": 314,
         "losses": 247,
@@ -1403,14 +1452,14 @@
         "spots": 1.39,
         "assist": null,
         "kd": 1.53,
-        "diff_battles": 583,
-        "diff_dpg": 2551
+        "diff_battles": 561,
+        "diff_dpg": 2549
       },
       "overall": {
         "battles": 16186,
         "winrate": 48.38,
         "wn8": 1337,
-        "wnx": 1380,
+        "wnx": 1381,
         "avgTier": 8.6,
         "wins": 7831,
         "losses": 7945,
@@ -1422,89 +1471,140 @@
       },
       "tanks_recent": []
     },
+    "2022954970": {
+      "player_id": 2022954970,
+      "username": "wanhaojie",
+      "server": "asia",
+      "recent_60d": {
+        "battles": 33,
+        "winrate": 30.3,
+        "dpg": 1274,
+        "wn8": 701,
+        "wnx": 687,
+        "wins": 10,
+        "losses": 23,
+        "totalDamage": 42029,
+        "totalFrags": 20,
+        "totalSurvived": 7,
+        "totalSpotted": 41,
+        "totalAssist": 10397,
+        "avgTier": 10.15,
+        "survivalRate": 21.21,
+        "frags": 0.61,
+        "spots": 1.24,
+        "assist": null,
+        "kd": 0.77,
+        "diff_battles": 33,
+        "diff_dpg": 1274
+      },
+      "overall": {
+        "battles": 6594,
+        "winrate": 47.54,
+        "wn8": 1088,
+        "wnx": 1050,
+        "avgTier": 8.14,
+        "wins": 3135,
+        "losses": 3278,
+        "totalDamage": 7232496,
+        "totalFrags": 4242,
+        "totalSurvived": 1535,
+        "totalSpotted": 7038,
+        "totalAssist": 2505770
+      },
+      "tanks_recent": [
+        {
+          "tank_id": 65617,
+          "battles": 3
+        },
+        {
+          "tank_id": 70209,
+          "battles": 2
+        }
+      ]
+    },
     "2024030839": {
       "player_id": 2024030839,
       "username": "GameHZY",
       "server": "asia",
       "recent_60d": {
-        "battles": 837,
-        "winrate": 51.85,
-        "dpg": 1823,
-        "wn8": 2220,
-        "wnx": 2322,
-        "wins": 434,
-        "losses": 403,
-        "totalDamage": 1525823,
-        "totalFrags": 976,
-        "totalSurvived": 285,
-        "totalSpotted": 1313,
-        "totalAssist": 555815,
-        "avgTier": 8.56,
-        "survivalRate": 34.05,
-        "frags": 1.17,
+        "battles": 851,
+        "winrate": 51.94,
+        "dpg": 1845,
+        "wn8": 2233,
+        "wnx": 2323,
+        "wins": 442,
+        "losses": 409,
+        "totalDamage": 1569717,
+        "totalFrags": 1001,
+        "totalSurvived": 292,
+        "totalSpotted": 1333,
+        "totalAssist": 561368,
+        "avgTier": 8.6,
+        "survivalRate": 34.31,
+        "frags": 1.18,
         "spots": 1.57,
         "assist": null,
-        "kd": 1.77,
-        "diff_battles": 620,
-        "diff_dpg": 1905
+        "kd": 1.79,
+        "diff_battles": 634,
+        "diff_dpg": 1932
       },
       "overall": {
-        "battles": 2609,
-        "winrate": 50.29,
-        "wn8": 1932,
-        "wnx": 2046,
-        "avgTier": 7.77,
-        "wins": 1312,
-        "losses": 1223,
-        "totalDamage": 3958403,
-        "totalFrags": 2725,
-        "totalSurvived": 795,
-        "totalSpotted": 3465,
-        "totalAssist": 1307381
+        "battles": 2623,
+        "winrate": 50.32,
+        "wn8": 1938,
+        "wnx": 2050,
+        "avgTier": 7.79,
+        "wins": 1320,
+        "losses": 1229,
+        "totalDamage": 4002297,
+        "totalFrags": 2750,
+        "totalSurvived": 802,
+        "totalSpotted": 3485,
+        "totalAssist": 1312934
       },
       "tanks_recent": [
         {
           "tank_id": 8497,
-          "battles": 17
+          "battles": 16
+        },
+        {
+          "tank_id": 26705,
+          "battles": 16
         },
         {
           "tank_id": 70209,
           "battles": 11
         },
         {
-          "tank_id": 17473,
+          "tank_id": 65617,
           "battles": 10
         },
         {
-          "tank_id": 65617,
-          "battles": 9
+          "tank_id": 17473,
+          "battles": 8
         },
         {
-          "tank_id": 26705,
-          "battles": 7
-        },
-        {
-          "tank_id": 55185,
-          "battles": 3
-        },
-        {
-          "tank_id": 1793,
-          "battles": 2
-        },
-        {
-          "tank_id": 38417,
-          "battles": 2
+          "tank_id": 11057,
+          "battles": 4
         },
         {
           "tank_id": 68417,
           "battles": 2
         },
         {
+          "tank_id": 1793,
+          "battles": 1
+        },
+        {
+          "tank_id": 5697,
+          "battles": 1
+        },
+        {
           "tank_id": 5937,
           "battles": 1
         },
         {
-          "tank_id": 11057,
+          "tank_id": 38417,
           "battles": 1
         }
       ]
@@ -1514,61 +1614,65 @@
       "username": "Jiu_Tiancn",
       "server": "asia",
       "recent_60d": {
-        "battles": 1124,
-        "winrate": 59.61,
-        "dpg": 2786,
-        "wn8": 2399,
-        "wnx": 2609,
-        "wins": 670,
-        "losses": 454,
-        "totalDamage": 3131220,
-        "totalFrags": 1374,
-        "totalSurvived": 467,
-        "totalSpotted": 1508,
-        "totalAssist": 788721,
-        "avgTier": 9.81,
-        "survivalRate": 41.55,
-        "frags": 1.22,
-        "spots": 1.34,
+        "battles": 1194,
+        "winrate": 59.88,
+        "dpg": 2776,
+        "wn8": 2420,
+        "wnx": 2618,
+        "wins": 715,
+        "losses": 479,
+        "totalDamage": 3314514,
+        "totalFrags": 1480,
+        "totalSurvived": 504,
+        "totalSpotted": 1616,
+        "totalAssist": 844855,
+        "avgTier": 9.8,
+        "survivalRate": 42.21,
+        "frags": 1.24,
+        "spots": 1.35,
         "assist": null,
-        "kd": 2.09,
-        "diff_battles": 497,
-        "diff_dpg": 2756
+        "kd": 2.14,
+        "diff_battles": 557,
+        "diff_dpg": 2757
       },
       "overall": {
-        "battles": 41812,
+        "battles": 41872,
         "winrate": 58.53,
         "wn8": 2699,
         "wnx": 2870,
         "avgTier": 9.03,
-        "wins": 24471,
-        "losses": 16180,
-        "totalDamage": 101752952,
-        "totalFrags": 54365,
-        "totalSurvived": 18316,
-        "totalSpotted": 46865,
-        "totalAssist": 27098226
+        "wins": 24506,
+        "losses": 16203,
+        "totalDamage": 101919137,
+        "totalFrags": 54460,
+        "totalSurvived": 18347,
+        "totalSpotted": 46929,
+        "totalAssist": 27132219
       },
       "tanks_recent": [
         {
-          "tank_id": 70209,
-          "battles": 49
+          "tank_id": 55185,
+          "battles": 41
         },
         {
           "tank_id": 65617,
-          "battles": 39
+          "battles": 41
         },
         {
-          "tank_id": 55185,
-          "battles": 33
-        },
-        {
-          "tank_id": 67121,
-          "battles": 29
+          "tank_id": 70209,
+          "battles": 40
         },
         {
           "tank_id": 67873,
-          "battles": 16
+          "battles": 22
+        },
+        {
+          "tank_id": 67121,
+          "battles": 17
+        },
+        {
+          "tank_id": 70945,
+          "battles": 14
         },
         {
           "tank_id": 67601,
@@ -1576,42 +1680,26 @@
         },
         {
           "tank_id": 26705,
-          "battles": 7
-        },
-        {
-          "tank_id": 6513,
           "battles": 6
         },
         {
-          "tank_id": 23329,
+          "tank_id": 6513,
           "battles": 5
-        },
-        {
-          "tank_id": 58961,
-          "battles": 5
-        },
-        {
-          "tank_id": 10545,
-          "battles": 4
         },
         {
           "tank_id": 11057,
-          "battles": 3
+          "battles": 4
         },
         {
-          "tank_id": 67585,
-          "battles": 3
-        },
-        {
-          "tank_id": 5505,
-          "battles": 2
+          "tank_id": 23329,
+          "battles": 4
         },
         {
           "tank_id": 32529,
-          "battles": 2
+          "battles": 3
         },
         {
-          "tank_id": 68161,
+          "tank_id": 10545,
           "battles": 2
         },
         {
@@ -1623,11 +1711,31 @@
           "battles": 2
         },
         {
-          "tank_id": 70689,
-          "battles": 2
+          "tank_id": 5505,
+          "battles": 1
         },
         {
           "tank_id": 6145,
+          "battles": 1
+        },
+        {
+          "tank_id": 9569,
+          "battles": 1
+        },
+        {
+          "tank_id": 23889,
+          "battles": 1
+        },
+        {
+          "tank_id": 67361,
+          "battles": 1
+        },
+        {
+          "tank_id": 68161,
+          "battles": 1
+        },
+        {
+          "tank_id": 70689,
           "battles": 1
         }
       ]
@@ -1637,49 +1745,49 @@
       "username": "Rekkie1955",
       "server": "asia",
       "recent_60d": {
-        "battles": 683,
-        "winrate": 44.22,
-        "dpg": 972,
-        "wn8": 675,
-        "wnx": 647,
-        "wins": 302,
-        "losses": 381,
-        "totalDamage": 664202,
-        "totalFrags": 255,
-        "totalSurvived": 198,
-        "totalSpotted": 632,
-        "totalAssist": 308417,
+        "battles": 695,
+        "winrate": 44.03,
+        "dpg": 966,
+        "wn8": 668,
+        "wnx": 641,
+        "wins": 306,
+        "losses": 389,
+        "totalDamage": 671220,
+        "totalFrags": 259,
+        "totalSurvived": 200,
+        "totalSpotted": 654,
+        "totalAssist": 313036,
         "avgTier": 9.21,
-        "survivalRate": 28.99,
+        "survivalRate": 28.78,
         "frags": 0.37,
-        "spots": 0.93,
+        "spots": 0.94,
         "assist": null,
-        "kd": 0.53,
-        "diff_battles": 683,
-        "diff_dpg": 972
+        "kd": 0.52,
+        "diff_battles": 695,
+        "diff_dpg": 966
       },
       "overall": {
-        "battles": 17702,
-        "winrate": 45.04,
+        "battles": 17714,
+        "winrate": 45.03,
         "wn8": 610,
         "wnx": 625,
         "avgTier": 8.68,
-        "wins": 7973,
-        "losses": 9317,
-        "totalDamage": 14543232,
-        "totalFrags": 7102,
-        "totalSurvived": 5478,
-        "totalSpotted": 9987,
-        "totalAssist": 8015867
+        "wins": 7977,
+        "losses": 9325,
+        "totalDamage": 14550250,
+        "totalFrags": 7106,
+        "totalSurvived": 5480,
+        "totalSpotted": 10009,
+        "totalAssist": 8020486
       },
       "tanks_recent": [
         {
           "tank_id": 32017,
-          "battles": 24
+          "battles": 30
         },
         {
           "tank_id": 11841,
-          "battles": 19
+          "battles": 18
         },
         {
           "tank_id": 41745,
@@ -1687,7 +1795,7 @@
         },
         {
           "tank_id": 61505,
-          "battles": 7
+          "battles": 8
         },
         {
           "tank_id": 12049,
@@ -1699,10 +1807,101 @@
         },
         {
           "tank_id": 4721,
-          "battles": 3
+          "battles": 2
         },
         {
           "tank_id": 15377,
+          "battles": 1
+        },
+        {
+          "tank_id": 19009,
+          "battles": 1
+        }
+      ]
+    },
+    "2025124839": {
+      "player_id": 2025124839,
+      "username": "Soldier_Wq",
+      "server": "asia",
+      "recent_60d": {
+        "battles": 889,
+        "winrate": 60.18,
+        "dpg": 3181,
+        "wn8": 2773,
+        "wnx": 3033,
+        "wins": 535,
+        "losses": 354,
+        "totalDamage": 2828142,
+        "totalFrags": 1233,
+        "totalSurvived": 373,
+        "totalSpotted": 1250,
+        "totalAssist": 618658,
+        "avgTier": 9.82,
+        "survivalRate": 41.96,
+        "frags": 1.39,
+        "spots": 1.41,
+        "assist": null,
+        "kd": 2.39,
+        "diff_battles": 855,
+        "diff_dpg": 3169
+      },
+      "overall": {
+        "battles": 25075,
+        "winrate": 57.42,
+        "wn8": 2641,
+        "wnx": 2861,
+        "avgTier": 9.63,
+        "wins": 14399,
+        "losses": 10066,
+        "totalDamage": 66011679,
+        "totalFrags": 31896,
+        "totalSurvived": 9944,
+        "totalSpotted": 35224,
+        "totalAssist": 19140743
+      },
+      "tanks_recent": [
+        {
+          "tank_id": 67601,
+          "battles": 50
+        },
+        {
+          "tank_id": 70209,
+          "battles": 39
+        },
+        {
+          "tank_id": 65617,
+          "battles": 35
+        },
+        {
+          "tank_id": 26641,
+          "battles": 18
+        },
+        {
+          "tank_id": 67873,
+          "battles": 6
+        },
+        {
+          "tank_id": 6145,
+          "battles": 4
+        },
+        {
+          "tank_id": 23329,
+          "battles": 2
+        },
+        {
+          "tank_id": 41745,
+          "battles": 2
+        },
+        {
+          "tank_id": 6817,
+          "battles": 1
+        },
+        {
+          "tank_id": 41233,
+          "battles": 1
+        },
+        {
+          "tank_id": 67121,
           "battles": 1
         }
       ]
@@ -1712,53 +1911,53 @@
       "username": "_Buzz_Lightyear_",
       "server": "asia",
       "recent_60d": {
-        "battles": 1909,
-        "winrate": 45.36,
-        "dpg": 1237,
-        "wn8": 1012,
-        "wnx": 995,
-        "wins": 866,
-        "losses": 1043,
-        "totalDamage": 2361645,
-        "totalFrags": 1248,
-        "totalSurvived": 345,
-        "totalSpotted": 2117,
-        "totalAssist": 700479,
-        "avgTier": 8.55,
-        "survivalRate": 18.07,
-        "frags": 0.65,
-        "spots": 1.11,
+        "battles": 1958,
+        "winrate": 45.3,
+        "dpg": 1246,
+        "wn8": 1013,
+        "wnx": 1000,
+        "wins": 887,
+        "losses": 1071,
+        "totalDamage": 2439833,
+        "totalFrags": 1297,
+        "totalSurvived": 356,
+        "totalSpotted": 2151,
+        "totalAssist": 720734,
+        "avgTier": 8.57,
+        "survivalRate": 18.18,
+        "frags": 0.66,
+        "spots": 1.1,
         "assist": null,
-        "kd": 0.8,
-        "diff_battles": 1598,
-        "diff_dpg": 1339
+        "kd": 0.81,
+        "diff_battles": 1647,
+        "diff_dpg": 1347
       },
       "overall": {
-        "battles": 13629,
-        "winrate": 46.55,
-        "wn8": 858,
-        "wnx": 788,
-        "avgTier": 7.68,
-        "wins": 6344,
-        "losses": 6943,
-        "totalDamage": 12246075,
-        "totalFrags": 8290,
-        "totalSurvived": 3519,
-        "totalSpotted": 7633,
-        "totalAssist": 3478596
+        "battles": 13678,
+        "winrate": 46.53,
+        "wn8": 859,
+        "wnx": 790,
+        "avgTier": 7.69,
+        "wins": 6365,
+        "losses": 6970,
+        "totalDamage": 12324263,
+        "totalFrags": 8339,
+        "totalSurvived": 3530,
+        "totalSpotted": 7667,
+        "totalAssist": 3498851
       },
       "tanks_recent": [
         {
           "tank_id": 67873,
-          "battles": 69
+          "battles": 84
         },
         {
           "tank_id": 70209,
-          "battles": 59
+          "battles": 54
         },
         {
           "tank_id": 65617,
-          "battles": 47
+          "battles": 46
         },
         {
           "tank_id": 55185,
@@ -1775,68 +1974,84 @@
       "username": "yezhanjinying",
       "server": "asia",
       "recent_60d": {
-        "battles": 152,
-        "winrate": 37.5,
-        "dpg": 1010,
-        "wn8": 587,
-        "wnx": 675,
-        "wins": 57,
-        "losses": 95,
-        "totalDamage": 153509,
-        "totalFrags": 89,
-        "totalSurvived": 34,
-        "totalSpotted": 96,
-        "totalAssist": 62975,
-        "avgTier": 9.37,
-        "survivalRate": 22.37,
-        "frags": 0.59,
-        "spots": 0.63,
+        "battles": 169,
+        "winrate": 38.46,
+        "dpg": 980,
+        "wn8": 574,
+        "wnx": 648,
+        "wins": 65,
+        "losses": 104,
+        "totalDamage": 165681,
+        "totalFrags": 97,
+        "totalSurvived": 39,
+        "totalSpotted": 111,
+        "totalAssist": 69546,
+        "avgTier": 9.38,
+        "survivalRate": 23.08,
+        "frags": 0.57,
+        "spots": 0.66,
         "assist": null,
         "kd": 0.75,
-        "diff_battles": 152,
-        "diff_dpg": 1010
+        "diff_battles": 169,
+        "diff_dpg": 980
       },
       "overall": {
-        "battles": 12613,
+        "battles": 12630,
         "winrate": 44.13,
-        "wn8": 770,
+        "wn8": 769,
         "wnx": 743,
         "avgTier": 8.05,
-        "wins": 5566,
-        "losses": 6737,
-        "totalDamage": 10756108,
-        "totalFrags": 8488,
-        "totalSurvived": 3730,
-        "totalSpotted": 7871,
-        "totalAssist": 3739972
+        "wins": 5574,
+        "losses": 6745,
+        "totalDamage": 10768280,
+        "totalFrags": 8496,
+        "totalSurvived": 3735,
+        "totalSpotted": 7886,
+        "totalAssist": 3746543
       },
       "tanks_recent": [
         {
           "tank_id": 65921,
-          "battles": 8
+          "battles": 9
         },
         {
           "tank_id": 58705,
-          "battles": 5
+          "battles": 6
         },
         {
           "tank_id": 6769,
-          "battles": 4
+          "battles": 5
         },
         {
           "tank_id": 32017,
-          "battles": 3
+          "battles": 4
+        },
+        {
+          "tank_id": 67905,
+          "battles": 4
         },
         {
           "tank_id": 68929,
-          "battles": 3
+          "battles": 4
         },
         {
           "tank_id": 10801,
-          "battles": 2
+          "battles": 3
         },
         {
           "tank_id": 11057,
+          "battles": 3
+        },
+        {
+          "tank_id": 3681,
+          "battles": 2
+        },
+        {
+          "tank_id": 9297,
+          "battles": 2
+        },
+        {
+          "tank_id": 31745,
           "battles": 2
         },
         {
@@ -1848,11 +2063,11 @@
           "battles": 2
         },
         {
-          "tank_id": 67905,
-          "battles": 2
+          "tank_id": 2417,
+          "battles": 1
         },
         {
-          "tank_id": 3681,
+          "tank_id": 2593,
           "battles": 1
         },
         {
@@ -1864,7 +2079,7 @@
           "battles": 1
         },
         {
-          "tank_id": 9297,
+          "tank_id": 19009,
           "battles": 1
         },
         {
@@ -1872,7 +2087,11 @@
           "battles": 1
         },
         {
-          "tank_id": 31745,
+          "tank_id": 43585,
+          "battles": 1
+        },
+        {
+          "tank_id": 45057,
           "battles": 1
         }
       ]
@@ -1882,65 +2101,61 @@
       "username": "MeatGrinder_leggie",
       "server": "asia",
       "recent_60d": {
-        "battles": 1310,
-        "winrate": 45.19,
-        "dpg": 2007,
-        "wn8": 1366,
-        "wnx": 1406,
-        "wins": 592,
-        "losses": 718,
-        "totalDamage": 2629663,
-        "totalFrags": 1078,
-        "totalSurvived": 340,
-        "totalSpotted": 1416,
-        "totalAssist": 526336,
-        "avgTier": 10.01,
-        "survivalRate": 25.95,
+        "battles": 1344,
+        "winrate": 45.09,
+        "dpg": 2003,
+        "wn8": 1362,
+        "wnx": 1402,
+        "wins": 606,
+        "losses": 738,
+        "totalDamage": 2692263,
+        "totalFrags": 1098,
+        "totalSurvived": 347,
+        "totalSpotted": 1460,
+        "totalAssist": 542741,
+        "avgTier": 9.99,
+        "survivalRate": 25.82,
         "frags": 0.82,
-        "spots": 1.08,
+        "spots": 1.09,
         "assist": null,
-        "kd": 1.11,
-        "diff_battles": 1318,
-        "diff_dpg": 2003
+        "kd": 1.1,
+        "diff_battles": 1323,
+        "diff_dpg": 2009
       },
       "overall": {
-        "battles": 28522,
-        "winrate": 52.64,
-        "wn8": 1828,
+        "battles": 28535,
+        "winrate": 52.65,
+        "wn8": 1827,
         "wnx": 1876,
         "avgTier": 8.3,
-        "wins": 15015,
-        "losses": 12779,
-        "totalDamage": 44279504,
-        "totalFrags": 28942,
-        "totalSurvived": 8941,
-        "totalSpotted": 35253,
-        "totalAssist": 14921996
+        "wins": 15023,
+        "losses": 12784,
+        "totalDamage": 44307148,
+        "totalFrags": 28948,
+        "totalSurvived": 8945,
+        "totalSpotted": 35267,
+        "totalAssist": 14926374
       },
       "tanks_recent": [
         {
           "tank_id": 12305,
-          "battles": 64
+          "battles": 59
         },
         {
           "tank_id": 55185,
-          "battles": 57
+          "battles": 49
         },
         {
           "tank_id": 67601,
-          "battles": 51
-        },
-        {
-          "tank_id": 65617,
-          "battles": 20
+          "battles": 45
         },
         {
           "tank_id": 69377,
-          "battles": 15
+          "battles": 20
         },
         {
-          "tank_id": 13905,
-          "battles": 10
+          "tank_id": 65617,
+          "battles": 15
         },
         {
           "tank_id": 70209,
@@ -1951,12 +2166,12 @@
           "battles": 4
         },
         {
-          "tank_id": 58961,
+          "tank_id": 13905,
           "battles": 3
         },
         {
-          "tank_id": 6145,
-          "battles": 1
+          "tank_id": 58961,
+          "battles": 3
         }
       ]
     },
@@ -1969,7 +2184,7 @@
         "winrate": 47.78,
         "dpg": 1200,
         "wn8": 1306,
-        "wnx": 1555,
+        "wnx": 1557,
         "wins": 43,
         "losses": 47,
         "totalDamage": 107995,
@@ -2032,7 +2247,7 @@
         "battles": 6534,
         "winrate": 49.3,
         "wn8": 1346,
-        "wnx": 1346,
+        "wnx": 1347,
         "avgTier": 7.8,
         "wins": 3221,
         "losses": 3133,
@@ -2054,68 +2269,80 @@
       "username": "Alibaba5cao",
       "server": "asia",
       "recent_60d": {
-        "battles": 817,
-        "winrate": 51.77,
-        "dpg": 1956,
-        "wn8": 1567,
-        "wnx": 1742,
-        "wins": 423,
-        "losses": 394,
-        "totalDamage": 1597647,
-        "totalFrags": 652,
-        "totalSurvived": 153,
-        "totalSpotted": 1538,
-        "totalAssist": 684944,
-        "avgTier": 9.78,
-        "survivalRate": 18.73,
+        "battles": 858,
+        "winrate": 51.4,
+        "dpg": 1926,
+        "wn8": 1561,
+        "wnx": 1748,
+        "wins": 441,
+        "losses": 417,
+        "totalDamage": 1652711,
+        "totalFrags": 684,
+        "totalSurvived": 160,
+        "totalSpotted": 1658,
+        "totalAssist": 738200,
+        "avgTier": 9.75,
+        "survivalRate": 18.65,
         "frags": 0.8,
-        "spots": 1.88,
+        "spots": 1.93,
         "assist": null,
         "kd": 0.98,
-        "diff_battles": 817,
-        "diff_dpg": 1956
+        "diff_battles": 858,
+        "diff_dpg": 1926
       },
       "overall": {
-        "battles": 17864,
-        "winrate": 50.57,
+        "battles": 17905,
+        "winrate": 50.56,
         "wn8": 1382,
-        "wnx": 1443,
+        "wnx": 1444,
         "avgTier": 8.93,
-        "wins": 9034,
-        "losses": 8457,
-        "totalDamage": 25430878,
-        "totalFrags": 12921,
-        "totalSurvived": 3167,
-        "totalSpotted": 27924,
-        "totalAssist": 11951679
+        "wins": 9052,
+        "losses": 8478,
+        "totalDamage": 25485942,
+        "totalFrags": 12953,
+        "totalSurvived": 3174,
+        "totalSpotted": 28044,
+        "totalAssist": 12004935
       },
       "tanks_recent": [
         {
           "tank_id": 70209,
-          "battles": 123
+          "battles": 125
         },
         {
           "tank_id": 53921,
-          "battles": 78
+          "battles": 102
         },
         {
           "tank_id": 65617,
-          "battles": 41
+          "battles": 29
         },
         {
           "tank_id": 23889,
           "battles": 20
         },
         {
+          "tank_id": 55185,
+          "battles": 4
+        },
+        {
+          "tank_id": 67601,
+          "battles": 3
+        },
+        {
           "tank_id": 32017,
           "battles": 2
         },
         {
-          "tank_id": 55185,
+          "tank_id": 54177,
           "battles": 2
         },
         {
-          "tank_id": 54177,
+          "tank_id": 32785,
+          "battles": 1
+        },
+        {
+          "tank_id": 52593,
           "battles": 1
         }
       ]
@@ -2125,44 +2352,56 @@
       "username": "DD_Yudachi_poipoi",
       "server": "asia",
       "recent_60d": {
-        "battles": 92,
-        "winrate": 41.3,
-        "dpg": 1463,
-        "wn8": 1036,
-        "wnx": 1099,
-        "wins": 38,
-        "losses": 54,
-        "totalDamage": 134557,
-        "totalFrags": 57,
-        "totalSurvived": 22,
-        "totalSpotted": 133,
-        "totalAssist": 48743,
-        "avgTier": 9.42,
-        "survivalRate": 23.91,
-        "frags": 0.62,
-        "spots": 1.45,
+        "battles": 96,
+        "winrate": 41.67,
+        "dpg": 1478,
+        "wn8": 1060,
+        "wnx": 1148,
+        "wins": 40,
+        "losses": 56,
+        "totalDamage": 141865,
+        "totalFrags": 60,
+        "totalSurvived": 24,
+        "totalSpotted": 141,
+        "totalAssist": 56031,
+        "avgTier": 9.43,
+        "survivalRate": 25,
+        "frags": 0.63,
+        "spots": 1.47,
         "assist": null,
-        "kd": 0.81,
-        "diff_battles": 83,
-        "diff_dpg": 1441
+        "kd": 0.83,
+        "diff_battles": 96,
+        "diff_dpg": 1478
       },
       "overall": {
-        "battles": 2836,
-        "winrate": 46.09,
-        "wn8": 996,
-        "wnx": 975,
+        "battles": 2849,
+        "winrate": 46.05,
+        "wn8": 997,
+        "wnx": 977,
         "avgTier": 8.15,
-        "wins": 1307,
-        "losses": 1446,
-        "totalDamage": 3108508,
-        "totalFrags": 1708,
-        "totalSurvived": 749,
-        "totalSpotted": 2927,
-        "totalAssist": 1117255
+        "wins": 1312,
+        "losses": 1453,
+        "totalDamage": 3130767,
+        "totalFrags": 1712,
+        "totalSurvived": 752,
+        "totalSpotted": 2956,
+        "totalAssist": 1129016
       },
       "tanks_recent": [
         {
+          "tank_id": 5937,
+          "battles": 6
+        },
+        {
+          "tank_id": 11057,
+          "battles": 3
+        },
+        {
           "tank_id": 65617,
+          "battles": 3
+        },
+        {
+          "tank_id": 32273,
           "battles": 1
         }
       ]
@@ -2172,76 +2411,80 @@
       "username": "tough_warrior_475",
       "server": "asia",
       "recent_60d": {
-        "battles": 504,
-        "winrate": 54.17,
-        "dpg": 1534,
-        "wn8": 1603,
-        "wnx": 1541,
-        "wins": 273,
-        "losses": 231,
-        "totalDamage": 772995,
-        "totalFrags": 391,
-        "totalSurvived": 137,
-        "totalSpotted": 585,
-        "totalAssist": 179691,
-        "avgTier": 8.38,
-        "survivalRate": 27.18,
-        "frags": 0.78,
-        "spots": 1.16,
+        "battles": 544,
+        "winrate": 53.86,
+        "dpg": 1524,
+        "wn8": 1581,
+        "wnx": 1523,
+        "wins": 293,
+        "losses": 251,
+        "totalDamage": 828871,
+        "totalFrags": 415,
+        "totalSurvived": 141,
+        "totalSpotted": 643,
+        "totalAssist": 199227,
+        "avgTier": 8.4,
+        "survivalRate": 25.92,
+        "frags": 0.76,
+        "spots": 1.18,
         "assist": null,
-        "kd": 1.07,
-        "diff_battles": 424,
-        "diff_dpg": 1571
+        "kd": 1.03,
+        "diff_battles": 484,
+        "diff_dpg": 1545
       },
       "overall": {
-        "battles": 4684,
-        "winrate": 49.77,
-        "wn8": 1123,
-        "wnx": 1080,
-        "avgTier": 7.61,
-        "wins": 2331,
-        "losses": 2260,
-        "totalDamage": 4848001,
-        "totalFrags": 2990,
-        "totalSurvived": 1257,
-        "totalSpotted": 3637,
-        "totalAssist": 1519579
+        "battles": 4744,
+        "winrate": 49.73,
+        "wn8": 1125,
+        "wnx": 1083,
+        "avgTier": 7.62,
+        "wins": 2359,
+        "losses": 2291,
+        "totalDamage": 4929474,
+        "totalFrags": 3028,
+        "totalSurvived": 1263,
+        "totalSpotted": 3723,
+        "totalAssist": 1544561
       },
       "tanks_recent": [
         {
+          "tank_id": 11521,
+          "battles": 43
+        },
+        {
           "tank_id": 5377,
-          "battles": 36
+          "battles": 33
         },
         {
           "tank_id": 38417,
-          "battles": 24
-        },
-        {
-          "tank_id": 11521,
-          "battles": 15
-        },
-        {
-          "tank_id": 21537,
-          "battles": 15
-        },
-        {
-          "tank_id": 23057,
-          "battles": 13
-        },
-        {
-          "tank_id": 45057,
-          "battles": 12
+          "battles": 19
         },
         {
           "tank_id": 3873,
-          "battles": 9
+          "battles": 18
+        },
+        {
+          "tank_id": 21537,
+          "battles": 16
         },
         {
           "tank_id": 20481,
-          "battles": 9
+          "battles": 13
+        },
+        {
+          "tank_id": 23057,
+          "battles": 8
+        },
+        {
+          "tank_id": 45057,
+          "battles": 8
         },
         {
           "tank_id": 12305,
+          "battles": 4
+        },
+        {
+          "tank_id": 32321,
           "battles": 4
         },
         {
@@ -2253,12 +2496,8 @@
           "battles": 3
         },
         {
-          "tank_id": 32321,
+          "tank_id": 60465,
           "battles": 3
-        },
-        {
-          "tank_id": 801,
-          "battles": 2
         },
         {
           "tank_id": 9489,
@@ -2269,15 +2508,7 @@
           "battles": 2
         },
         {
-          "tank_id": 60481,
-          "battles": 2
-        },
-        {
-          "tank_id": 1057,
-          "battles": 1
-        },
-        {
-          "tank_id": 4129,
+          "tank_id": 801,
           "battles": 1
         },
         {
@@ -2285,7 +2516,7 @@
           "battles": 1
         },
         {
-          "tank_id": 9233,
+          "tank_id": 11297,
           "battles": 1
         },
         {
@@ -2311,7 +2542,7 @@
         "winrate": 44.75,
         "dpg": 1555,
         "wn8": 1139,
-        "wnx": 1092,
+        "wnx": 1093,
         "wins": 115,
         "losses": 142,
         "totalDamage": 399741,
@@ -2342,12 +2573,7 @@
         "totalSpotted": 1459,
         "totalAssist": 516818
       },
-      "tanks_recent": [
-        {
-          "tank_id": 6273,
-          "battles": 1
-        }
-      ]
+      "tanks_recent": []
     },
     "2036034381": {
       "player_id": 2036034381,
@@ -2358,7 +2584,7 @@
         "winrate": 58.49,
         "dpg": 2679,
         "wn8": 2613,
-        "wnx": 2863,
+        "wnx": 2864,
         "wins": 31,
         "losses": 22,
         "totalDamage": 141973,
@@ -2379,7 +2605,7 @@
         "battles": 2845,
         "winrate": 57.79,
         "wn8": 2099,
-        "wnx": 2156,
+        "wnx": 2157,
         "avgTier": 7.33,
         "wins": 1644,
         "losses": 1134,
@@ -2439,21 +2665,63 @@
       "tanks_recent": [
         {
           "tank_id": 32529,
-          "battles": 19
-        },
-        {
-          "tank_id": 19281,
-          "battles": 11
+          "battles": 12
         },
         {
           "tank_id": 7729,
           "battles": 10
         },
         {
+          "tank_id": 19281,
+          "battles": 5
+        },
+        {
           "tank_id": 7473,
-          "battles": 3
+          "battles": 2
         }
       ]
+    },
+    "2041556431": {
+      "player_id": 2041556431,
+      "username": "epic_Smile_183",
+      "server": "asia",
+      "recent_60d": {
+        "battles": 210,
+        "winrate": 48.57,
+        "dpg": 1866,
+        "wn8": 1263,
+        "wnx": 1225,
+        "wins": 102,
+        "losses": 108,
+        "totalDamage": 391816,
+        "totalFrags": 160,
+        "totalSurvived": 59,
+        "totalSpotted": 265,
+        "totalAssist": 112210,
+        "avgTier": 10.49,
+        "survivalRate": 28.1,
+        "frags": 0.76,
+        "spots": 1.26,
+        "assist": null,
+        "kd": 1.06,
+        "diff_battles": 120,
+        "diff_dpg": 1866
+      },
+      "overall": {
+        "battles": 1101,
+        "winrate": 47.14,
+        "wn8": 1077,
+        "wnx": 1062,
+        "avgTier": 9.05,
+        "wins": 519,
+        "losses": 553,
+        "totalDamage": 1523406,
+        "totalFrags": 715,
+        "totalSurvived": 273,
+        "totalSpotted": 1016,
+        "totalAssist": 383832
+      },
+      "tanks_recent": []
     },
     "2044856467": {
       "player_id": 2044856467,
@@ -2464,7 +2732,7 @@
         "winrate": 46.99,
         "dpg": 3075,
         "wn8": 2645,
-        "wnx": 2992,
+        "wnx": 2994,
         "wins": 39,
         "losses": 44,
         "totalDamage": 255234,
@@ -2485,7 +2753,7 @@
         "battles": 4911,
         "winrate": 48.5,
         "wn8": 1466,
-        "wnx": 1540,
+        "wnx": 1542,
         "avgTier": 8.99,
         "wins": 2382,
         "losses": 2424,
@@ -2505,6 +2773,48 @@
           "battles": 2
         }
       ]
+    },
+    "2044950507": {
+      "player_id": 2044950507,
+      "username": "CzerKIEVA",
+      "server": "asia",
+      "recent_60d": {
+        "battles": 138,
+        "winrate": 50.72,
+        "dpg": 1039,
+        "wn8": 878,
+        "wnx": 784,
+        "wins": 70,
+        "losses": 68,
+        "totalDamage": 143408,
+        "totalFrags": 88,
+        "totalSurvived": 47,
+        "totalSpotted": 34,
+        "totalAssist": 18064,
+        "avgTier": 8.14,
+        "survivalRate": 34.06,
+        "frags": 0.64,
+        "spots": 0.25,
+        "assist": null,
+        "kd": 0.97,
+        "diff_battles": 47,
+        "diff_dpg": 815
+      },
+      "overall": {
+        "battles": 269,
+        "winrate": 50.19,
+        "wn8": 1036,
+        "wnx": 955,
+        "avgTier": 7.66,
+        "wins": 135,
+        "losses": 128,
+        "totalDamage": 283345,
+        "totalFrags": 214,
+        "totalSurvived": 92,
+        "totalSpotted": 86,
+        "totalAssist": 33236
+      },
+      "tanks_recent": []
     },
     "2045015646": {
       "player_id": 2045015646,
@@ -2557,7 +2867,7 @@
         "winrate": 58.7,
         "dpg": 2423,
         "wn8": 2437,
-        "wnx": 2654,
+        "wnx": 2655,
         "wins": 189,
         "losses": 133,
         "totalDamage": 780067,
@@ -2571,14 +2881,14 @@
         "spots": 0.82,
         "assist": null,
         "kd": 2.54,
-        "diff_battles": 329,
-        "diff_dpg": 2422
+        "diff_battles": 322,
+        "diff_dpg": 2423
       },
       "overall": {
         "battles": 7660,
         "winrate": 55.1,
         "wn8": 2196,
-        "wnx": 2249,
+        "wnx": 2251,
         "avgTier": 8.36,
         "wins": 4221,
         "losses": 3287,
@@ -2595,7 +2905,7 @@
         },
         {
           "tank_id": 32785,
-          "battles": 13
+          "battles": 10
         },
         {
           "tank_id": 67601,
@@ -2640,61 +2950,61 @@
       "username": "hailang_2023",
       "server": "asia",
       "recent_60d": {
-        "battles": 1238,
-        "winrate": 43.3,
-        "dpg": 1244,
+        "battles": 1266,
+        "winrate": 43.29,
+        "dpg": 1247,
         "wn8": 774,
         "wnx": 738,
-        "wins": 536,
-        "losses": 702,
-        "totalDamage": 1539770,
-        "totalFrags": 647,
-        "totalSurvived": 313,
-        "totalSpotted": 1036,
-        "totalAssist": 466183,
-        "avgTier": 9.4,
-        "survivalRate": 25.28,
-        "frags": 0.52,
+        "wins": 548,
+        "losses": 718,
+        "totalDamage": 1578293,
+        "totalFrags": 665,
+        "totalSurvived": 318,
+        "totalSpotted": 1068,
+        "totalAssist": 477814,
+        "avgTier": 9.42,
+        "survivalRate": 25.12,
+        "frags": 0.53,
         "spots": 0.84,
         "assist": null,
         "kd": 0.7,
-        "diff_battles": 1250,
-        "diff_dpg": 1244
+        "diff_battles": 1266,
+        "diff_dpg": 1247
       },
       "overall": {
-        "battles": 11315,
-        "winrate": 44.29,
+        "battles": 11343,
+        "winrate": 44.28,
         "wn8": 692,
         "wnx": 635,
-        "avgTier": 8.13,
-        "wins": 5011,
-        "losses": 6053,
-        "totalDamage": 9641106,
-        "totalFrags": 5540,
-        "totalSurvived": 2753,
-        "totalSpotted": 8099,
-        "totalAssist": 3678130
+        "avgTier": 8.14,
+        "wins": 5023,
+        "losses": 6068,
+        "totalDamage": 9679629,
+        "totalFrags": 5558,
+        "totalSurvived": 2758,
+        "totalSpotted": 8131,
+        "totalAssist": 3689761
       },
       "tanks_recent": [
         {
           "tank_id": 70209,
-          "battles": 35
+          "battles": 48
         },
         {
           "tank_id": 6145,
-          "battles": 18
+          "battles": 20
         },
         {
           "tank_id": 65617,
+          "battles": 19
+        },
+        {
+          "tank_id": 26705,
           "battles": 12
         },
         {
           "tank_id": 10257,
           "battles": 9
-        },
-        {
-          "tank_id": 26705,
-          "battles": 6
         },
         {
           "tank_id": 5713,
@@ -2718,8 +3028,8 @@
         "battles": 659,
         "winrate": 50.68,
         "dpg": 1736,
-        "wn8": 1417,
-        "wnx": 1433,
+        "wn8": 1418,
+        "wnx": 1434,
         "wins": 334,
         "losses": 325,
         "totalDamage": 1144281,
@@ -2782,45 +3092,49 @@
       "username": "job10086",
       "server": "asia",
       "recent_60d": {
-        "battles": 1339,
-        "winrate": 50.93,
-        "dpg": 1185,
-        "wn8": 1484,
-        "wnx": 1439,
-        "wins": 682,
-        "losses": 657,
-        "totalDamage": 1587217,
-        "totalFrags": 913,
-        "totalSurvived": 281,
-        "totalSpotted": 1819,
-        "totalAssist": 605038,
-        "avgTier": 7.81,
-        "survivalRate": 20.99,
+        "battles": 1374,
+        "winrate": 50.8,
+        "dpg": 1191,
+        "wn8": 1488,
+        "wnx": 1444,
+        "wins": 698,
+        "losses": 676,
+        "totalDamage": 1635758,
+        "totalFrags": 936,
+        "totalSurvived": 286,
+        "totalSpotted": 1878,
+        "totalAssist": 621999,
+        "avgTier": 7.82,
+        "survivalRate": 20.82,
         "frags": 0.68,
-        "spots": 1.36,
+        "spots": 1.37,
         "assist": null,
         "kd": 0.86,
-        "diff_battles": 486,
-        "diff_dpg": 1348
+        "diff_battles": 521,
+        "diff_dpg": 1350
       },
       "overall": {
-        "battles": 5482,
-        "winrate": 49.74,
-        "wn8": 1369,
-        "wnx": 1280,
+        "battles": 5517,
+        "winrate": 49.72,
+        "wn8": 1371,
+        "wnx": 1283,
         "avgTier": 6.69,
-        "wins": 2727,
-        "losses": 2644,
-        "totalDamage": 5203382,
-        "totalFrags": 3737,
-        "totalSurvived": 1111,
-        "totalSpotted": 6799,
-        "totalAssist": 1793651
+        "wins": 2743,
+        "losses": 2663,
+        "totalDamage": 5251923,
+        "totalFrags": 3760,
+        "totalSurvived": 1116,
+        "totalSpotted": 6858,
+        "totalAssist": 1810612
       },
       "tanks_recent": [
         {
           "tank_id": 19537,
-          "battles": 20
+          "battles": 24
+        },
+        {
+          "tank_id": 4721,
+          "battles": 17
         },
         {
           "tank_id": 4353,
@@ -2828,30 +3142,18 @@
         },
         {
           "tank_id": 9745,
-          "battles": 14
+          "battles": 15
         },
         {
-          "tank_id": 13841,
+          "tank_id": 9009,
           "battles": 13
         },
         {
           "tank_id": 32017,
-          "battles": 12
-        },
-        {
-          "tank_id": 4721,
           "battles": 11
         },
         {
-          "tank_id": 9009,
-          "battles": 11
-        },
-        {
-          "tank_id": 17953,
-          "battles": 10
-        },
-        {
-          "tank_id": 19729,
+          "tank_id": 13841,
           "battles": 10
         },
         {
@@ -2859,32 +3161,40 @@
           "battles": 9
         },
         {
-          "tank_id": 3377,
-          "battles": 5
+          "tank_id": 17953,
+          "battles": 9
+        },
+        {
+          "tank_id": 19729,
+          "battles": 8
         },
         {
           "tank_id": 7505,
-          "battles": 5
+          "battles": 7
+        },
+        {
+          "tank_id": 513,
+          "battles": 6
+        },
+        {
+          "tank_id": 3377,
+          "battles": 6
         },
         {
           "tank_id": 25617,
           "battles": 5
         },
         {
-          "tank_id": 513,
+          "tank_id": 61729,
           "battles": 4
         },
         {
           "tank_id": 1553,
-          "battles": 4
+          "battles": 3
         },
         {
           "tank_id": 2625,
-          "battles": 4
-        },
-        {
-          "tank_id": 5185,
-          "battles": 1
+          "battles": 2
         },
         {
           "tank_id": 67857,
@@ -2897,65 +3207,61 @@
       "username": "3480240370",
       "server": "asia",
       "recent_60d": {
-        "battles": 491,
-        "winrate": 46.03,
-        "dpg": 1676,
-        "wn8": 1180,
-        "wnx": 1159,
-        "wins": 226,
-        "losses": 265,
-        "totalDamage": 822807,
-        "totalFrags": 309,
-        "totalSurvived": 109,
-        "totalSpotted": 396,
-        "totalAssist": 142005,
-        "avgTier": 9.26,
-        "survivalRate": 22.2,
-        "frags": 0.63,
+        "battles": 513,
+        "winrate": 46,
+        "dpg": 1706,
+        "wn8": 1197,
+        "wnx": 1177,
+        "wins": 236,
+        "losses": 277,
+        "totalDamage": 875083,
+        "totalFrags": 331,
+        "totalSurvived": 113,
+        "totalSpotted": 417,
+        "totalAssist": 145961,
+        "avgTier": 9.32,
+        "survivalRate": 22.03,
+        "frags": 0.65,
         "spots": 0.81,
         "assist": null,
-        "kd": 0.81,
-        "diff_battles": 491,
-        "diff_dpg": 1676
+        "kd": 0.83,
+        "diff_battles": 513,
+        "diff_dpg": 1706
       },
       "overall": {
-        "battles": 4096,
+        "battles": 4118,
         "winrate": 45.09,
-        "wn8": 878,
-        "wnx": 826,
-        "avgTier": 8.18,
-        "wins": 1847,
-        "losses": 2165,
-        "totalDamage": 4361643,
-        "totalFrags": 2413,
-        "totalSurvived": 864,
-        "totalSpotted": 2951,
-        "totalAssist": 1043791
+        "wn8": 883,
+        "wnx": 831,
+        "avgTier": 8.19,
+        "wins": 1857,
+        "losses": 2177,
+        "totalDamage": 4413919,
+        "totalFrags": 2435,
+        "totalSurvived": 868,
+        "totalSpotted": 2972,
+        "totalAssist": 1047747
       },
       "tanks_recent": [
         {
           "tank_id": 38417,
-          "battles": 27
-        },
-        {
-          "tank_id": 32273,
-          "battles": 12
+          "battles": 28
         },
         {
           "tank_id": 11057,
-          "battles": 9
+          "battles": 23
+        },
+        {
+          "tank_id": 10801,
+          "battles": 8
         },
         {
           "tank_id": 13905,
           "battles": 8
         },
         {
-          "tank_id": 10801,
-          "battles": 6
-        },
-        {
           "tank_id": 41745,
-          "battles": 5
+          "battles": 4
         },
         {
           "tank_id": 67121,
@@ -2990,8 +3296,8 @@
         "spots": 0.93,
         "assist": null,
         "kd": 0.56,
-        "diff_battles": 779,
-        "diff_dpg": 742
+        "diff_battles": 726,
+        "diff_dpg": 748
       },
       "overall": {
         "battles": 2845,
@@ -3073,8 +3379,8 @@
         "spots": 0.89,
         "assist": null,
         "kd": 1.12,
-        "diff_battles": 599,
-        "diff_dpg": 1483
+        "diff_battles": 587,
+        "diff_dpg": 1492
       },
       "overall": {
         "battles": 11864,
@@ -3093,15 +3399,11 @@
       "tanks_recent": [
         {
           "tank_id": 10513,
-          "battles": 37
-        },
-        {
-          "tank_id": 6929,
-          "battles": 20
+          "battles": 34
         },
         {
           "tank_id": 20513,
-          "battles": 16
+          "battles": 15
         },
         {
           "tank_id": 20769,
@@ -3109,10 +3411,6 @@
         },
         {
           "tank_id": 23057,
-          "battles": 13
-        },
-        {
-          "tank_id": 13089,
           "battles": 11
         },
         {
@@ -3120,24 +3418,20 @@
           "battles": 9
         },
         {
+          "tank_id": 6929,
+          "battles": 9
+        },
+        {
           "tank_id": 1313,
-          "battles": 7
+          "battles": 6
         },
         {
-          "tank_id": 32273,
+          "tank_id": 13089,
           "battles": 5
-        },
-        {
-          "tank_id": 60465,
-          "battles": 3
         },
         {
           "tank_id": 72193,
           "battles": 3
-        },
-        {
-          "tank_id": 19985,
-          "battles": 2
         },
         {
           "tank_id": 53105,
@@ -3156,6 +3450,10 @@
           "battles": 1
         },
         {
+          "tank_id": 60465,
+          "battles": 1
+        },
+        {
           "tank_id": 67121,
           "battles": 1
         }
@@ -3166,57 +3464,57 @@
       "username": "BABYBoris9527_",
       "server": "asia",
       "recent_60d": {
-        "battles": 160,
-        "winrate": 50,
-        "dpg": 1328,
-        "wn8": 925,
-        "wnx": 771,
-        "wins": 80,
-        "losses": 80,
-        "totalDamage": 212553,
-        "totalFrags": 72,
-        "totalSurvived": 33,
-        "totalSpotted": 156,
-        "totalAssist": 48433,
+        "battles": 168,
+        "winrate": 48.81,
+        "dpg": 1324,
+        "wn8": 919,
+        "wnx": 787,
+        "wins": 82,
+        "losses": 86,
+        "totalDamage": 222504,
+        "totalFrags": 79,
+        "totalSurvived": 34,
+        "totalSpotted": 171,
+        "totalAssist": 52316,
         "avgTier": 9.29,
-        "survivalRate": 20.63,
-        "frags": 0.45,
-        "spots": 0.98,
+        "survivalRate": 20.24,
+        "frags": 0.47,
+        "spots": 1.02,
         "assist": null,
-        "kd": 0.57,
-        "diff_battles": 160,
-        "diff_dpg": 1328
+        "kd": 0.59,
+        "diff_battles": 159,
+        "diff_dpg": 1324
       },
       "overall": {
-        "battles": 5732,
-        "winrate": 44.59,
+        "battles": 5740,
+        "winrate": 44.56,
         "wn8": 588,
-        "wnx": 466,
+        "wnx": 468,
         "avgTier": 7.84,
-        "wins": 2556,
-        "losses": 3034,
-        "totalDamage": 4240062,
-        "totalFrags": 2025,
-        "totalSurvived": 883,
-        "totalSpotted": 5074,
-        "totalAssist": 1497467
+        "wins": 2558,
+        "losses": 3040,
+        "totalDamage": 4250013,
+        "totalFrags": 2032,
+        "totalSurvived": 884,
+        "totalSpotted": 5089,
+        "totalAssist": 1501350
       },
       "tanks_recent": [
         {
-          "tank_id": 2929,
-          "battles": 4
+          "tank_id": 3217,
+          "battles": 7
         },
         {
           "tank_id": 7169,
-          "battles": 4
+          "battles": 7
         },
         {
           "tank_id": 38417,
-          "battles": 4
+          "battles": 5
         },
         {
-          "tank_id": 3217,
-          "battles": 3
+          "tank_id": 2929,
+          "battles": 4
         },
         {
           "tank_id": 4353,
@@ -3224,10 +3522,6 @@
         },
         {
           "tank_id": 7729,
-          "battles": 1
-        },
-        {
-          "tank_id": 65921,
           "battles": 1
         }
       ]
@@ -3237,49 +3531,53 @@
       "username": "savage_3480240370_825",
       "server": "asia",
       "recent_60d": {
-        "battles": 499,
-        "winrate": 43.09,
-        "dpg": 986,
-        "wn8": 686,
-        "wnx": 629,
-        "wins": 215,
-        "losses": 284,
-        "totalDamage": 492164,
-        "totalFrags": 242,
-        "totalSurvived": 122,
-        "totalSpotted": 304,
-        "totalAssist": 140593,
-        "avgTier": 8.77,
-        "survivalRate": 24.45,
-        "frags": 0.48,
-        "spots": 0.61,
+        "battles": 518,
+        "winrate": 42.47,
+        "dpg": 1011,
+        "wn8": 700,
+        "wnx": 651,
+        "wins": 220,
+        "losses": 298,
+        "totalDamage": 523851,
+        "totalFrags": 254,
+        "totalSurvived": 126,
+        "totalSpotted": 319,
+        "totalAssist": 145210,
+        "avgTier": 8.79,
+        "survivalRate": 24.32,
+        "frags": 0.49,
+        "spots": 0.62,
         "assist": null,
-        "kd": 0.64,
-        "diff_battles": 499,
-        "diff_dpg": 986
+        "kd": 0.65,
+        "diff_battles": 518,
+        "diff_dpg": 1011
       },
       "overall": {
-        "battles": 10576,
-        "winrate": 44.89,
-        "wn8": 656,
-        "wnx": 601,
+        "battles": 10595,
+        "winrate": 44.86,
+        "wn8": 657,
+        "wnx": 603,
         "avgTier": 7.62,
-        "wins": 4748,
-        "losses": 5589,
-        "totalDamage": 8033786,
-        "totalFrags": 5784,
-        "totalSurvived": 2931,
-        "totalSpotted": 5009,
-        "totalAssist": 2410640
+        "wins": 4753,
+        "losses": 5602,
+        "totalDamage": 8065473,
+        "totalFrags": 5796,
+        "totalSurvived": 2935,
+        "totalSpotted": 5024,
+        "totalAssist": 2415257
       },
       "tanks_recent": [
         {
+          "tank_id": 13089,
+          "battles": 9
+        },
+        {
           "tank_id": 60465,
-          "battles": 7
+          "battles": 8
         },
         {
           "tank_id": 9249,
-          "battles": 6
+          "battles": 5
         },
         {
           "tank_id": 23057,
@@ -3288,10 +3586,6 @@
         {
           "tank_id": 45313,
           "battles": 4
-        },
-        {
-          "tank_id": 14865,
-          "battles": 3
         },
         {
           "tank_id": 32273,
@@ -3306,11 +3600,27 @@
           "battles": 2
         },
         {
+          "tank_id": 10785,
+          "battles": 2
+        },
+        {
           "tank_id": 13905,
           "battles": 2
         },
         {
+          "tank_id": 14865,
+          "battles": 2
+        },
+        {
+          "tank_id": 15393,
+          "battles": 2
+        },
+        {
           "tank_id": 23889,
+          "battles": 2
+        },
+        {
+          "tank_id": 36129,
           "battles": 2
         },
         {
@@ -3322,7 +3632,7 @@
           "battles": 1
         },
         {
-          "tank_id": 7985,
+          "tank_id": 1793,
           "battles": 1
         },
         {
@@ -3334,19 +3644,11 @@
           "battles": 1
         },
         {
-          "tank_id": 15393,
-          "battles": 1
-        },
-        {
           "tank_id": 17985,
           "battles": 1
         },
         {
           "tank_id": 20737,
-          "battles": 1
-        },
-        {
-          "tank_id": 36129,
           "battles": 1
         },
         {
@@ -3368,92 +3670,100 @@
       "username": "Blues_2024",
       "server": "asia",
       "recent_60d": {
-        "battles": 808,
-        "winrate": 43.19,
-        "dpg": 793,
-        "wn8": 414,
-        "wnx": 350,
-        "wins": 349,
-        "losses": 459,
-        "totalDamage": 641107,
-        "totalFrags": 282,
-        "totalSurvived": 149,
-        "totalSpotted": 507,
-        "totalAssist": 221137,
-        "avgTier": 9.07,
-        "survivalRate": 18.44,
+        "battles": 863,
+        "winrate": 42.76,
+        "dpg": 795,
+        "wn8": 408,
+        "wnx": 346,
+        "wins": 369,
+        "losses": 494,
+        "totalDamage": 685732,
+        "totalFrags": 301,
+        "totalSurvived": 153,
+        "totalSpotted": 539,
+        "totalAssist": 236040,
+        "avgTier": 9.11,
+        "survivalRate": 17.73,
         "frags": 0.35,
-        "spots": 0.63,
+        "spots": 0.62,
         "assist": null,
-        "kd": 0.43,
-        "diff_battles": 483,
-        "diff_dpg": 790
+        "kd": 0.42,
+        "diff_battles": 538,
+        "diff_dpg": 792
       },
       "overall": {
-        "battles": 9181,
-        "winrate": 40.28,
-        "wn8": 231,
+        "battles": 9236,
+        "winrate": 40.26,
+        "wn8": 232,
         "wnx": 197,
-        "avgTier": 8.1,
-        "wins": 3698,
-        "losses": 5300,
-        "totalDamage": 4558530,
-        "totalFrags": 2330,
-        "totalSurvived": 1675,
-        "totalSpotted": 4788,
-        "totalAssist": 2237655
+        "avgTier": 8.11,
+        "wins": 3718,
+        "losses": 5332,
+        "totalDamage": 4603155,
+        "totalFrags": 2349,
+        "totalSurvived": 1679,
+        "totalSpotted": 4820,
+        "totalAssist": 2252558
       },
       "tanks_recent": [
         {
           "tank_id": 55185,
-          "battles": 28
+          "battles": 30
         },
         {
           "tank_id": 37649,
-          "battles": 21
-        },
-        {
-          "tank_id": 32017,
-          "battles": 20
+          "battles": 24
         },
         {
           "tank_id": 54177,
-          "battles": 14
+          "battles": 23
+        },
+        {
+          "tank_id": 32529,
+          "battles": 21
+        },
+        {
+          "tank_id": 7937,
+          "battles": 18
+        },
+        {
+          "tank_id": 32017,
+          "battles": 18
+        },
+        {
+          "tank_id": 21841,
+          "battles": 12
         },
         {
           "tank_id": 14881,
-          "battles": 9
+          "battles": 10
         },
         {
           "tank_id": 4353,
           "battles": 8
         },
         {
-          "tank_id": 21841,
-          "battles": 8
-        },
-        {
-          "tank_id": 32529,
-          "battles": 7
-        },
-        {
           "tank_id": 30465,
           "battles": 4
+        },
+        {
+          "tank_id": 22049,
+          "battles": 2
+        },
+        {
+          "tank_id": 53377,
+          "battles": 2
         },
         {
           "tank_id": 61729,
           "battles": 2
         },
         {
-          "tank_id": 50977,
-          "battles": 1
-        },
-        {
-          "tank_id": 53377,
-          "battles": 1
-        },
-        {
           "tank_id": 67121,
+          "battles": 2
+        },
+        {
+          "tank_id": 50977,
           "battles": 1
         }
       ]
@@ -3467,7 +3777,7 @@
         "winrate": 24.36,
         "dpg": 842,
         "wn8": 418,
-        "wnx": 435,
+        "wnx": 436,
         "wins": 19,
         "losses": 59,
         "totalDamage": 65706,
@@ -3488,7 +3798,7 @@
         "battles": 1907,
         "winrate": 43.26,
         "wn8": 482,
-        "wnx": 482,
+        "wnx": 483,
         "avgTier": 8.13,
         "wins": 825,
         "losses": 1037,
@@ -3498,61 +3808,52 @@
         "totalSpotted": 1470,
         "totalAssist": 642295
       },
-      "tanks_recent": [
-        {
-          "tank_id": 61505,
-          "battles": 2
-        },
-        {
-          "tank_id": 6769,
-          "battles": 1
-        }
-      ]
+      "tanks_recent": []
     },
     "3002253707": {
       "player_id": 3002253707,
       "username": "queyangO2",
       "server": "asia",
       "recent_60d": {
-        "battles": 1112,
-        "winrate": 49.1,
-        "dpg": 1980,
+        "battles": 1128,
+        "winrate": 49.47,
+        "dpg": 1978,
         "wn8": 1620,
-        "wnx": 1731,
-        "wins": 546,
-        "losses": 566,
-        "totalDamage": 2201284,
-        "totalFrags": 978,
-        "totalSurvived": 343,
-        "totalSpotted": 846,
-        "totalAssist": 432101,
+        "wnx": 1730,
+        "wins": 558,
+        "losses": 570,
+        "totalDamage": 2231444,
+        "totalFrags": 990,
+        "totalSurvived": 347,
+        "totalSpotted": 867,
+        "totalAssist": 442313,
         "avgTier": 9.15,
-        "survivalRate": 30.85,
+        "survivalRate": 30.76,
         "frags": 0.88,
-        "spots": 0.76,
+        "spots": 0.77,
         "assist": null,
         "kd": 1.27,
-        "diff_battles": 1122,
-        "diff_dpg": 1981
+        "diff_battles": 1128,
+        "diff_dpg": 1978
       },
       "overall": {
-        "battles": 6968,
-        "winrate": 47.78,
-        "wn8": 1263,
-        "wnx": 1246,
-        "avgTier": 8.13,
-        "wins": 3329,
-        "losses": 3482,
-        "totalDamage": 8922523,
-        "totalFrags": 4851,
-        "totalSurvived": 1914,
-        "totalSpotted": 5921,
-        "totalAssist": 2289816
+        "battles": 6984,
+        "winrate": 47.84,
+        "wn8": 1264,
+        "wnx": 1248,
+        "avgTier": 8.14,
+        "wins": 3341,
+        "losses": 3486,
+        "totalDamage": 8952683,
+        "totalFrags": 4863,
+        "totalSurvived": 1918,
+        "totalSpotted": 5942,
+        "totalAssist": 2300028
       },
       "tanks_recent": [
         {
           "tank_id": 55185,
-          "battles": 32
+          "battles": 29
         },
         {
           "tank_id": 70209,
@@ -3560,23 +3861,19 @@
         },
         {
           "tank_id": 65617,
-          "battles": 26
+          "battles": 27
         },
         {
           "tank_id": 41745,
-          "battles": 14
+          "battles": 12
         },
         {
           "tank_id": 33089,
-          "battles": 11
-        },
-        {
-          "tank_id": 6273,
           "battles": 9
         },
         {
           "tank_id": 19217,
-          "battles": 9
+          "battles": 8
         },
         {
           "tank_id": 22353,
@@ -3588,10 +3885,10 @@
         },
         {
           "tank_id": 4513,
-          "battles": 5
+          "battles": 4
         },
         {
-          "tank_id": 9009,
+          "tank_id": 6273,
           "battles": 4
         },
         {
@@ -3599,15 +3896,19 @@
           "battles": 4
         },
         {
-          "tank_id": 69377,
-          "battles": 4
-        },
-        {
           "tank_id": 8705,
           "battles": 3
         },
         {
+          "tank_id": 9009,
+          "battles": 3
+        },
+        {
           "tank_id": 65601,
+          "battles": 3
+        },
+        {
+          "tank_id": 69377,
           "battles": 3
         },
         {
@@ -3639,10 +3940,6 @@
           "battles": 1
         },
         {
-          "tank_id": 54785,
-          "battles": 1
-        },
-        {
           "tank_id": 60497,
           "battles": 1
         },
@@ -3657,85 +3954,85 @@
       "username": "Alien_9527",
       "server": "asia",
       "recent_60d": {
-        "battles": 1650,
-        "winrate": 46.85,
-        "dpg": 2070,
-        "wn8": 1549,
-        "wnx": 1632,
-        "wins": 773,
-        "losses": 877,
-        "totalDamage": 3415508,
-        "totalFrags": 1420,
-        "totalSurvived": 469,
-        "totalSpotted": 1362,
-        "totalAssist": 706859,
-        "avgTier": 9.78,
-        "survivalRate": 28.42,
+        "battles": 1713,
+        "winrate": 46.58,
+        "dpg": 2078,
+        "wn8": 1552,
+        "wnx": 1640,
+        "wins": 798,
+        "losses": 915,
+        "totalDamage": 3559129,
+        "totalFrags": 1481,
+        "totalSurvived": 487,
+        "totalSpotted": 1407,
+        "totalAssist": 723514,
+        "avgTier": 9.76,
+        "survivalRate": 28.43,
         "frags": 0.86,
-        "spots": 0.83,
+        "spots": 0.82,
         "assist": null,
-        "kd": 1.2,
-        "diff_battles": 1659,
-        "diff_dpg": 2069
+        "kd": 1.21,
+        "diff_battles": 1713,
+        "diff_dpg": 2078
       },
       "overall": {
-        "battles": 36502,
-        "winrate": 47.67,
-        "wn8": 1317,
-        "wnx": 1322,
+        "battles": 36573,
+        "winrate": 47.65,
+        "wn8": 1318,
+        "wnx": 1323,
         "avgTier": 8.03,
-        "wins": 17400,
-        "losses": 18473,
-        "totalDamage": 46550339,
-        "totalFrags": 25596,
-        "totalSurvived": 8568,
-        "totalSpotted": 33989,
-        "totalAssist": 14113064
+        "wins": 17427,
+        "losses": 18517,
+        "totalDamage": 46706766,
+        "totalFrags": 25660,
+        "totalSurvived": 8586,
+        "totalSpotted": 34044,
+        "totalAssist": 14136539
       },
       "tanks_recent": [
         {
-          "tank_id": 6145,
-          "battles": 54
+          "tank_id": 67601,
+          "battles": 52
         },
         {
           "tank_id": 22353,
           "battles": 45
         },
         {
+          "tank_id": 6145,
+          "battles": 39
+        },
+        {
+          "tank_id": 12305,
+          "battles": 37
+        },
+        {
+          "tank_id": 55185,
+          "battles": 37
+        },
+        {
           "tank_id": 54145,
           "battles": 33
         },
         {
-          "tank_id": 67601,
-          "battles": 28
-        },
-        {
-          "tank_id": 12305,
-          "battles": 24
-        },
-        {
           "tank_id": 19985,
-          "battles": 8
-        },
-        {
-          "tank_id": 55185,
-          "battles": 8
+          "battles": 5
         },
         {
           "tank_id": 5937,
-          "battles": 6
-        },
-        {
-          "tank_id": 19281,
-          "battles": 3
+          "battles": 4
         },
         {
           "tank_id": 32529,
-          "battles": 2
+          "battles": 3
         },
         {
           "tank_id": 69185,
-          "battles": 1
+          "battles": 3
+        },
+        {
+          "tank_id": 19281,
+          "battles": 2
         }
       ]
     },
@@ -3744,60 +4041,76 @@
       "username": "fearsome_archer_64",
       "server": "asia",
       "recent_60d": {
-        "battles": 982,
-        "winrate": 44.09,
+        "battles": 1003,
+        "winrate": 44.17,
         "dpg": 1134,
         "wn8": 900,
-        "wnx": 875,
-        "wins": 433,
-        "losses": 549,
-        "totalDamage": 1113213,
-        "totalFrags": 434,
-        "totalSurvived": 130,
-        "totalSpotted": 1790,
-        "totalAssist": 595748,
+        "wnx": 877,
+        "wins": 443,
+        "losses": 560,
+        "totalDamage": 1137086,
+        "totalFrags": 443,
+        "totalSurvived": 133,
+        "totalSpotted": 1841,
+        "totalAssist": 611248,
         "avgTier": 9.33,
-        "survivalRate": 13.24,
+        "survivalRate": 13.26,
         "frags": 0.44,
-        "spots": 1.82,
+        "spots": 1.84,
         "assist": null,
         "kd": 0.51,
-        "diff_battles": 982,
-        "diff_dpg": 1134
+        "diff_battles": 999,
+        "diff_dpg": 1133
       },
       "overall": {
-        "battles": 18496,
-        "winrate": 44.74,
+        "battles": 18513,
+        "winrate": 44.75,
         "wn8": 609,
         "wnx": 530,
         "avgTier": 7.94,
-        "wins": 8275,
-        "losses": 9834,
-        "totalDamage": 12822077,
-        "totalFrags": 6346,
-        "totalSurvived": 2145,
-        "totalSpotted": 25275,
-        "totalAssist": 7328914
+        "wins": 8285,
+        "losses": 9841,
+        "totalDamage": 12841101,
+        "totalFrags": 6354,
+        "totalSurvived": 2148,
+        "totalSpotted": 25309,
+        "totalAssist": 7340896
       },
       "tanks_recent": [
         {
           "tank_id": 9009,
-          "battles": 14
+          "battles": 16
         },
         {
           "tank_id": 12305,
-          "battles": 11
+          "battles": 12
         },
         {
           "tank_id": 41489,
-          "battles": 8
+          "battles": 9
         },
         {
           "tank_id": 61505,
+          "battles": 9
+        },
+        {
+          "tank_id": 8305,
           "battles": 8
         },
         {
           "tank_id": 16401,
+          "battles": 8
+        },
+        {
+          "tank_id": 6049,
+          "battles": 7
+        },
+        {
+          "tank_id": 7953,
+          "battles": 7
+        },
+        {
+          "tank_id": 18209,
           "battles": 7
         },
         {
@@ -3805,27 +4118,15 @@
           "battles": 7
         },
         {
-          "tank_id": 6049,
-          "battles": 6
-        },
-        {
-          "tank_id": 8305,
-          "battles": 6
-        },
-        {
-          "tank_id": 18209,
-          "battles": 6
-        },
-        {
-          "tank_id": 7953,
-          "battles": 5
-        },
-        {
           "tank_id": 9489,
           "battles": 5
         },
         {
           "tank_id": 9233,
+          "battles": 4
+        },
+        {
+          "tank_id": 19489,
           "battles": 3
         },
         {
@@ -3837,8 +4138,16 @@
           "battles": 2
         },
         {
+          "tank_id": 19217,
+          "battles": 2
+        },
+        {
           "tank_id": 62273,
           "battles": 2
+        },
+        {
+          "tank_id": 1569,
+          "battles": 1
         },
         {
           "tank_id": 4721,
@@ -3851,77 +4160,107 @@
         {
           "tank_id": 19009,
           "battles": 1
-        },
-        {
-          "tank_id": 19217,
-          "battles": 1
-        },
-        {
-          "tank_id": 19489,
-          "battles": 1
         }
       ]
+    },
+    "3003502049": {
+      "player_id": 3003502049,
+      "username": "nmd_470",
+      "server": "asia",
+      "recent_60d": {
+        "battles": 219,
+        "winrate": 52.05,
+        "dpg": 2381,
+        "wn8": 1738,
+        "wnx": 1786,
+        "wins": 114,
+        "losses": 105,
+        "totalDamage": 521433,
+        "totalFrags": 213,
+        "totalSurvived": 68,
+        "totalSpotted": 252,
+        "totalAssist": 94955,
+        "avgTier": 10.37,
+        "survivalRate": 31.05,
+        "frags": 0.97,
+        "spots": 1.15,
+        "assist": null,
+        "kd": 1.41,
+        "diff_battles": 201,
+        "diff_dpg": 2450
+      },
+      "overall": {
+        "battles": 3045,
+        "winrate": 49.33,
+        "wn8": 1333,
+        "wnx": 1365,
+        "avgTier": 9.28,
+        "wins": 1502,
+        "losses": 1462,
+        "totalDamage": 4922827,
+        "totalFrags": 2259,
+        "totalSurvived": 795,
+        "totalSpotted": 3415,
+        "totalAssist": 1327450
+      },
+      "tanks_recent": []
     },
     "3003962708": {
       "player_id": 3003962708,
       "username": "redstar_CHINA",
       "server": "asia",
       "recent_60d": {
-        "battles": 1203,
-        "winrate": 46.13,
-        "dpg": 1206,
-        "wn8": 955,
-        "wnx": 903,
-        "wins": 555,
-        "losses": 648,
-        "totalDamage": 1450439,
-        "totalFrags": 659,
-        "totalSurvived": 179,
-        "totalSpotted": 1162,
-        "totalAssist": 478106,
-        "avgTier": 8.95,
-        "survivalRate": 14.88,
+        "battles": 1209,
+        "winrate": 46.24,
+        "dpg": 1210,
+        "wn8": 963,
+        "wnx": 911,
+        "wins": 559,
+        "losses": 650,
+        "totalDamage": 1463301,
+        "totalFrags": 665,
+        "totalSurvived": 180,
+        "totalSpotted": 1174,
+        "totalAssist": 481007,
+        "avgTier": 8.94,
+        "survivalRate": 14.89,
         "frags": 0.55,
         "spots": 0.97,
         "assist": null,
-        "kd": 0.64,
-        "diff_battles": 1225,
-        "diff_dpg": 1212
+        "kd": 0.65,
+        "diff_battles": 1219,
+        "diff_dpg": 1208
       },
       "overall": {
-        "battles": 16505,
+        "battles": 16521,
         "winrate": 44.95,
         "wn8": 813,
-        "wnx": 749,
+        "wnx": 750,
         "avgTier": 8.4,
-        "wins": 7419,
-        "losses": 8744,
-        "totalDamage": 16252479,
-        "totalFrags": 8090,
-        "totalSurvived": 2745,
-        "totalSpotted": 14668,
-        "totalAssist": 5354334
+        "wins": 7427,
+        "losses": 8752,
+        "totalDamage": 16274862,
+        "totalFrags": 8101,
+        "totalSurvived": 2748,
+        "totalSpotted": 14683,
+        "totalAssist": 5360188
       },
       "tanks_recent": [
         {
           "tank_id": 8465,
-          "battles": 19
-        },
-        {
-          "tank_id": 4353,
-          "battles": 18
+          "battles": 16
         },
         {
           "tank_id": 2721,
-          "battles": 17
+          "battles": 15
         },
         {
-          "tank_id": 19969,
+          "tank_id": 4353,
           "battles": 14
         },
         {
           "tank_id": 11009,
-          "battles": 11
+          "battles": 12
         },
         {
           "tank_id": 17473,
@@ -3929,26 +4268,30 @@
         },
         {
           "tank_id": 19985,
-          "battles": 11
+          "battles": 10
+        },
+        {
+          "tank_id": 22785,
+          "battles": 10
         },
         {
           "tank_id": 65617,
           "battles": 10
         },
         {
-          "tank_id": 16161,
+          "tank_id": 19969,
           "battles": 9
         },
         {
           "tank_id": 13841,
-          "battles": 7
+          "battles": 8
         },
         {
           "tank_id": 26641,
           "battles": 7
         },
         {
-          "tank_id": 22785,
+          "tank_id": 16161,
           "battles": 6
         },
         {
@@ -3964,12 +4307,16 @@
           "battles": 4
         },
         {
-          "tank_id": 4113,
+          "tank_id": 6209,
           "battles": 3
         },
         {
           "tank_id": 69377,
           "battles": 3
+        },
+        {
+          "tank_id": 4113,
+          "battles": 2
         },
         {
           "tank_id": 55185,
@@ -3978,6 +4325,18 @@
         {
           "tank_id": 67873,
           "battles": 2
+        },
+        {
+          "tank_id": 6033,
+          "battles": 1
+        },
+        {
+          "tank_id": 7937,
+          "battles": 1
+        },
+        {
+          "tank_id": 16961,
+          "battles": 1
         },
         {
           "tank_id": 66369,
@@ -3994,45 +4353,57 @@
       "username": "sanrenxing",
       "server": "asia",
       "recent_60d": {
-        "battles": 52,
-        "winrate": 44.23,
-        "dpg": 826,
-        "wn8": 1615,
-        "wnx": 1380,
-        "wins": 23,
-        "losses": 29,
-        "totalDamage": 42943,
-        "totalFrags": 41,
-        "totalSurvived": 9,
-        "totalSpotted": 31,
-        "totalAssist": 9849,
-        "avgTier": 5.42,
-        "survivalRate": 17.31,
-        "frags": 0.79,
+        "battles": 55,
+        "winrate": 43.64,
+        "dpg": 818,
+        "wn8": 1546,
+        "wnx": 1328,
+        "wins": 24,
+        "losses": 31,
+        "totalDamage": 44967,
+        "totalFrags": 44,
+        "totalSurvived": 10,
+        "totalSpotted": 33,
+        "totalAssist": 10518,
+        "avgTier": 5.53,
+        "survivalRate": 18.18,
+        "frags": 0.8,
         "spots": 0.6,
         "assist": null,
-        "kd": 0.95,
-        "diff_battles": 16,
-        "diff_dpg": 836
+        "kd": 0.98,
+        "diff_battles": 19,
+        "diff_dpg": 811
       },
       "overall": {
-        "battles": 382,
-        "winrate": 49.21,
-        "wn8": 1503,
-        "wnx": 1228,
-        "avgTier": 5.05,
-        "wins": 188,
-        "losses": 190,
-        "totalDamage": 252933,
-        "totalFrags": 312,
-        "totalSurvived": 82,
-        "totalSpotted": 383,
-        "totalAssist": 60654
+        "battles": 385,
+        "winrate": 49.09,
+        "wn8": 1492,
+        "wnx": 1223,
+        "avgTier": 5.07,
+        "wins": 189,
+        "losses": 192,
+        "totalDamage": 254957,
+        "totalFrags": 315,
+        "totalSurvived": 83,
+        "totalSpotted": 385,
+        "totalAssist": 61323
       },
       "tanks_recent": [
         {
           "tank_id": 11777,
           "battles": 3
+        },
+        {
+          "tank_id": 4977,
+          "battles": 1
+        },
+        {
+          "tank_id": 5265,
+          "battles": 1
+        },
+        {
+          "tank_id": 5649,
+          "battles": 1
         },
         {
           "tank_id": 8785,
@@ -4052,8 +4423,8 @@
         "battles": 353,
         "winrate": 50.42,
         "dpg": 2522,
-        "wn8": 2279,
-        "wnx": 2458,
+        "wn8": 2280,
+        "wnx": 2456,
         "wins": 178,
         "losses": 175,
         "totalDamage": 890389,
@@ -4067,14 +4438,14 @@
         "spots": 1.14,
         "assist": null,
         "kd": 2.18,
-        "diff_battles": 364,
-        "diff_dpg": 2491
+        "diff_battles": 353,
+        "diff_dpg": 2522
       },
       "overall": {
         "battles": 9200,
         "winrate": 52.08,
         "wn8": 1907,
-        "wnx": 2001,
+        "wnx": 2002,
         "avgTier": 8.44,
         "wins": 4791,
         "losses": 4185,
@@ -4120,7 +4491,7 @@
         "winrate": 51.98,
         "dpg": 1704,
         "wn8": 1565,
-        "wnx": 1580,
+        "wnx": 1581,
         "wins": 223,
         "losses": 206,
         "totalDamage": 731229,
@@ -4134,14 +4505,14 @@
         "spots": 0.76,
         "assist": null,
         "kd": 1.37,
-        "diff_battles": 437,
-        "diff_dpg": 1705
+        "diff_battles": 429,
+        "diff_dpg": 1704
       },
       "overall": {
         "battles": 2935,
         "winrate": 48.48,
         "wn8": 1226,
-        "wnx": 1199,
+        "wnx": 1200,
         "avgTier": 7.99,
         "wins": 1423,
         "losses": 1443,
@@ -4259,7 +4630,7 @@
         "battles": 744,
         "winrate": 47.31,
         "wn8": 1022,
-        "wnx": 934,
+        "wnx": 935,
         "avgTier": 7.34,
         "wins": 352,
         "losses": 378,
@@ -4276,72 +4647,80 @@
       "username": "alksdfiov",
       "server": "asia",
       "recent_60d": {
-        "battles": 414,
-        "winrate": 50,
-        "dpg": 1888,
-        "wn8": 1331,
-        "wnx": 1233,
-        "wins": 207,
-        "losses": 207,
-        "totalDamage": 781567,
-        "totalFrags": 239,
-        "totalSurvived": 52,
-        "totalSpotted": 764,
-        "totalAssist": 221176,
-        "avgTier": 10.14,
-        "survivalRate": 12.56,
-        "frags": 0.58,
-        "spots": 1.85,
+        "battles": 401,
+        "winrate": 48.88,
+        "dpg": 1892,
+        "wn8": 1325,
+        "wnx": 1249,
+        "wins": 196,
+        "losses": 205,
+        "totalDamage": 758709,
+        "totalFrags": 236,
+        "totalSurvived": 49,
+        "totalSpotted": 730,
+        "totalAssist": 220342,
+        "avgTier": 10.13,
+        "survivalRate": 12.22,
+        "frags": 0.59,
+        "spots": 1.82,
         "assist": null,
-        "kd": 0.66,
-        "diff_battles": 403,
-        "diff_dpg": 1909
+        "kd": 0.67,
+        "diff_battles": 397,
+        "diff_dpg": 1893
       },
       "overall": {
-        "battles": 5917,
-        "winrate": 49.64,
-        "wn8": 1462,
-        "wnx": 1394,
+        "battles": 5960,
+        "winrate": 49.65,
+        "wn8": 1464,
+        "wnx": 1397,
         "avgTier": 9.25,
-        "wins": 2937,
-        "losses": 2875,
-        "totalDamage": 10419659,
-        "totalFrags": 4197,
-        "totalSurvived": 946,
-        "totalSpotted": 7311,
-        "totalAssist": 2389072
+        "wins": 2959,
+        "losses": 2896,
+        "totalDamage": 10500093,
+        "totalFrags": 4229,
+        "totalSurvived": 952,
+        "totalSpotted": 7397,
+        "totalAssist": 2422528
       },
       "tanks_recent": [
         {
+          "tank_id": 11057,
+          "battles": 17
+        },
+        {
           "tank_id": 19985,
+          "battles": 13
+        },
+        {
+          "tank_id": 51537,
           "battles": 6
+        },
+        {
+          "tank_id": 68417,
+          "battles": 5
+        },
+        {
+          "tank_id": 8049,
+          "battles": 3
         },
         {
           "tank_id": 33345,
           "battles": 3
         },
         {
-          "tank_id": 68417,
+          "tank_id": 53873,
           "battles": 2
         },
         {
-          "tank_id": 69185,
+          "tank_id": 70209,
           "battles": 2
-        },
-        {
-          "tank_id": 8049,
-          "battles": 1
         },
         {
           "tank_id": 8481,
           "battles": 1
         },
         {
-          "tank_id": 51537,
-          "battles": 1
-        },
-        {
-          "tank_id": 55185,
+          "tank_id": 32529,
           "battles": 1
         },
         {
@@ -4349,7 +4728,7 @@
           "battles": 1
         },
         {
-          "tank_id": 67121,
+          "tank_id": 69185,
           "battles": 1
         }
       ]
@@ -4401,57 +4780,57 @@
       "username": "Vertin12true",
       "server": "asia",
       "recent_60d": {
-        "battles": 1285,
-        "winrate": 42.18,
-        "dpg": 976,
-        "wn8": 831,
-        "wnx": 828,
-        "wins": 542,
-        "losses": 743,
-        "totalDamage": 1254499,
-        "totalFrags": 628,
-        "totalSurvived": 169,
-        "totalSpotted": 1757,
-        "totalAssist": 500509,
-        "avgTier": 7.95,
-        "survivalRate": 13.15,
-        "frags": 0.49,
+        "battles": 1304,
+        "winrate": 41.95,
+        "dpg": 978,
+        "wn8": 825,
+        "wnx": 824,
+        "wins": 547,
+        "losses": 757,
+        "totalDamage": 1275548,
+        "totalFrags": 632,
+        "totalSurvived": 171,
+        "totalSpotted": 1780,
+        "totalAssist": 505646,
+        "avgTier": 7.97,
+        "survivalRate": 13.11,
+        "frags": 0.48,
         "spots": 1.37,
         "assist": null,
         "kd": 0.56,
-        "diff_battles": 1298,
-        "diff_dpg": 970
+        "diff_battles": 1290,
+        "diff_dpg": 980
       },
       "overall": {
-        "battles": 3389,
-        "winrate": 42.4,
-        "wn8": 761,
-        "wnx": 695,
-        "avgTier": 7.48,
-        "wins": 1437,
-        "losses": 1867,
-        "totalDamage": 2872630,
-        "totalFrags": 1602,
-        "totalSurvived": 522,
-        "totalSpotted": 3848,
-        "totalAssist": 940736
+        "battles": 3417,
+        "winrate": 42.35,
+        "wn8": 759,
+        "wnx": 694,
+        "avgTier": 7.49,
+        "wins": 1447,
+        "losses": 1883,
+        "totalDamage": 2904517,
+        "totalFrags": 1608,
+        "totalSurvived": 524,
+        "totalSpotted": 3889,
+        "totalAssist": 950243
       },
       "tanks_recent": [
         {
           "tank_id": 21841,
-          "battles": 29
-        },
-        {
-          "tank_id": 8225,
-          "battles": 7
+          "battles": 43
         },
         {
           "tank_id": 7249,
-          "battles": 6
+          "battles": 13
+        },
+        {
+          "tank_id": 8225,
+          "battles": 13
         },
         {
           "tank_id": 18497,
-          "battles": 3
+          "battles": 4
         },
         {
           "tank_id": 9489,
@@ -4479,45 +4858,208 @@
         }
       ]
     },
+    "3008964560": {
+      "player_id": 3008964560,
+      "username": "chenguiyong",
+      "server": "asia",
+      "recent_60d": {
+        "battles": 2209,
+        "winrate": 51.02,
+        "dpg": 1604,
+        "wn8": 1658,
+        "wnx": 1733,
+        "wins": 1127,
+        "losses": 1082,
+        "totalDamage": 3543429,
+        "totalFrags": 1908,
+        "totalSurvived": 652,
+        "totalSpotted": 2505,
+        "totalAssist": 916711,
+        "avgTier": 8.37,
+        "survivalRate": 29.52,
+        "frags": 0.86,
+        "spots": 1.13,
+        "assist": null,
+        "kd": 1.23,
+        "diff_battles": 717,
+        "diff_dpg": 1835
+      },
+      "overall": {
+        "battles": 10066,
+        "winrate": 50.05,
+        "wn8": 1381,
+        "wnx": 1404,
+        "avgTier": 7.88,
+        "wins": 5038,
+        "losses": 4796,
+        "totalDamage": 12877202,
+        "totalFrags": 7939,
+        "totalSurvived": 2906,
+        "totalSpotted": 9763,
+        "totalAssist": 3402196
+      },
+      "tanks_recent": [
+        {
+          "tank_id": 11073,
+          "battles": 52
+        },
+        {
+          "tank_id": 23073,
+          "battles": 27
+        },
+        {
+          "tank_id": 65601,
+          "battles": 21
+        },
+        {
+          "tank_id": 36129,
+          "battles": 20
+        },
+        {
+          "tank_id": 8705,
+          "battles": 18
+        },
+        {
+          "tank_id": 12097,
+          "battles": 12
+        },
+        {
+          "tank_id": 22353,
+          "battles": 9
+        },
+        {
+          "tank_id": 6977,
+          "battles": 7
+        },
+        {
+          "tank_id": 2929,
+          "battles": 5
+        },
+        {
+          "tank_id": 9297,
+          "battles": 5
+        },
+        {
+          "tank_id": 19009,
+          "battles": 5
+        },
+        {
+          "tank_id": 8465,
+          "battles": 4
+        },
+        {
+          "tank_id": 8721,
+          "battles": 4
+        },
+        {
+          "tank_id": 32273,
+          "battles": 4
+        },
+        {
+          "tank_id": 897,
+          "battles": 3
+        },
+        {
+          "tank_id": 1649,
+          "battles": 3
+        },
+        {
+          "tank_id": 8545,
+          "battles": 3
+        },
+        {
+          "tank_id": 13841,
+          "battles": 2
+        },
+        {
+          "tank_id": 6545,
+          "battles": 1
+        },
+        {
+          "tank_id": 6769,
+          "battles": 1
+        },
+        {
+          "tank_id": 9009,
+          "battles": 1
+        },
+        {
+          "tank_id": 13569,
+          "battles": 1
+        },
+        {
+          "tank_id": 14145,
+          "battles": 1
+        },
+        {
+          "tank_id": 19457,
+          "battles": 1
+        },
+        {
+          "tank_id": 19473,
+          "battles": 1
+        },
+        {
+          "tank_id": 23057,
+          "battles": 1
+        },
+        {
+          "tank_id": 53153,
+          "battles": 1
+        },
+        {
+          "tank_id": 62273,
+          "battles": 1
+        },
+        {
+          "tank_id": 67617,
+          "battles": 1
+        },
+        {
+          "tank_id": 68641,
+          "battles": 1
+        }
+      ]
+    },
     "3009131189": {
       "player_id": 3009131189,
       "username": "EbAnderson",
       "server": "asia",
       "recent_60d": {
-        "battles": 253,
-        "winrate": 53.75,
-        "dpg": 658,
-        "wn8": 1352,
-        "wnx": 1002,
-        "wins": 136,
-        "losses": 117,
-        "totalDamage": 166567,
-        "totalFrags": 215,
-        "totalSurvived": 111,
-        "totalSpotted": 117,
-        "totalAssist": 22500,
+        "battles": 261,
+        "winrate": 54.41,
+        "dpg": 656,
+        "wn8": 1349,
+        "wnx": 997,
+        "wins": 142,
+        "losses": 119,
+        "totalDamage": 171292,
+        "totalFrags": 220,
+        "totalSurvived": 117,
+        "totalSpotted": 118,
+        "totalAssist": 23501,
         "avgTier": 5.15,
-        "survivalRate": 43.87,
-        "frags": 0.85,
-        "spots": 0.46,
+        "survivalRate": 44.83,
+        "frags": 0.84,
+        "spots": 0.45,
         "assist": null,
-        "kd": 1.51,
-        "diff_battles": 193,
-        "diff_dpg": 662
+        "kd": 1.53,
+        "diff_battles": 201,
+        "diff_dpg": 659
       },
       "overall": {
-        "battles": 282,
-        "winrate": 54.26,
-        "wn8": 1355,
-        "wnx": 999,
-        "avgTier": 5,
-        "wins": 153,
-        "losses": 122,
-        "totalDamage": 178897,
-        "totalFrags": 247,
-        "totalSurvived": 123,
-        "totalSpotted": 138,
-        "totalAssist": 24155
+        "battles": 290,
+        "winrate": 54.83,
+        "wn8": 1352,
+        "wnx": 995,
+        "avgTier": 5.01,
+        "wins": 159,
+        "losses": 124,
+        "totalDamage": 183622,
+        "totalFrags": 252,
+        "totalSurvived": 129,
+        "totalSpotted": 139,
+        "totalAssist": 25156
       },
       "tanks_recent": [
         {
@@ -4529,8 +5071,16 @@
           "battles": 9
         },
         {
+          "tank_id": 3985,
+          "battles": 8
+        },
+        {
           "tank_id": 11089,
           "battles": 8
+        },
+        {
+          "tank_id": 1089,
+          "battles": 6
         },
         {
           "tank_id": 6993,
@@ -4541,20 +5091,8 @@
           "battles": 5
         },
         {
-          "tank_id": 4657,
-          "battles": 5
-        },
-        {
           "tank_id": 13121,
           "battles": 5
-        },
-        {
-          "tank_id": 1089,
-          "battles": 3
-        },
-        {
-          "tank_id": 3985,
-          "battles": 3
         },
         {
           "tank_id": 4945,
@@ -4563,6 +5101,10 @@
         {
           "tank_id": 15169,
           "battles": 2
+        },
+        {
+          "tank_id": 4657,
+          "battles": 1
         },
         {
           "tank_id": 5953,
@@ -4599,8 +5141,8 @@
       "overall": {
         "battles": 359,
         "winrate": 46.8,
-        "wn8": 1000,
-        "wnx": 976,
+        "wn8": 1001,
+        "wnx": 975,
         "avgTier": 10.47,
         "wins": 168,
         "losses": 183,
@@ -4617,53 +5159,53 @@
       "username": "flower65535",
       "server": "asia",
       "recent_60d": {
-        "battles": 393,
-        "winrate": 49.36,
-        "dpg": 1195,
-        "wn8": 1157,
-        "wnx": 1150,
-        "wins": 194,
-        "losses": 199,
-        "totalDamage": 469589,
-        "totalFrags": 285,
-        "totalSurvived": 93,
-        "totalSpotted": 362,
-        "totalAssist": 141107,
-        "avgTier": 8.27,
-        "survivalRate": 23.66,
+        "battles": 399,
+        "winrate": 49.87,
+        "dpg": 1202,
+        "wn8": 1168,
+        "wnx": 1166,
+        "wins": 199,
+        "losses": 200,
+        "totalDamage": 479410,
+        "totalFrags": 291,
+        "totalSurvived": 97,
+        "totalSpotted": 366,
+        "totalAssist": 147677,
+        "avgTier": 8.29,
+        "survivalRate": 24.31,
         "frags": 0.73,
         "spots": 0.92,
         "assist": null,
-        "kd": 0.95,
-        "diff_battles": 302,
-        "diff_dpg": 1275
+        "kd": 0.96,
+        "diff_battles": 308,
+        "diff_dpg": 1282
       },
       "overall": {
-        "battles": 3880,
-        "winrate": 46.52,
-        "wn8": 837,
-        "wnx": 793,
-        "avgTier": 7.67,
-        "wins": 1805,
-        "losses": 1988,
-        "totalDamage": 3442949,
-        "totalFrags": 2250,
-        "totalSurvived": 893,
-        "totalSpotted": 3374,
-        "totalAssist": 1153109
+        "battles": 3886,
+        "winrate": 46.58,
+        "wn8": 839,
+        "wnx": 795,
+        "avgTier": 7.68,
+        "wins": 1810,
+        "losses": 1989,
+        "totalDamage": 3452770,
+        "totalFrags": 2256,
+        "totalSurvived": 897,
+        "totalSpotted": 3378,
+        "totalAssist": 1159679
       },
       "tanks_recent": [
-        {
-          "tank_id": 3889,
-          "battles": 13
-        },
         {
           "tank_id": 1585,
           "battles": 12
         },
         {
+          "tank_id": 3889,
+          "battles": 11
+        },
+        {
           "tank_id": 8449,
-          "battles": 10
+          "battles": 11
         },
         {
           "tank_id": 13089,
@@ -4725,8 +5267,8 @@
         "battles": 569,
         "winrate": 55.89,
         "dpg": 3141,
-        "wn8": 2813,
-        "wnx": 2991,
+        "wn8": 2815,
+        "wnx": 2990,
         "wins": 318,
         "losses": 251,
         "totalDamage": 1787098,
@@ -4740,13 +5282,13 @@
         "spots": 1.79,
         "assist": null,
         "kd": 1.56,
-        "diff_battles": 583,
-        "diff_dpg": 3115
+        "diff_battles": 569,
+        "diff_dpg": 3141
       },
       "overall": {
         "battles": 2670,
         "winrate": 54.16,
-        "wn8": 2268,
+        "wn8": 2269,
         "wnx": 2348,
         "avgTier": 9.09,
         "wins": 1446,
@@ -4777,49 +5319,53 @@
       "username": "GhostBox_218",
       "server": "asia",
       "recent_60d": {
-        "battles": 44,
-        "winrate": 54.55,
-        "dpg": 1829,
-        "wn8": 1422,
-        "wnx": 1483,
-        "wins": 24,
-        "losses": 20,
-        "totalDamage": 80473,
-        "totalFrags": 37,
-        "totalSurvived": 18,
-        "totalSpotted": 58,
-        "totalAssist": 20092,
-        "avgTier": 9.52,
-        "survivalRate": 40.91,
-        "frags": 0.84,
-        "spots": 1.32,
+        "battles": 52,
+        "winrate": 48.08,
+        "dpg": 1713,
+        "wn8": 1250,
+        "wnx": 1335,
+        "wins": 25,
+        "losses": 27,
+        "totalDamage": 89095,
+        "totalFrags": 40,
+        "totalSurvived": 19,
+        "totalSpotted": 68,
+        "totalAssist": 22733,
+        "avgTier": 9.46,
+        "survivalRate": 36.54,
+        "frags": 0.77,
+        "spots": 1.31,
         "assist": null,
-        "kd": 1.42,
-        "diff_battles": 44,
-        "diff_dpg": 1829
+        "kd": 1.21,
+        "diff_battles": 52,
+        "diff_dpg": 1713
       },
       "overall": {
-        "battles": 1701,
-        "winrate": 46.09,
-        "wn8": 855,
-        "wnx": 820,
+        "battles": 1709,
+        "winrate": 45.93,
+        "wn8": 852,
+        "wnx": 819,
         "avgTier": 9.47,
-        "wins": 784,
-        "losses": 880,
-        "totalDamage": 2151202,
-        "totalFrags": 976,
-        "totalSurvived": 400,
-        "totalSpotted": 1563,
-        "totalAssist": 605398
+        "wins": 785,
+        "losses": 887,
+        "totalDamage": 2159824,
+        "totalFrags": 979,
+        "totalSurvived": 401,
+        "totalSpotted": 1573,
+        "totalAssist": 608039
       },
       "tanks_recent": [
         {
           "tank_id": 38417,
-          "battles": 9
+          "battles": 11
         },
         {
           "tank_id": 6305,
-          "battles": 6
+          "battles": 5
+        },
+        {
+          "tank_id": 32785,
+          "battles": 4
         },
         {
           "tank_id": 53665,
@@ -4828,6 +5374,73 @@
         {
           "tank_id": 8497,
           "battles": 1
+        },
+        {
+          "tank_id": 29969,
+          "battles": 1
+        },
+        {
+          "tank_id": 67585,
+          "battles": 1
+        }
+      ]
+    },
+    "3009859038": {
+      "player_id": 3009859038,
+      "username": "1449379043",
+      "server": "asia",
+      "recent_60d": {
+        "battles": 1445,
+        "winrate": 42.84,
+        "dpg": 827,
+        "wn8": 749,
+        "wnx": 730,
+        "wins": 619,
+        "losses": 826,
+        "totalDamage": 1194445,
+        "totalFrags": 778,
+        "totalSurvived": 376,
+        "totalSpotted": 1356,
+        "totalAssist": 424960,
+        "avgTier": 7.79,
+        "survivalRate": 26.02,
+        "frags": 0.54,
+        "spots": 0.94,
+        "assist": null,
+        "kd": 0.73,
+        "diff_battles": 583,
+        "diff_dpg": 830
+      },
+      "overall": {
+        "battles": 1494,
+        "winrate": 43.24,
+        "wn8": 756,
+        "wnx": 735,
+        "avgTier": 7.71,
+        "wins": 646,
+        "losses": 803,
+        "totalDamage": 1222618,
+        "totalFrags": 818,
+        "totalSurvived": 396,
+        "totalSpotted": 1386,
+        "totalAssist": 432874
+      },
+      "tanks_recent": [
+        {
+          "tank_id": 12049,
+          "battles": 34
+        },
+        {
+          "tank_id": 36129,
+          "battles": 7
+        },
+        {
+          "tank_id": 19009,
+          "battles": 6
+        },
+        {
+          "tank_id": 32017,
+          "battles": 6
         }
       ]
     },
@@ -4878,65 +5491,65 @@
       "username": "2155310449",
       "server": "asia",
       "recent_60d": {
-        "battles": 564,
-        "winrate": 47.52,
-        "dpg": 1070,
-        "wn8": 865,
-        "wnx": 792,
-        "wins": 268,
-        "losses": 296,
-        "totalDamage": 603323,
-        "totalFrags": 307,
-        "totalSurvived": 124,
-        "totalSpotted": 439,
-        "totalAssist": 143279,
-        "avgTier": 8.15,
-        "survivalRate": 21.99,
+        "battles": 588,
+        "winrate": 46.6,
+        "dpg": 1064,
+        "wn8": 854,
+        "wnx": 791,
+        "wins": 274,
+        "losses": 314,
+        "totalDamage": 625602,
+        "totalFrags": 320,
+        "totalSurvived": 126,
+        "totalSpotted": 457,
+        "totalAssist": 150529,
+        "avgTier": 8.13,
+        "survivalRate": 21.43,
         "frags": 0.54,
         "spots": 0.78,
         "assist": null,
-        "kd": 0.7,
-        "diff_battles": 356,
-        "diff_dpg": 1115
+        "kd": 0.69,
+        "diff_battles": 380,
+        "diff_dpg": 1103
       },
       "overall": {
-        "battles": 1050,
-        "winrate": 47.71,
-        "wn8": 846,
+        "battles": 1074,
+        "winrate": 47.21,
+        "wn8": 841,
         "wnx": 779,
         "avgTier": 7.91,
-        "wins": 501,
-        "losses": 528,
-        "totalDamage": 1037024,
-        "totalFrags": 589,
-        "totalSurvived": 264,
-        "totalSpotted": 629,
-        "totalAssist": 239906
+        "wins": 507,
+        "losses": 546,
+        "totalDamage": 1059303,
+        "totalFrags": 602,
+        "totalSurvived": 266,
+        "totalSpotted": 647,
+        "totalAssist": 247156
       },
       "tanks_recent": [
         {
-          "tank_id": 32017,
-          "battles": 21
+          "tank_id": 22865,
+          "battles": 29
         },
         {
           "tank_id": 67121,
-          "battles": 21
+          "battles": 29
         },
         {
           "tank_id": 2897,
-          "battles": 19
+          "battles": 18
         },
         {
-          "tank_id": 22865,
-          "battles": 14
+          "tank_id": 32017,
+          "battles": 18
         },
         {
           "tank_id": 8497,
-          "battles": 13
+          "battles": 11
         },
         {
           "tank_id": 7169,
-          "battles": 9
+          "battles": 7
         },
         {
           "tank_id": 19217,
@@ -4955,59 +5568,105 @@
           "battles": 1
         },
         {
+          "tank_id": 23121,
+          "battles": 1
+        },
+        {
           "tank_id": 49169,
           "battles": 1
         }
       ]
+    },
+    "3011053005": {
+      "player_id": 3011053005,
+      "username": "priyotosh7",
+      "server": "asia",
+      "recent_60d": {
+        "battles": 182,
+        "winrate": 48.35,
+        "dpg": 719,
+        "wn8": 610,
+        "wnx": 560,
+        "wins": 88,
+        "losses": 94,
+        "totalDamage": 130890,
+        "totalFrags": 121,
+        "totalSurvived": 59,
+        "totalSpotted": 84,
+        "totalAssist": 32244,
+        "avgTier": 7.53,
+        "survivalRate": 32.42,
+        "frags": 0.66,
+        "spots": 0.46,
+        "assist": null,
+        "kd": 0.98,
+        "diff_battles": 140,
+        "diff_dpg": 565
+      },
+      "overall": {
+        "battles": 380,
+        "winrate": 50.79,
+        "wn8": 999,
+        "wnx": 867,
+        "avgTier": 6.2,
+        "wins": 193,
+        "losses": 182,
+        "totalDamage": 287811,
+        "totalFrags": 332,
+        "totalSurvived": 122,
+        "totalSpotted": 248,
+        "totalAssist": 49385
+      },
+      "tanks_recent": []
     },
     "3011099378": {
       "player_id": 3011099378,
       "username": "ZHANG20050318",
       "server": "asia",
       "recent_60d": {
-        "battles": 1094,
-        "winrate": 44.06,
-        "dpg": 1114,
-        "wn8": 736,
-        "wnx": 808,
-        "wins": 482,
-        "losses": 612,
-        "totalDamage": 1219116,
-        "totalFrags": 613,
-        "totalSurvived": 399,
-        "totalSpotted": 419,
-        "totalAssist": 472722,
-        "avgTier": 8.97,
-        "survivalRate": 36.47,
+        "battles": 1118,
+        "winrate": 43.83,
+        "dpg": 1122,
+        "wn8": 739,
+        "wnx": 812,
+        "wins": 490,
+        "losses": 628,
+        "totalDamage": 1253962,
+        "totalFrags": 630,
+        "totalSurvived": 405,
+        "totalSpotted": 433,
+        "totalAssist": 481039,
+        "avgTier": 8.98,
+        "survivalRate": 36.23,
         "frags": 0.56,
-        "spots": 0.38,
+        "spots": 0.39,
         "assist": null,
         "kd": 0.88,
-        "diff_battles": 898,
-        "diff_dpg": 1116
+        "diff_battles": 925,
+        "diff_dpg": 1126
       },
       "overall": {
-        "battles": 3456,
-        "winrate": 46.79,
-        "wn8": 704,
-        "wnx": 693,
-        "avgTier": 8.12,
-        "wins": 1617,
-        "losses": 1758,
-        "totalDamage": 3029637,
-        "totalFrags": 1858,
-        "totalSurvived": 1270,
-        "totalSpotted": 875,
-        "totalAssist": 1012576
+        "battles": 3483,
+        "winrate": 46.74,
+        "wn8": 706,
+        "wnx": 695,
+        "avgTier": 8.13,
+        "wins": 1628,
+        "losses": 1774,
+        "totalDamage": 3069217,
+        "totalFrags": 1875,
+        "totalSurvived": 1277,
+        "totalSpotted": 885,
+        "totalAssist": 1018985
       },
       "tanks_recent": [
         {
           "tank_id": 70209,
-          "battles": 103
+          "battles": 95
         },
         {
           "tank_id": 55185,
-          "battles": 36
+          "battles": 61
         },
         {
           "tank_id": 11841,
@@ -5053,7 +5712,7 @@
         "battles": 164,
         "winrate": 48.17,
         "wn8": 2494,
-        "wnx": 2511,
+        "wnx": 2512,
         "avgTier": 8.15,
         "wins": 79,
         "losses": 80,
@@ -5079,80 +5738,84 @@
       "username": "Nfertari_",
       "server": "asia",
       "recent_60d": {
-        "battles": 1715,
-        "winrate": 45.54,
-        "dpg": 1271,
-        "wn8": 1046,
-        "wnx": 1004,
-        "wins": 781,
-        "losses": 934,
-        "totalDamage": 2180446,
-        "totalFrags": 1095,
-        "totalSurvived": 387,
-        "totalSpotted": 1776,
-        "totalAssist": 582575,
-        "avgTier": 8.62,
-        "survivalRate": 22.57,
-        "frags": 0.64,
+        "battles": 1756,
+        "winrate": 45.44,
+        "dpg": 1283,
+        "wn8": 1058,
+        "wnx": 1018,
+        "wins": 798,
+        "losses": 958,
+        "totalDamage": 2253336,
+        "totalFrags": 1135,
+        "totalSurvived": 399,
+        "totalSpotted": 1819,
+        "totalAssist": 593524,
+        "avgTier": 8.61,
+        "survivalRate": 22.72,
+        "frags": 0.65,
         "spots": 1.04,
         "assist": null,
-        "kd": 0.82,
-        "diff_battles": 1732,
-        "diff_dpg": 1271
+        "kd": 0.84,
+        "diff_battles": 1754,
+        "diff_dpg": 1283
       },
       "overall": {
-        "battles": 6864,
-        "winrate": 44.86,
-        "wn8": 852,
-        "wnx": 794,
+        "battles": 6903,
+        "winrate": 44.82,
+        "wn8": 857,
+        "wnx": 799,
         "avgTier": 8.04,
-        "wins": 3079,
-        "losses": 3622,
-        "totalDamage": 6417910,
-        "totalFrags": 3847,
-        "totalSurvived": 1326,
-        "totalSpotted": 9017,
-        "totalAssist": 2334250
+        "wins": 3094,
+        "losses": 3643,
+        "totalDamage": 6486971,
+        "totalFrags": 3885,
+        "totalSurvived": 1337,
+        "totalSpotted": 9060,
+        "totalAssist": 2344773
       },
       "tanks_recent": [
         {
           "tank_id": 55185,
-          "battles": 23
+          "battles": 36
         },
         {
           "tank_id": 65617,
-          "battles": 18
+          "battles": 16
         },
         {
           "tank_id": 8497,
-          "battles": 11
-        },
-        {
-          "tank_id": 70209,
-          "battles": 8
+          "battles": 10
         },
         {
           "tank_id": 20049,
-          "battles": 5
+          "battles": 10
         },
         {
-          "tank_id": 881,
+          "tank_id": 70209,
+          "battles": 9
+        },
+        {
+          "tank_id": 67601,
+          "battles": 6
+        },
+        {
+          "tank_id": 4193,
           "battles": 4
         },
         {
           "tank_id": 6145,
-          "battles": 4
-        },
-        {
-          "tank_id": 22049,
-          "battles": 4
-        },
-        {
-          "tank_id": 67601,
           "battles": 3
         },
         {
+          "tank_id": 1137,
+          "battles": 2
+        },
+        {
           "tank_id": 8545,
+          "battles": 2
+        },
+        {
+          "tank_id": 22049,
           "battles": 2
         },
         {
@@ -5160,7 +5823,11 @@
           "battles": 2
         },
         {
-          "tank_id": 4193,
+          "tank_id": 32529,
+          "battles": 2
+        },
+        {
+          "tank_id": 881,
           "battles": 1
         },
         {
@@ -5168,15 +5835,11 @@
           "battles": 1
         },
         {
-          "tank_id": 32529,
+          "tank_id": 52593,
           "battles": 1
         },
         {
           "tank_id": 53921,
-          "battles": 1
-        },
-        {
-          "tank_id": 61505,
           "battles": 1
         }
       ]
@@ -5186,40 +5849,40 @@
       "username": "wdcst1",
       "server": "asia",
       "recent_60d": {
-        "battles": 224,
-        "winrate": 38.39,
-        "dpg": 1024,
-        "wn8": 580,
-        "wnx": 559,
-        "wins": 86,
-        "losses": 138,
-        "totalDamage": 229378,
+        "battles": 229,
+        "winrate": 38.86,
+        "dpg": 1028,
+        "wn8": 589,
+        "wnx": 560,
+        "wins": 89,
+        "losses": 140,
+        "totalDamage": 235371,
         "totalFrags": 93,
-        "totalSurvived": 18,
-        "totalSpotted": 259,
-        "totalAssist": 77988,
-        "avgTier": 9.29,
-        "survivalRate": 8.04,
-        "frags": 0.42,
-        "spots": 1.16,
+        "totalSurvived": 19,
+        "totalSpotted": 262,
+        "totalAssist": 79142,
+        "avgTier": 9.27,
+        "survivalRate": 8.3,
+        "frags": 0.41,
+        "spots": 1.14,
         "assist": null,
-        "kd": 0.45,
-        "diff_battles": 138,
-        "diff_dpg": 1098
+        "kd": 0.44,
+        "diff_battles": 143,
+        "diff_dpg": 1101
       },
       "overall": {
-        "battles": 3158,
-        "winrate": 42.62,
-        "wn8": 575,
-        "wnx": 513,
+        "battles": 3163,
+        "winrate": 42.65,
+        "wn8": 576,
+        "wnx": 514,
         "avgTier": 8.53,
-        "wins": 1346,
-        "losses": 1742,
-        "totalDamage": 2690617,
+        "wins": 1349,
+        "losses": 1744,
+        "totalDamage": 2696610,
         "totalFrags": 1317,
-        "totalSurvived": 330,
-        "totalSpotted": 3091,
-        "totalAssist": 931715
+        "totalSurvived": 331,
+        "totalSpotted": 3094,
+        "totalAssist": 932869
       },
       "tanks_recent": [
         {
@@ -5240,6 +5903,10 @@
         },
         {
           "tank_id": 32273,
+          "battles": 6
+        },
+        {
+          "tank_id": 38417,
           "battles": 6
         },
         {
@@ -5279,15 +5946,11 @@
           "battles": 3
         },
         {
-          "tank_id": 38417,
+          "tank_id": 36129,
           "battles": 3
         },
         {
           "tank_id": 26641,
-          "battles": 2
-        },
-        {
-          "tank_id": 36129,
           "battles": 2
         },
         {
@@ -5300,6 +5963,10 @@
         },
         {
           "tank_id": 529,
+          "battles": 1
+        },
+        {
+          "tank_id": 2049,
           "battles": 1
         },
         {
@@ -5329,37 +5996,37 @@
       "username": "helldivers114514",
       "server": "asia",
       "recent_60d": {
-        "battles": 56,
-        "winrate": 39.29,
-        "dpg": 1729,
-        "wn8": 1201,
-        "wnx": 1292,
-        "wins": 22,
-        "losses": 34,
-        "totalDamage": 96831,
-        "totalFrags": 46,
+        "battles": 58,
+        "winrate": 39.66,
+        "dpg": 1714,
+        "wn8": 1194,
+        "wnx": 1273,
+        "wins": 23,
+        "losses": 35,
+        "totalDamage": 99418,
+        "totalFrags": 47,
         "totalSurvived": 12,
         "totalSpotted": 29,
         "totalAssist": 8764,
-        "avgTier": 9.02,
-        "survivalRate": 21.43,
-        "frags": 0.82,
-        "spots": 0.52,
+        "avgTier": 8.98,
+        "survivalRate": 20.69,
+        "frags": 0.81,
+        "spots": 0.5,
         "assist": null,
-        "kd": 1.05,
-        "diff_battles": 56,
-        "diff_dpg": 1729
+        "kd": 1.02,
+        "diff_battles": 58,
+        "diff_dpg": 1714
       },
       "overall": {
-        "battles": 860,
+        "battles": 862,
         "winrate": 49.65,
-        "wn8": 1199,
-        "wnx": 1123,
+        "wn8": 1198,
+        "wnx": 1122,
         "avgTier": 8.34,
-        "wins": 427,
-        "losses": 412,
-        "totalDamage": 1118669,
-        "totalFrags": 721,
+        "wins": 428,
+        "losses": 413,
+        "totalDamage": 1121256,
+        "totalFrags": 722,
         "totalSurvived": 328,
         "totalSpotted": 362,
         "totalAssist": 239495
@@ -5371,7 +6038,7 @@
         },
         {
           "tank_id": 32273,
-          "battles": 8
+          "battles": 9
         },
         {
           "tank_id": 41745,
@@ -5382,12 +6049,12 @@
           "battles": 6
         },
         {
-          "tank_id": 11041,
+          "tank_id": 5137,
           "battles": 4
         },
         {
-          "tank_id": 5137,
-          "battles": 3
+          "tank_id": 11041,
+          "battles": 4
         },
         {
           "tank_id": 65921,
@@ -5404,7 +6071,7 @@
         "winrate": 52.83,
         "dpg": 2595,
         "wn8": 2377,
-        "wnx": 2452,
+        "wnx": 2451,
         "wins": 28,
         "losses": 25,
         "totalDamage": 137555,
@@ -5425,7 +6092,7 @@
         "battles": 5407,
         "winrate": 53.32,
         "wn8": 2105,
-        "wnx": 2160,
+        "wnx": 2161,
         "avgTier": 8.71,
         "wins": 2883,
         "losses": 2410,
@@ -5445,8 +6112,8 @@
         "battles": 746,
         "winrate": 44.91,
         "dpg": 1395,
-        "wn8": 955,
-        "wnx": 913,
+        "wn8": 956,
+        "wnx": 914,
         "wins": 335,
         "losses": 411,
         "totalDamage": 1040649,
@@ -5460,14 +6127,14 @@
         "spots": 1.13,
         "assist": null,
         "kd": 0.78,
-        "diff_battles": 756,
-        "diff_dpg": 1388
+        "diff_battles": 746,
+        "diff_dpg": 1395
       },
       "overall": {
         "battles": 4362,
         "winrate": 45.69,
         "wn8": 893,
-        "wnx": 809,
+        "wnx": 810,
         "avgTier": 7.74,
         "wins": 1993,
         "losses": 2256,
@@ -5480,38 +6147,34 @@
       "tanks_recent": [
         {
           "tank_id": 19281,
-          "battles": 34
-        },
-        {
-          "tank_id": 65617,
-          "battles": 14
+          "battles": 26
         },
         {
           "tank_id": 12305,
-          "battles": 11
+          "battles": 10
         },
         {
-          "tank_id": 6145,
-          "battles": 8
-        },
-        {
-          "tank_id": 70209,
-          "battles": 8
-        },
-        {
-          "tank_id": 13905,
+          "tank_id": 65617,
           "battles": 7
         },
         {
-          "tank_id": 26641,
-          "battles": 4
+          "tank_id": 70209,
+          "battles": 7
+        },
+        {
+          "tank_id": 6145,
+          "battles": 6
+        },
+        {
+          "tank_id": 13905,
+          "battles": 5
         },
         {
           "tank_id": 55185,
           "battles": 4
         },
         {
-          "tank_id": 1137,
+          "tank_id": 26641,
           "battles": 3
         },
         {
@@ -5519,19 +6182,7 @@
           "battles": 2
         },
         {
-          "tank_id": 67873,
-          "battles": 2
-        },
-        {
-          "tank_id": 69377,
-          "battles": 2
-        },
-        {
-          "tank_id": 70945,
-          "battles": 2
-        },
-        {
-          "tank_id": 2449,
+          "tank_id": 1137,
           "battles": 1
         },
         {
@@ -5539,19 +6190,15 @@
           "battles": 1
         },
         {
-          "tank_id": 8305,
-          "battles": 1
-        },
-        {
-          "tank_id": 11057,
-          "battles": 1
-        },
-        {
           "tank_id": 51329,
           "battles": 1
         },
         {
-          "tank_id": 53377,
+          "tank_id": 67873,
+          "battles": 1
+        },
+        {
+          "tank_id": 70945,
           "battles": 1
         }
       ]
@@ -5565,7 +6212,7 @@
         "winrate": 43.77,
         "dpg": 1375,
         "wn8": 1009,
-        "wnx": 981,
+        "wnx": 982,
         "wins": 225,
         "losses": 289,
         "totalDamage": 706611,
@@ -5579,14 +6226,14 @@
         "spots": 0.78,
         "assist": null,
         "kd": 0.83,
-        "diff_battles": 535,
-        "diff_dpg": 1363
+        "diff_battles": 514,
+        "diff_dpg": 1375
       },
       "overall": {
         "battles": 2291,
         "winrate": 47.84,
         "wn8": 1160,
-        "wnx": 1118,
+        "wnx": 1119,
         "avgTier": 7.83,
         "wins": 1096,
         "losses": 1146,
@@ -5603,65 +6250,65 @@
       "username": "ArcticGYH",
       "server": "asia",
       "recent_60d": {
-        "battles": 1186,
-        "winrate": 50.17,
-        "dpg": 1342,
-        "wn8": 1313,
-        "wnx": 1279,
-        "wins": 595,
-        "losses": 591,
-        "totalDamage": 1592149,
-        "totalFrags": 943,
-        "totalSurvived": 240,
-        "totalSpotted": 1437,
-        "totalAssist": 510789,
+        "battles": 1195,
+        "winrate": 50.29,
+        "dpg": 1343,
+        "wn8": 1317,
+        "wnx": 1285,
+        "wins": 601,
+        "losses": 594,
+        "totalDamage": 1605305,
+        "totalFrags": 950,
+        "totalSurvived": 243,
+        "totalSpotted": 1447,
+        "totalAssist": 518942,
         "avgTier": 8.48,
-        "survivalRate": 20.24,
-        "frags": 0.8,
+        "survivalRate": 20.33,
+        "frags": 0.79,
         "spots": 1.21,
         "assist": null,
         "kd": 1,
-        "diff_battles": 1080,
-        "diff_dpg": 1363
+        "diff_battles": 1089,
+        "diff_dpg": 1364
       },
       "overall": {
-        "battles": 2516,
-        "winrate": 50.24,
-        "wn8": 1213,
-        "wnx": 1142,
+        "battles": 2525,
+        "winrate": 50.3,
+        "wn8": 1216,
+        "wnx": 1146,
         "avgTier": 7.7,
-        "wins": 1264,
-        "losses": 1200,
-        "totalDamage": 2691972,
-        "totalFrags": 1862,
-        "totalSurvived": 515,
-        "totalSpotted": 2713,
-        "totalAssist": 903543
+        "wins": 1270,
+        "losses": 1203,
+        "totalDamage": 2705128,
+        "totalFrags": 1869,
+        "totalSurvived": 518,
+        "totalSpotted": 2723,
+        "totalAssist": 911696
       },
       "tanks_recent": [
         {
-          "tank_id": 529,
-          "battles": 18
+          "tank_id": 17473,
+          "battles": 21
         },
         {
-          "tank_id": 17473,
-          "battles": 18
+          "tank_id": 529,
+          "battles": 19
         },
         {
           "tank_id": 65617,
           "battles": 17
         },
         {
+          "tank_id": 55185,
+          "battles": 11
+        },
+        {
           "tank_id": 5505,
           "battles": 10
         },
         {
-          "tank_id": 55185,
-          "battles": 10
-        },
-        {
           "tank_id": 7729,
-          "battles": 9
+          "battles": 10
         },
         {
           "tank_id": 70209,
@@ -5669,6 +6316,10 @@
         },
         {
           "tank_id": 4225,
+          "battles": 4
+        },
+        {
+          "tank_id": 7169,
           "battles": 3
         },
         {
@@ -5681,10 +6332,6 @@
         },
         {
           "tank_id": 2321,
-          "battles": 2
-        },
-        {
-          "tank_id": 7169,
           "battles": 2
         },
         {
@@ -5704,6 +6351,10 @@
           "battles": 1
         },
         {
+          "tank_id": 4353,
+          "battles": 1
+        },
+        {
           "tank_id": 14609,
           "battles": 1
         },
@@ -5718,40 +6369,40 @@
       "username": "ttkl050201",
       "server": "asia",
       "recent_60d": {
-        "battles": 1677,
-        "winrate": 47.82,
-        "dpg": 1680,
-        "wn8": 1512,
-        "wnx": 1604,
-        "wins": 802,
-        "losses": 875,
-        "totalDamage": 2817971,
-        "totalFrags": 1373,
-        "totalSurvived": 349,
-        "totalSpotted": 2199,
-        "totalAssist": 931943,
-        "avgTier": 8.85,
-        "survivalRate": 20.81,
+        "battles": 1729,
+        "winrate": 48.06,
+        "dpg": 1678,
+        "wn8": 1519,
+        "wnx": 1618,
+        "wins": 831,
+        "losses": 898,
+        "totalDamage": 2901790,
+        "totalFrags": 1419,
+        "totalSurvived": 363,
+        "totalSpotted": 2286,
+        "totalAssist": 978791,
+        "avgTier": 8.84,
+        "survivalRate": 20.99,
         "frags": 0.82,
-        "spots": 1.31,
+        "spots": 1.32,
         "assist": null,
-        "kd": 1.03,
-        "diff_battles": 1232,
-        "diff_dpg": 1697
+        "kd": 1.04,
+        "diff_battles": 1284,
+        "diff_dpg": 1694
       },
       "overall": {
-        "battles": 5666,
-        "winrate": 49.22,
-        "wn8": 1304,
-        "wnx": 1344,
-        "avgTier": 8.29,
-        "wins": 2789,
-        "losses": 2744,
-        "totalDamage": 7274696,
-        "totalFrags": 3936,
-        "totalSurvived": 1209,
-        "totalSpotted": 7198,
-        "totalAssist": 2915729
+        "battles": 5718,
+        "winrate": 49.28,
+        "wn8": 1308,
+        "wnx": 1352,
+        "avgTier": 8.3,
+        "wins": 2818,
+        "losses": 2766,
+        "totalDamage": 7358515,
+        "totalFrags": 3982,
+        "totalSurvived": 1223,
+        "totalSpotted": 7285,
+        "totalAssist": 2962577
       },
       "tanks_recent": [
         {
@@ -5760,62 +6411,70 @@
         },
         {
           "tank_id": 65617,
-          "battles": 51
-        },
-        {
-          "tank_id": 55185,
-          "battles": 30
-        },
-        {
-          "tank_id": 67601,
-          "battles": 29
+          "battles": 44
         },
         {
           "tank_id": 68673,
-          "battles": 23
+          "battles": 38
         },
         {
           "tank_id": 3857,
-          "battles": 19
+          "battles": 28
         },
         {
-          "tank_id": 53921,
-          "battles": 15
+          "tank_id": 55185,
+          "battles": 18
         },
         {
-          "tank_id": 70209,
+          "tank_id": 67601,
+          "battles": 13
+        },
+        {
+          "tank_id": 58705,
           "battles": 11
         },
         {
-          "tank_id": 7169,
-          "battles": 9
-        },
-        {
-          "tank_id": 8465,
+          "tank_id": 70209,
           "battles": 8
         },
         {
-          "tank_id": 1553,
+          "tank_id": 7169,
+          "battles": 7
+        },
+        {
+          "tank_id": 53921,
           "battles": 7
         },
         {
           "tank_id": 26641,
-          "battles": 4
+          "battles": 6
         },
         {
-          "tank_id": 15377,
-          "battles": 2
-        },
-        {
-          "tank_id": 66353,
-          "battles": 2
+          "tank_id": 1553,
+          "battles": 5
         },
         {
           "tank_id": 6769,
           "battles": 1
         },
         {
+          "tank_id": 7697,
+          "battles": 1
+        },
+        {
+          "tank_id": 8465,
+          "battles": 1
+        },
+        {
+          "tank_id": 15377,
+          "battles": 1
+        },
+        {
           "tank_id": 34849,
+          "battles": 1
+        },
+        {
+          "tank_id": 66353,
           "battles": 1
         }
       ]
@@ -5850,7 +6509,7 @@
         "battles": 1331,
         "winrate": 45.23,
         "wn8": 766,
-        "wnx": 636,
+        "wnx": 637,
         "avgTier": 7.03,
         "wins": 602,
         "losses": 698,
@@ -5872,40 +6531,40 @@
       "username": "ALAN_BELER",
       "server": "asia",
       "recent_60d": {
-        "battles": 208,
-        "winrate": 35.58,
-        "dpg": 652,
-        "wn8": 444,
-        "wnx": 510,
-        "wins": 74,
-        "losses": 134,
-        "totalDamage": 135523,
-        "totalFrags": 85,
-        "totalSurvived": 54,
-        "totalSpotted": 74,
-        "totalAssist": 48877,
-        "avgTier": 7.57,
-        "survivalRate": 25.96,
-        "frags": 0.41,
-        "spots": 0.36,
+        "battles": 216,
+        "winrate": 35.19,
+        "dpg": 658,
+        "wn8": 454,
+        "wnx": 529,
+        "wins": 76,
+        "losses": 140,
+        "totalDamage": 142126,
+        "totalFrags": 93,
+        "totalSurvived": 55,
+        "totalSpotted": 76,
+        "totalAssist": 52279,
+        "avgTier": 7.59,
+        "survivalRate": 25.46,
+        "frags": 0.43,
+        "spots": 0.35,
         "assist": null,
-        "kd": 0.55,
-        "diff_battles": 208,
-        "diff_dpg": 652
+        "kd": 0.58,
+        "diff_battles": 216,
+        "diff_dpg": 658
       },
       "overall": {
-        "battles": 862,
-        "winrate": 45.82,
-        "wn8": 842,
-        "wnx": 803,
-        "avgTier": 6.43,
-        "wins": 395,
-        "losses": 444,
-        "totalDamage": 588809,
-        "totalFrags": 562,
-        "totalSurvived": 265,
-        "totalSpotted": 342,
-        "totalAssist": 145014
+        "battles": 870,
+        "winrate": 45.63,
+        "wn8": 840,
+        "wnx": 805,
+        "avgTier": 6.44,
+        "wins": 397,
+        "losses": 450,
+        "totalDamage": 595412,
+        "totalFrags": 570,
+        "totalSurvived": 266,
+        "totalSpotted": 344,
+        "totalAssist": 148416
       },
       "tanks_recent": [
         {
@@ -5926,7 +6585,7 @@
         },
         {
           "tank_id": 7985,
-          "battles": 3
+          "battles": 11
         },
         {
           "tank_id": 55185,
@@ -5951,40 +6610,40 @@
       "username": "w33895936",
       "server": "asia",
       "recent_60d": {
-        "battles": 2079,
+        "battles": 2112,
         "winrate": 45.45,
-        "dpg": 719,
-        "wn8": 648,
-        "wnx": 617,
-        "wins": 945,
-        "losses": 1134,
-        "totalDamage": 1493790,
-        "totalFrags": 972,
-        "totalSurvived": 668,
-        "totalSpotted": 1029,
-        "totalAssist": 566979,
-        "avgTier": 7.55,
-        "survivalRate": 32.13,
+        "dpg": 728,
+        "wn8": 654,
+        "wnx": 623,
+        "wins": 960,
+        "losses": 1152,
+        "totalDamage": 1537777,
+        "totalFrags": 990,
+        "totalSurvived": 678,
+        "totalSpotted": 1042,
+        "totalAssist": 576825,
+        "avgTier": 7.58,
+        "survivalRate": 32.1,
         "frags": 0.47,
         "spots": 0.49,
         "assist": null,
         "kd": 0.69,
-        "diff_battles": 92,
-        "diff_dpg": 1047
+        "diff_battles": 122,
+        "diff_dpg": 1111
       },
       "overall": {
-        "battles": 3263,
-        "winrate": 45.72,
-        "wn8": 724,
-        "wnx": 682,
-        "avgTier": 6.87,
-        "wins": 1492,
-        "losses": 1690,
-        "totalDamage": 2175443,
-        "totalFrags": 1805,
-        "totalSurvived": 1088,
-        "totalSpotted": 1588,
-        "totalAssist": 768359
+        "battles": 3293,
+        "winrate": 45.7,
+        "wn8": 727,
+        "wnx": 686,
+        "avgTier": 6.89,
+        "wins": 1505,
+        "losses": 1703,
+        "totalDamage": 2214757,
+        "totalFrags": 1822,
+        "totalSurvived": 1097,
+        "totalSpotted": 1600,
+        "totalAssist": 777836
       },
       "tanks_recent": []
     },
@@ -5993,73 +6652,73 @@
       "username": "UNCLEORANGE",
       "server": "asia",
       "recent_60d": {
-        "battles": 1791,
-        "winrate": 46.45,
-        "dpg": 1422,
-        "wn8": 1226,
-        "wnx": 1254,
-        "wins": 832,
-        "losses": 959,
-        "totalDamage": 2546348,
-        "totalFrags": 1301,
-        "totalSurvived": 421,
-        "totalSpotted": 1222,
-        "totalAssist": 540508,
+        "battles": 1805,
+        "winrate": 46.65,
+        "dpg": 1427,
+        "wn8": 1231,
+        "wnx": 1259,
+        "wins": 842,
+        "losses": 963,
+        "totalDamage": 2575678,
+        "totalFrags": 1313,
+        "totalSurvived": 429,
+        "totalSpotted": 1223,
+        "totalAssist": 545249,
         "avgTier": 8.37,
-        "survivalRate": 23.51,
+        "survivalRate": 23.77,
         "frags": 0.73,
         "spots": 0.68,
         "assist": null,
         "kd": 0.95,
-        "diff_battles": 1811,
-        "diff_dpg": 1422
+        "diff_battles": 1805,
+        "diff_dpg": 1427
       },
       "overall": {
-        "battles": 3158,
-        "winrate": 46.87,
-        "wn8": 1139,
-        "wnx": 1145,
+        "battles": 3172,
+        "winrate": 46.97,
+        "wn8": 1143,
+        "wnx": 1150,
         "avgTier": 8.11,
-        "wins": 1480,
-        "losses": 1595,
-        "totalDamage": 4060911,
-        "totalFrags": 2184,
-        "totalSurvived": 804,
-        "totalSpotted": 2080,
-        "totalAssist": 908477
+        "wins": 1490,
+        "losses": 1599,
+        "totalDamage": 4090241,
+        "totalFrags": 2196,
+        "totalSurvived": 812,
+        "totalSpotted": 2081,
+        "totalAssist": 913218
       },
       "tanks_recent": [
         {
           "tank_id": 55185,
-          "battles": 52
+          "battles": 48
         },
         {
           "tank_id": 3473,
-          "battles": 21
-        },
-        {
-          "tank_id": 8481,
-          "battles": 16
+          "battles": 18
         },
         {
           "tank_id": 6145,
-          "battles": 13
+          "battles": 12
+        },
+        {
+          "tank_id": 8481,
+          "battles": 12
         },
         {
           "tank_id": 45057,
           "battles": 11
         },
         {
-          "tank_id": 65601,
-          "battles": 10
-        },
-        {
           "tank_id": 13825,
           "battles": 8
         },
         {
+          "tank_id": 65601,
+          "battles": 8
+        },
+        {
           "tank_id": 53921,
-          "battles": 7
+          "battles": 6
         },
         {
           "tank_id": 21841,
@@ -6071,18 +6730,10 @@
         },
         {
           "tank_id": 69377,
-          "battles": 5
+          "battles": 4
         },
         {
           "tank_id": 22353,
-          "battles": 3
-        },
-        {
-          "tank_id": 7473,
-          "battles": 2
-        },
-        {
-          "tank_id": 8305,
           "battles": 2
         },
         {
@@ -6090,11 +6741,7 @@
           "battles": 2
         },
         {
-          "tank_id": 9041,
-          "battles": 1
-        },
-        {
-          "tank_id": 54785,
+          "tank_id": 8305,
           "battles": 1
         },
         {
@@ -6112,40 +6759,40 @@
       "username": "Matin0225",
       "server": "asia",
       "recent_60d": {
-        "battles": 1301,
-        "winrate": 47.19,
+        "battles": 1327,
+        "winrate": 47.1,
         "dpg": 892,
-        "wn8": 773,
-        "wnx": 990,
-        "wins": 614,
-        "losses": 687,
-        "totalDamage": 1159866,
-        "totalFrags": 559,
-        "totalSurvived": 306,
-        "totalSpotted": 2932,
-        "totalAssist": 1407796,
+        "wn8": 779,
+        "wnx": 1006,
+        "wins": 625,
+        "losses": 702,
+        "totalDamage": 1183771,
+        "totalFrags": 575,
+        "totalSurvived": 311,
+        "totalSpotted": 3014,
+        "totalAssist": 1454952,
         "avgTier": 9.28,
-        "survivalRate": 23.52,
+        "survivalRate": 23.44,
         "frags": 0.43,
-        "spots": 2.25,
+        "spots": 2.27,
         "assist": null,
-        "kd": 0.56,
-        "diff_battles": 14,
-        "diff_dpg": 1417
+        "kd": 0.57,
+        "diff_battles": 32,
+        "diff_dpg": 1074
       },
       "overall": {
-        "battles": 1684,
-        "winrate": 47.98,
-        "wn8": 806,
-        "wnx": 991,
+        "battles": 1702,
+        "winrate": 47.83,
+        "wn8": 810,
+        "wnx": 1003,
         "avgTier": 9.21,
-        "wins": 808,
-        "losses": 826,
-        "totalDamage": 1550408,
-        "totalFrags": 788,
-        "totalSurvived": 398,
-        "totalSpotted": 3606,
-        "totalAssist": 1731066
+        "wins": 814,
+        "losses": 836,
+        "totalDamage": 1564929,
+        "totalFrags": 802,
+        "totalSurvived": 401,
+        "totalSpotted": 3675,
+        "totalAssist": 1770082
       },
       "tanks_recent": []
     },
@@ -6154,49 +6801,49 @@
       "username": "bobo_548",
       "server": "asia",
       "recent_60d": {
-        "battles": 401,
-        "winrate": 44.89,
-        "dpg": 616,
-        "wn8": 862,
-        "wnx": 622,
-        "wins": 180,
-        "losses": 221,
-        "totalDamage": 247037,
-        "totalFrags": 202,
-        "totalSurvived": 125,
-        "totalSpotted": 272,
-        "totalAssist": 54243,
-        "avgTier": 6.47,
-        "survivalRate": 31.17,
+        "battles": 419,
+        "winrate": 44.87,
+        "dpg": 613,
+        "wn8": 842,
+        "wnx": 608,
+        "wins": 188,
+        "losses": 231,
+        "totalDamage": 256875,
+        "totalFrags": 208,
+        "totalSurvived": 131,
+        "totalSpotted": 278,
+        "totalAssist": 56822,
+        "avgTier": 6.51,
+        "survivalRate": 31.26,
         "frags": 0.5,
-        "spots": 0.68,
+        "spots": 0.66,
         "assist": null,
-        "kd": 0.73,
-        "diff_battles": 326,
-        "diff_dpg": 578
+        "kd": 0.72,
+        "diff_battles": 342,
+        "diff_dpg": 573
       },
       "overall": {
-        "battles": 504,
-        "winrate": 44.84,
-        "wn8": 992,
-        "wnx": 733,
-        "avgTier": 6.05,
-        "wins": 226,
-        "losses": 263,
-        "totalDamage": 316966,
-        "totalFrags": 287,
-        "totalSurvived": 156,
-        "totalSpotted": 390,
-        "totalAssist": 61157
+        "battles": 520,
+        "winrate": 44.42,
+        "wn8": 968,
+        "wnx": 716,
+        "avgTier": 6.09,
+        "wins": 231,
+        "losses": 274,
+        "totalDamage": 324569,
+        "totalFrags": 292,
+        "totalSurvived": 160,
+        "totalSpotted": 398,
+        "totalAssist": 63001
       },
       "tanks_recent": [
         {
           "tank_id": 4353,
-          "battles": 27
+          "battles": 23
         },
         {
           "tank_id": 5633,
-          "battles": 2
+          "battles": 5
         }
       ]
     },
@@ -6208,8 +6855,8 @@
         "battles": 205,
         "winrate": 41.95,
         "dpg": 848,
-        "wn8": 468,
-        "wnx": 403,
+        "wn8": 467,
+        "wnx": 404,
         "wins": 86,
         "losses": 119,
         "totalDamage": 173750,
@@ -6247,65 +6894,61 @@
       "username": "Gore_Vital",
       "server": "asia",
       "recent_60d": {
-        "battles": 637,
-        "winrate": 45.53,
-        "dpg": 725,
-        "wn8": 603,
-        "wnx": 460,
-        "wins": 290,
-        "losses": 347,
-        "totalDamage": 462058,
+        "battles": 644,
+        "winrate": 45.5,
+        "dpg": 723,
+        "wn8": 597,
+        "wnx": 455,
+        "wins": 293,
+        "losses": 351,
+        "totalDamage": 465804,
         "totalFrags": 347,
-        "totalSurvived": 222,
-        "totalSpotted": 192,
-        "totalAssist": 154928,
-        "avgTier": 8.2,
-        "survivalRate": 34.85,
+        "totalSurvived": 225,
+        "totalSpotted": 193,
+        "totalAssist": 158523,
+        "avgTier": 8.21,
+        "survivalRate": 34.94,
         "frags": 0.54,
         "spots": 0.3,
         "assist": null,
-        "kd": 0.84,
-        "diff_battles": 264,
-        "diff_dpg": 770
+        "kd": 0.83,
+        "diff_battles": 271,
+        "diff_dpg": 764
       },
       "overall": {
-        "battles": 669,
-        "winrate": 46.04,
-        "wn8": 629,
-        "wnx": 482,
-        "avgTier": 8,
-        "wins": 308,
-        "losses": 350,
-        "totalDamage": 482895,
+        "battles": 676,
+        "winrate": 46.01,
+        "wn8": 623,
+        "wnx": 477,
+        "avgTier": 8.02,
+        "wins": 311,
+        "losses": 354,
+        "totalDamage": 486641,
         "totalFrags": 380,
-        "totalSurvived": 235,
-        "totalSpotted": 214,
-        "totalAssist": 158845
+        "totalSurvived": 238,
+        "totalSpotted": 215,
+        "totalAssist": 162440
       },
       "tanks_recent": [
         {
           "tank_id": 12305,
-          "battles": 59
+          "battles": 56
         },
         {
           "tank_id": 10257,
-          "battles": 55
-        },
-        {
-          "tank_id": 8465,
           "battles": 48
         },
         {
-          "tank_id": 1,
-          "battles": 9
+          "tank_id": 8465,
+          "battles": 40
         },
         {
-          "tank_id": 769,
-          "battles": 2
+          "tank_id": 1,
+          "battles": 6
         },
         {
           "tank_id": 65921,
-          "battles": 2
+          "battles": 1
         }
       ]
     },
@@ -6318,7 +6961,7 @@
         "winrate": 47.83,
         "dpg": 563,
         "wn8": 556,
-        "wnx": 390,
+        "wnx": 391,
         "wins": 11,
         "losses": 12,
         "totalDamage": 12951,
@@ -6348,6 +6991,48 @@
         "totalSurvived": 28,
         "totalSpotted": 71,
         "totalAssist": 8332
+      },
+      "tanks_recent": []
+    },
+    "3023857055": {
+      "player_id": 3023857055,
+      "username": "wuyu101525",
+      "server": "asia",
+      "recent_60d": {
+        "battles": 681,
+        "winrate": 48.9,
+        "dpg": 1721,
+        "wn8": 1227,
+        "wnx": 1277,
+        "wins": 333,
+        "losses": 348,
+        "totalDamage": 1171811,
+        "totalFrags": 506,
+        "totalSurvived": 188,
+        "totalSpotted": 715,
+        "totalAssist": 353607,
+        "avgTier": 9.4,
+        "survivalRate": 27.61,
+        "frags": 0.74,
+        "spots": 1.05,
+        "assist": null,
+        "kd": 1.03,
+        "diff_battles": 126,
+        "diff_dpg": 1790
+      },
+      "overall": {
+        "battles": 727,
+        "winrate": 48.83,
+        "wn8": 1250,
+        "wnx": 1285,
+        "avgTier": 9.3,
+        "wins": 355,
+        "losses": 354,
+        "totalDamage": 1246049,
+        "totalFrags": 559,
+        "totalSurvived": 206,
+        "totalSpotted": 726,
+        "totalAssist": 355768
       },
       "tanks_recent": []
     }
